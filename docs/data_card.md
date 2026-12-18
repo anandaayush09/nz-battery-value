@@ -70,8 +70,8 @@ How these days are treated is fixed in the evaluation plan, before any scoring.
 ## Held-out period
 
 Delivery days from 1 January 2025 are held out. The price loader refuses them
-until the evaluation plan is frozen. So far I have only counted rows, periods and
-grid points in that period.
+until the evaluation plan is frozen. So far I have counted rows, periods and grid
+points in that period and seen one price while checking the file layout.
 
 ## Rebuild
 

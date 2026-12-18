@@ -57,6 +57,27 @@ Full figures are in [data_audit.json](../results/data_audit.json).
 
 How these days are treated is fixed in the evaluation plan, before any scoring.
 
+## Inputs built for the models
+
+One row for each half hour of a delivery day. Everything in it is known at the
+decision time.
+
+| Inputs | Built from |
+|---|---|
+| half hour, weekday, time of year | the calendar |
+| price at the same half hour two days before, and a week before | past prices |
+| typical price at that half hour | median over the last 28 known days |
+| mean and highest price of the latest known day, mean of the latest seven | past prices |
+| operator forecast, its daily mean, and each half hour minus that mean | the chosen forecast run |
+| recent forecast error at that half hour | median of actual minus forecast over the last 28 known days |
+
+The models without the operator forecast use only the first four rows.
+
+A day is used only if it has an operator forecast and the 28 days of prices
+behind it are complete, so the first day fitted is 30 October 2018. Scaling and
+the price transform are learned from the training rows of each monthly refit,
+never from later days.
+
 ## Known limits
 
 - On 1 November 2022 the market moved to real-time pricing, so prices before and
@@ -71,8 +92,10 @@ How these days are treated is fixed in the evaluation plan, before any scoring.
 
 Delivery days from 1 January 2025 are held out. The loaders for prices and
 forecasts refuse them, except to the single scoring run of the frozen
-[evaluation plan](evaluation_plan.md). So far I have counted rows, periods and grid
-points in that period and seen one price while checking the file layout.
+[evaluation plan](evaluation_plan.md). That run has not happened. So far I have
+counted rows, periods and grid points in that period and seen one price while
+checking the file layout. The run records a checksum of every converted file it
+can read.
 
 ## Rebuild
 

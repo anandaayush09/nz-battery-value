@@ -1,0 +1,603 @@
+{
+ "node": "OTA2201",
+ "first": "2021-01-01",
+ "last": "2024-12-31",
+ "days": 1451,
+ "variants_tried": 24,
+ "final_model": "ridge_with_operator",
+ "chosen": {
+  "ridge_with_operator": {
+   "kind": "ridge",
+   "use_operator": true,
+   "transform": "asinh",
+   "size": 100
+  },
+  "ridge_without_operator": {
+   "kind": "ridge",
+   "use_operator": false,
+   "transform": "asinh",
+   "size": 100
+  },
+  "lightgbm_with_operator": {
+   "kind": "lightgbm",
+   "use_operator": true,
+   "transform": "asinh",
+   "size": 15
+  },
+  "lightgbm_without_operator": {
+   "kind": "lightgbm",
+   "use_operator": false,
+   "transform": "none",
+   "size": 31
+  }
+ },
+ "baseline_errors": {
+  "last_week": {
+   "rank_correlation": 0.4295202598041235,
+   "cheap_found": 0.22346657477601653,
+   "dear_found": 0.2403514817367333,
+   "mae": 69.57027481047554,
+   "rmse": 142.31335365966748
+  },
+  "typical_day": {
+   "rank_correlation": 0.5582185427431005,
+   "cheap_found": 0.3147829083390765,
+   "dear_found": 0.29824259131633357,
+   "mae": 60.35616011945784,
+   "rmse": 116.64139682338032
+  },
+  "operator": {
+   "rank_correlation": 0.5934517287194014,
+   "cheap_found": 0.34131633356305996,
+   "dear_found": 0.36354238456237076,
+   "mae": 42.70648015736274,
+   "rmse": 94.80587016455678
+  },
+  "corrected_operator": {
+   "rank_correlation": 0.5312771907710613,
+   "cheap_found": 0.27567195037904896,
+   "dear_found": 0.3233976567884218,
+   "mae": 42.92953243452791,
+   "rmse": 94.33646804350708
+  }
+ },
+ "variants": [
+  {
+   "kind": "ridge",
+   "use_operator": true,
+   "transform": "none",
+   "size": 1,
+   "per_mw_year": 61490.81044347038,
+   "capture": 0.5806474886506363,
+   "rank_correlation": 0.5923103524207552,
+   "cheap_found": 0.3215024121295658,
+   "dear_found": 0.34114403859407305,
+   "mae": 41.024009421764426,
+   "rmse": 88.69364133501614
+  },
+  {
+   "kind": "ridge",
+   "use_operator": true,
+   "transform": "none",
+   "size": 10,
+   "per_mw_year": 61598.7229166931,
+   "capture": 0.5816664881746132,
+   "rank_correlation": 0.5939980214105822,
+   "cheap_found": 0.3233976567884218,
+   "dear_found": 0.3421778084079945,
+   "mae": 41.02564656251037,
+   "rmse": 88.69974108287079
+  },
+  {
+   "kind": "ridge",
+   "use_operator": true,
+   "transform": "none",
+   "size": 100,
+   "per_mw_year": 62663.635720883234,
+   "capture": 0.591722282543324,
+   "rank_correlation": 0.6023643754043819,
+   "cheap_found": 0.3282219159200551,
+   "dear_found": 0.3461405926946933,
+   "mae": 41.229463397624656,
+   "rmse": 88.92063404690113
+  },
+  {
+   "kind": "ridge",
+   "use_operator": true,
+   "transform": "asinh",
+   "size": 1,
+   "per_mw_year": 61595.624898997325,
+   "capture": 0.5816372341091379,
+   "rank_correlation": 0.605269436149481,
+   "cheap_found": 0.32253618194348727,
+   "dear_found": 0.3580289455547898,
+   "mae": 42.43325420141853,
+   "rmse": 92.54472205914267
+  },
+  {
+   "kind": "ridge",
+   "use_operator": true,
+   "transform": "asinh",
+   "size": 10,
+   "per_mw_year": 62285.620383944704,
+   "capture": 0.5881527466324814,
+   "rank_correlation": 0.6078503709234518,
+   "cheap_found": 0.3242591316333563,
+   "dear_found": 0.357684355616816,
+   "mae": 42.48908465019505,
+   "rmse": 92.56909636832829
+  },
+  {
+   "kind": "ridge",
+   "use_operator": true,
+   "transform": "asinh",
+   "size": 100,
+   "per_mw_year": 63892.19065801964,
+   "capture": 0.6033233223372846,
+   "rank_correlation": 0.6178954947973667,
+   "cheap_found": 0.33545830461750514,
+   "dear_found": 0.3669882839421089,
+   "mae": 43.18771016827666,
+   "rmse": 93.28167865652121
+  },
+  {
+   "kind": "ridge",
+   "use_operator": false,
+   "transform": "none",
+   "size": 1,
+   "per_mw_year": 58410.42889917109,
+   "capture": 0.5515599584183352,
+   "rank_correlation": 0.5705119774371703,
+   "cheap_found": 0.319434872501723,
+   "dear_found": 0.31909028256374916,
+   "mae": 50.2483373025133,
+   "rmse": 100.35203710913856
+  },
+  {
+   "kind": "ridge",
+   "use_operator": false,
+   "transform": "none",
+   "size": 10,
+   "per_mw_year": 58455.138857547485,
+   "capture": 0.5519821471138767,
+   "rank_correlation": 0.5719468872506549,
+   "cheap_found": 0.31857339765678844,
+   "dear_found": 0.31960716747070983,
+   "mae": 50.25697522851572,
+   "rmse": 100.37109607526764
+  },
+  {
+   "kind": "ridge",
+   "use_operator": false,
+   "transform": "none",
+   "size": 100,
+   "per_mw_year": 58469.90390517603,
+   "capture": 0.5521215710011778,
+   "rank_correlation": 0.5800935846623272,
+   "cheap_found": 0.3249483115093039,
+   "dear_found": 0.3232253618194349,
+   "mae": 50.47865306992863,
+   "rmse": 100.68504182778267
+  },
+  {
+   "kind": "ridge",
+   "use_operator": false,
+   "transform": "asinh",
+   "size": 1,
+   "per_mw_year": 58857.65444513643,
+   "capture": 0.5557830348138546,
+   "rank_correlation": 0.5825645650277683,
+   "cheap_found": 0.3242591316333563,
+   "dear_found": 0.33132322536181946,
+   "mae": 52.210012863280454,
+   "rmse": 103.40364604439316
+  },
+  {
+   "kind": "ridge",
+   "use_operator": false,
+   "transform": "asinh",
+   "size": 10,
+   "per_mw_year": 58968.50511566801,
+   "capture": 0.5568297792459934,
+   "rank_correlation": 0.5839741031255372,
+   "cheap_found": 0.324776016540317,
+   "dear_found": 0.3316678152997932,
+   "mae": 52.27051387001998,
+   "rmse": 103.50598881404483
+  },
+  {
+   "kind": "ridge",
+   "use_operator": false,
+   "transform": "asinh",
+   "size": 100,
+   "per_mw_year": 59865.51018978608,
+   "capture": 0.5653000488657498,
+   "rank_correlation": 0.5903345430261753,
+   "cheap_found": 0.3268435561681599,
+   "dear_found": 0.33476912474155757,
+   "mae": 52.92138202045557,
+   "rmse": 104.41248319357291
+  },
+  {
+   "kind": "lightgbm",
+   "use_operator": true,
+   "transform": "none",
+   "size": 15,
+   "per_mw_year": 61240.260799779746,
+   "capture": 0.5782815900660825,
+   "rank_correlation": 0.6146491428457025,
+   "cheap_found": 0.323053066850448,
+   "dear_found": 0.3549276361130255,
+   "mae": 41.41659900167005,
+   "rmse": 90.63265289850939
+  },
+  {
+   "kind": "lightgbm",
+   "use_operator": true,
+   "transform": "none",
+   "size": 31,
+   "per_mw_year": 61945.276676477115,
+   "capture": 0.584938937648767,
+   "rank_correlation": 0.6075855150248811,
+   "cheap_found": 0.3275327360441075,
+   "dear_found": 0.3471743625086148,
+   "mae": 41.91747369908759,
+   "rmse": 90.80592908081468
+  },
+  {
+   "kind": "lightgbm",
+   "use_operator": true,
+   "transform": "none",
+   "size": 63,
+   "per_mw_year": 59850.417475578,
+   "capture": 0.5651575308774741,
+   "rank_correlation": 0.592734051155848,
+   "cheap_found": 0.3125430737422467,
+   "dear_found": 0.3366643694004135,
+   "mae": 43.03804955919475,
+   "rmse": 92.3458664999761
+  },
+  {
+   "kind": "lightgbm",
+   "use_operator": true,
+   "transform": "asinh",
+   "size": 15,
+   "per_mw_year": 62312.30479688529,
+   "capture": 0.5884047231025966,
+   "rank_correlation": 0.6131358740149426,
+   "cheap_found": 0.328394210889042,
+   "dear_found": 0.3549276361130255,
+   "mae": 43.22822665121236,
+   "rmse": 95.29987245721303
+  },
+  {
+   "kind": "lightgbm",
+   "use_operator": true,
+   "transform": "asinh",
+   "size": 31,
+   "per_mw_year": 61125.01224361759,
+   "capture": 0.5771933171319066,
+   "rank_correlation": 0.6075564397562019,
+   "cheap_found": 0.32374224672639557,
+   "dear_found": 0.35303239145416954,
+   "mae": 43.79855444903048,
+   "rmse": 96.14299020040612
+  },
+  {
+   "kind": "lightgbm",
+   "use_operator": true,
+   "transform": "asinh",
+   "size": 63,
+   "per_mw_year": 61140.70103748851,
+   "capture": 0.5773414638012285,
+   "rank_correlation": 0.6007754403485717,
+   "cheap_found": 0.31891798759476225,
+   "dear_found": 0.34734665747760163,
+   "mae": 43.98413289427434,
+   "rmse": 96.10343075572347
+  },
+  {
+   "kind": "lightgbm",
+   "use_operator": false,
+   "transform": "none",
+   "size": 15,
+   "per_mw_year": 54127.74578871244,
+   "capture": 0.5111192946046681,
+   "rank_correlation": 0.5622258999558888,
+   "cheap_found": 0.313921433494142,
+   "dear_found": 0.30427291523087524,
+   "mae": 54.33420328277693,
+   "rmse": 106.44530883205724
+  },
+  {
+   "kind": "lightgbm",
+   "use_operator": false,
+   "transform": "none",
+   "size": 31,
+   "per_mw_year": 55271.077632117915,
+   "capture": 0.5219155869088328,
+   "rank_correlation": 0.5604715382835785,
+   "cheap_found": 0.30151619572708477,
+   "dear_found": 0.3018607856650586,
+   "mae": 55.31923502465219,
+   "rmse": 106.9547713152467
+  },
+  {
+   "kind": "lightgbm",
+   "use_operator": false,
+   "transform": "none",
+   "size": 63,
+   "per_mw_year": 53804.95073613238,
+   "capture": 0.5080711946483052,
+   "rank_correlation": 0.5473568647195647,
+   "cheap_found": 0.28893866299104065,
+   "dear_found": 0.2965196416264645,
+   "mae": 55.698003277270004,
+   "rmse": 107.68408342593622
+  },
+  {
+   "kind": "lightgbm",
+   "use_operator": false,
+   "transform": "asinh",
+   "size": 15,
+   "per_mw_year": 53877.173754543466,
+   "capture": 0.5087531845905537,
+   "rank_correlation": 0.5647247320248191,
+   "cheap_found": 0.3146106133700896,
+   "dear_found": 0.3073742246726396,
+   "mae": 55.16118055089467,
+   "rmse": 108.63765262519692
+  },
+  {
+   "kind": "lightgbm",
+   "use_operator": false,
+   "transform": "asinh",
+   "size": 31,
+   "per_mw_year": 54807.05620843231,
+   "capture": 0.517533909835462,
+   "rank_correlation": 0.5640204985864977,
+   "cheap_found": 0.3016884906960717,
+   "dear_found": 0.3142660234321158,
+   "mae": 55.112953900097104,
+   "rmse": 108.05596490211771
+  },
+  {
+   "kind": "lightgbm",
+   "use_operator": false,
+   "transform": "asinh",
+   "size": 63,
+   "per_mw_year": 54351.85854353291,
+   "capture": 0.5132355540477064,
+   "rank_correlation": 0.5599726991458625,
+   "cheap_found": 0.30065472088215023,
+   "dear_found": 0.3037560303239145,
+   "mae": 55.14426621945423,
+   "rmse": 107.64901741711272
+  }
+ ],
+ "cases": {
+  "main": {
+   "ridge_with_operator": {
+    "per_mw_year": 63892.19065801964,
+    "capture": 0.6033233223372846
+   },
+   "ridge_without_operator": {
+    "per_mw_year": 59865.51018978608,
+    "capture": 0.5653000488657498
+   },
+   "lightgbm_with_operator": {
+    "per_mw_year": 62312.30479688529,
+    "capture": 0.5884047231025966
+   },
+   "lightgbm_without_operator": {
+    "per_mw_year": 55271.077632117915,
+    "capture": 0.5219155869088328
+   }
+  },
+  "storage_4_mwh": {
+   "ridge_with_operator": {
+    "per_mw_year": 100073.62348534676,
+    "capture": 0.6160575508306916
+   },
+   "ridge_without_operator": {
+    "per_mw_year": 95174.68346545658,
+    "capture": 0.5858994643618638
+   },
+   "lightgbm_with_operator": {
+    "per_mw_year": 97345.70419484763,
+    "capture": 0.5992643617920757
+   },
+   "lightgbm_without_operator": {
+    "per_mw_year": 88441.66554000069,
+    "capture": 0.5444507150471869
+   }
+  },
+  "cycle_cost_10": {
+   "ridge_with_operator": {
+    "per_mw_year": 57205.05917136806,
+    "capture": 0.5757905552443162
+   },
+   "ridge_without_operator": {
+    "per_mw_year": 53145.55899985297,
+    "capture": 0.5349301507341329
+   },
+   "lightgbm_with_operator": {
+    "per_mw_year": 55426.337835129045,
+    "capture": 0.5578870522910216
+   },
+   "lightgbm_without_operator": {
+    "per_mw_year": 48520.47020657711,
+    "capture": 0.4883768828429692
+   }
+  },
+  "cycle_cost_20": {
+   "ridge_with_operator": {
+    "per_mw_year": 50636.05197623123,
+    "capture": 0.5438997036248218
+   },
+   "ridge_without_operator": {
+    "per_mw_year": 46565.0753336546,
+    "capture": 0.5001719068684641
+   },
+   "lightgbm_with_operator": {
+    "per_mw_year": 48462.494598033445,
+    "capture": 0.5205527567821207
+   },
+   "lightgbm_without_operator": {
+    "per_mw_year": 41853.84527422931,
+    "capture": 0.4495669222177535
+   }
+  },
+  "prices_known_7_days_back": {
+   "ridge_with_operator": {
+    "per_mw_year": 62823.82827683046,
+    "capture": 0.5932349541871104
+   },
+   "ridge_without_operator": {
+    "per_mw_year": 57145.15571157553,
+    "capture": 0.5396121942965766
+   },
+   "lightgbm_with_operator": {
+    "per_mw_year": 61732.394786053206,
+    "capture": 0.5829287293889901
+   },
+   "lightgbm_without_operator": {
+    "per_mw_year": 52184.12053243256,
+    "capture": 0.49276596480143886
+   }
+  }
+ },
+ "final_model_against": {
+  "operator": {
+   "added_per_mw_year": 4688.759838329792,
+   "interval_95": {
+    "block_7": [
+     2859.4703034263243,
+     6604.064489342624
+    ],
+    "block_14": [
+     2798.5086777106612,
+     6712.330793449872
+    ],
+    "block_28": [
+     2713.620479226619,
+     6858.448279080212
+    ]
+   },
+   "interval_95_for_held_out_length": [
+    2044.4241599102306,
+    7534.4794658599585
+   ],
+   "diebold_mariano": {
+    "statistic": 4.85884547147194,
+    "p_value": 1.180722404125877e-06
+   },
+   "share_from_ten_best_days": 0.34131436861010117
+  },
+  "corrected_operator": {
+   "added_per_mw_year": 9003.428838305614,
+   "interval_95": {
+    "block_7": [
+     7024.506499935121,
+     11183.055801499451
+    ],
+    "block_14": [
+     6778.800648421017,
+     11396.70072354684
+    ],
+    "block_28": [
+     6535.513649730558,
+     11690.319724390441
+    ]
+   },
+   "interval_95_for_held_out_length": [
+    6128.312763242784,
+    12160.09677709599
+   ],
+   "diebold_mariano": {
+    "statistic": 8.417831181947713,
+    "p_value": 3.835178920682999e-17
+   },
+   "share_from_ten_best_days": 0.1976891666594441
+  },
+  "ridge_without_operator": {
+   "added_per_mw_year": 4026.680468233552,
+   "interval_95": {
+    "block_7": [
+     1899.6879218291576,
+     6054.717780090744
+    ],
+    "block_14": [
+     1909.4977932231427,
+     6168.013598243794
+    ],
+    "block_28": [
+     1908.3620531819709,
+     6212.466960823536
+    ]
+   },
+   "interval_95_for_held_out_length": [
+    1036.1437973253633,
+    6954.47126636514
+   ],
+   "diebold_mariano": {
+    "statistic": 3.8303355690680845,
+    "p_value": 0.0001279686237888853
+   },
+   "share_from_ten_best_days": 0.4146557992161791
+  },
+  "lightgbm_with_operator": {
+   "added_per_mw_year": 1579.8858611343394,
+   "interval_95": {
+    "block_7": [
+     146.35590992384263,
+     2991.8853048356827
+    ],
+    "block_14": [
+     188.3325597798151,
+     3059.4824440499347
+    ],
+    "block_28": [
+     119.92881956214879,
+     3135.5777857421267
+    ]
+   },
+   "interval_95_for_held_out_length": [
+    -489.05489673163305,
+    3629.4499704252453
+   ],
+   "diebold_mariano": {
+    "statistic": 2.1852607676891447,
+    "p_value": 0.028869732205722764
+   },
+   "share_from_ten_best_days": 0.5367288203703486
+  },
+  "lightgbm_without_operator": {
+   "added_per_mw_year": 8621.113025901719,
+   "interval_95": {
+    "block_7": [
+     5361.946079122291,
+     11785.155823878464
+    ],
+    "block_14": [
+     5193.930926412949,
+     11980.994277084823
+    ],
+    "block_28": [
+     5702.723101729286,
+     12269.915576897576
+    ]
+   },
+   "interval_95_for_held_out_length": [
+    3791.2907586101946,
+    13028.590811124759
+   ],
+   "diebold_mariano": {
+    "statistic": 5.221908732317523,
+    "p_value": 1.770882485717109e-07
+   },
+   "share_from_ten_best_days": 0.24961494719486338
+  }
+ },
+ "note": "settings were chosen on these days, so the figures for the chosen models are optimistic"
+}

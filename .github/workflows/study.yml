@@ -1,0 +1,48 @@
+name: Study
+
+# Started by hand from the Actions tab. It downloads the public data up to the end
+# of the development years, runs the model comparison and keeps the results file.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  models:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      PYTHONUNBUFFERED: "1"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          version: "0.12.13"
+          python-version: "3.12"
+      - run: uv sync --locked --no-dev
+      - name: Look for data prepared by an earlier run
+        id: data
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: data/processed
+          key: data-to-2024-${{ hashFiles('src/nz_battery/emi.py', 'src/nz_battery/prices.py', 'src/nz_battery/forecasts.py', 'src/nz_battery/timegrid.py') }}
+      - name: Download and prepare the data
+        if: steps.data.outputs.cache-hit != 'true'
+        run: |
+          uv run --no-sync python -I -m nz_battery.cli download --last 2024-12-31
+          uv run --no-sync python -I -m nz_battery.cli build --last 2024-12-31
+      - name: Keep the prepared data for later runs
+        if: steps.data.outputs.cache-hit != 'true'
+        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: data/processed
+          key: ${{ steps.data.outputs.cache-primary-key }}
+      - run: uv run --no-sync python -I -m nz_battery.cli models
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: models-development
+          path: results/models_development.json
+          if-no-files-found: error

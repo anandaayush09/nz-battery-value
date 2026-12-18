@@ -9,7 +9,9 @@ I study both questions on New Zealand's half-hourly nodal electricity prices.
 ## Status
 
 The data is downloaded, checked and described in the
-[data card](docs/data_card.md). There are no forecasting or battery results yet.
+[data card](docs/data_card.md). The battery optimiser and four forecasts that
+need no model have been run on the development years, 2021 to 2024
+([results](results/baselines_development.json)). There are no model results yet.
 The [evaluation plan](docs/evaluation_plan.md) is fixed before any model is
 scored.
 
@@ -48,6 +50,12 @@ To fetch and check the data (about 4 GB):
 uv run nz-battery download
 uv run nz-battery build
 uv run nz-battery audit
+```
+
+To run the baselines on the development years (about 10 minutes):
+
+```
+uv run nz-battery baselines
 ```
 
 ## Licence

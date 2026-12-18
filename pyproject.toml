@@ -9,8 +9,10 @@ requires-python = ">=3.12"
 dependencies = [
     "duckdb>=2.0.1",
     "httpx>=0.29.0",
+    "numpy>=2.5.5",
     "pandera[polars]>=0.37.1",
     "polars>=2.2.0",
+    "scipy>=1.18.1",
     "tzdata>=2026.6",
 ]
 
@@ -30,6 +32,10 @@ select = ["E", "F", "I", "B", "UP", "SIM"]
 [tool.mypy]
 strict = true
 files = ["src", "tests"]
+
+[[tool.mypy.overrides]]
+module = "scipy.*"
+ignore_missing_imports = true
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

@@ -154,4 +154,10 @@ daily cap. Revenue here is not profit.
 
 ## Changes after freezing
 
-None.
+**18 December 2026, details the plan left open** (decided while building the
+baselines, before any model; no rule above changes):
+
+- "The last 28 known days" means the 28 calendar days that end two days before
+  delivery. The correction uses those of them that have an operator forecast.
+- When a copied day lacks a half hour (clocks went forward), the half hour before
+  it is used. When it has one twice (clocks went back), their average is used.

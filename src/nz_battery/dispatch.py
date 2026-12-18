@@ -1,0 +1,91 @@
+"""Plan when a battery charges and discharges over one day, given prices."""
+
+from dataclasses import dataclass
+
+import numpy as np
+from scipy.optimize import Bounds, LinearConstraint, milp
+
+HOURS = 0.5  # length of a trading period
+TOLERANCE = 1e-6
+
+
+@dataclass(frozen=True)
+class Battery:
+    """Values and their sources are in docs/evaluation_plan.md."""
+
+    power_mw: float = 1.0
+    energy_mwh: float = 2.0
+    efficiency: float = 0.85  # round trip, split evenly between the two ways
+    cycles_per_day: float = 1.0
+    cycle_cost: float = 0.0  # NZD per MWh sent out
+
+
+@dataclass(frozen=True)
+class Plan:
+    charge: np.ndarray  # MW taken from the grid in each half hour
+    discharge: np.ndarray  # MW sent to the grid in each half hour
+
+
+def plan(prices: np.ndarray, battery: Battery) -> Plan:
+    """The most profitable plan if these prices came true.
+
+    It starts and ends empty. It never charges and discharges in the same half
+    hour: that only pays when prices are negative, and then needs on/off variables.
+    """
+    if not np.isfinite(prices).all():
+        raise ValueError("prices must be finite numbers")
+    made = _solve(prices, battery, one_way_at_a_time=False)
+    if np.any((made.charge > TOLERANCE) & (made.discharge > TOLERANCE)):
+        made = _solve(prices, battery, one_way_at_a_time=True)
+    return made
+
+
+def revenue(made: Plan, prices: np.ndarray, battery: Battery) -> float:
+    """NZD earned by a plan at these prices, after any cycling cost."""
+    sent = HOURS * made.discharge
+    taken = HOURS * made.charge
+    return float(prices @ (sent - taken) - battery.cycle_cost * sent.sum())
+
+
+def _solve(prices: np.ndarray, battery: Battery, *, one_way_at_a_time: bool) -> Plan:
+    n, power = len(prices), battery.power_mw
+    one_way = battery.efficiency**0.5
+    identity, none = np.eye(n), np.zeros((n, n))
+    switches = n if one_way_at_a_time else 0
+
+    # Variables: charge (n), discharge (n), then one on/off switch per half hour.
+    def row(charge: np.ndarray, discharge: np.ndarray) -> np.ndarray:
+        block = np.hstack([charge, discharge])
+        return np.hstack([block, np.zeros((len(block), switches))])
+
+    running = np.tril(np.ones((n, n))) * HOURS
+    full = np.full(n, battery.energy_mwh)
+    full[-1] = 0.0  # end the day empty
+    taken_out = row(np.zeros((1, n)), np.full((1, n), HOURS / one_way))
+    constraints = [
+        LinearConstraint(row(running * one_way, -running / one_way), 0, full),
+        LinearConstraint(
+            taken_out, -np.inf, battery.cycles_per_day * battery.energy_mwh
+        ),
+    ]
+    if one_way_at_a_time:
+        charge_only = np.hstack([identity, none, -power * identity])
+        discharge_only = np.hstack([none, identity, power * identity])
+        constraints += [
+            LinearConstraint(charge_only, -np.inf, 0),
+            LinearConstraint(discharge_only, -np.inf, power),
+        ]
+    cost = HOURS * np.concatenate(
+        [prices, battery.cycle_cost - prices, np.zeros(switches)]
+    )
+    result = milp(
+        cost,
+        constraints=constraints,
+        bounds=Bounds(0, np.concatenate([np.full(2 * n, power), np.ones(switches)])),
+        integrality=np.concatenate([np.zeros(2 * n), np.ones(switches)]),
+        options={"mip_rel_gap": 0},
+    )
+    if not result.success:
+        raise RuntimeError(f"no plan found: {result.message}")
+    flows = np.clip(result.x[: 2 * n], 0, power)
+    return Plan(flows[:n], flows[n:])

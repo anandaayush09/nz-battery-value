@@ -1,0 +1,828 @@
+{
+ "node": "OTA2201",
+ "first": "2021-01-01",
+ "last": "2024-12-31",
+ "units": "per_mw_year is NZD per MW per year; capture is share of ceiling",
+ "cases": {
+  "main": {
+   "all_years": [
+    {
+     "method": "ceiling",
+     "days": 1451,
+     "per_mw_year": 105900.41573480073,
+     "capture": 1.0
+    },
+    {
+     "method": "last_week",
+     "days": 1451,
+     "per_mw_year": 36150.57898393836,
+     "capture": 0.3413639005390481
+    },
+    {
+     "method": "typical_day",
+     "days": 1451,
+     "per_mw_year": 53960.81385291539,
+     "capture": 0.5095429841186442
+    },
+    {
+     "method": "operator",
+     "days": 1451,
+     "per_mw_year": 59203.43081968984,
+     "capture": 0.5590481435686616
+    },
+    {
+     "method": "corrected_operator",
+     "days": 1451,
+     "per_mw_year": 54888.76181971402,
+     "capture": 0.5183054423239304
+    }
+   ],
+   "by_year": {
+    "2021": [
+     {
+      "method": "ceiling",
+      "days": 363,
+      "per_mw_year": 106158.70826183763,
+      "capture": 0.9999999999999998
+     },
+     {
+      "method": "last_week",
+      "days": 363,
+      "per_mw_year": 48376.84079915182,
+      "capture": 0.4557029902797198
+     },
+     {
+      "method": "typical_day",
+      "days": 363,
+      "per_mw_year": 61653.26223849546,
+      "capture": 0.5807650003278988
+     },
+     {
+      "method": "operator",
+      "days": 363,
+      "per_mw_year": 60063.94992458966,
+      "capture": 0.5657939033738382
+     },
+     {
+      "method": "corrected_operator",
+      "days": 363,
+      "per_mw_year": 53985.38019710007,
+      "capture": 0.5085346372522408
+     }
+    ],
+    "2022": [
+     {
+      "method": "ceiling",
+      "days": 364,
+      "per_mw_year": 90828.18558805651,
+      "capture": 1.0
+     },
+     {
+      "method": "last_week",
+      "days": 364,
+      "per_mw_year": 33026.692788929286,
+      "capture": 0.36361722492970444
+     },
+     {
+      "method": "typical_day",
+      "days": 364,
+      "per_mw_year": 44929.80333139833,
+      "capture": 0.494668070715115
+     },
+     {
+      "method": "operator",
+      "days": 364,
+      "per_mw_year": 52300.0039854768,
+      "capture": 0.5758124930809363
+     },
+     {
+      "method": "corrected_operator",
+      "days": 364,
+      "per_mw_year": 46279.76721981013,
+      "capture": 0.5095309007900704
+     }
+    ],
+    "2023": [
+     {
+      "method": "ceiling",
+      "days": 359,
+      "per_mw_year": 106574.09435541187,
+      "capture": 0.9999999999999999
+     },
+     {
+      "method": "last_week",
+      "days": 359,
+      "per_mw_year": 31374.751042086904,
+      "capture": 0.29439378520502235
+     },
+     {
+      "method": "typical_day",
+      "days": 359,
+      "per_mw_year": 55906.8654188796,
+      "capture": 0.5245821299915238
+     },
+     {
+      "method": "operator",
+      "days": 359,
+      "per_mw_year": 60727.45806584837,
+      "capture": 0.5698144416158917
+     },
+     {
+      "method": "corrected_operator",
+      "days": 359,
+      "per_mw_year": 57164.60610269194,
+      "capture": 0.5363836910690023
+     }
+    ],
+    "2024": [
+     {
+      "method": "ceiling",
+      "days": 365,
+      "per_mw_year": 120011.87042329692,
+      "capture": 1.0
+     },
+     {
+      "method": "last_week",
+      "days": 365,
+      "per_mw_year": 31803.959168008198,
+      "capture": 0.2650067785447527
+     },
+     {
+      "method": "typical_day",
+      "days": 365,
+      "per_mw_year": 53402.722219177,
+      "capture": 0.4449786677836026
+     },
+     {
+      "method": "operator",
+      "days": 365,
+      "per_mw_year": 63733.16548052271,
+      "capture": 0.531057180058338
+     },
+     {
+      "method": "corrected_operator",
+      "days": 365,
+      "per_mw_year": 62134.168575288815,
+      "capture": 0.5177335238267167
+     }
+    ]
+   }
+  },
+  "storage_4_mwh": {
+   "all_years": [
+    {
+     "method": "ceiling",
+     "days": 1451,
+     "per_mw_year": 162442.0045666311,
+     "capture": 1.0000000000000002
+    },
+    {
+     "method": "last_week",
+     "days": 1451,
+     "per_mw_year": 59176.22342934519,
+     "capture": 0.3642913887157312
+    },
+    {
+     "method": "typical_day",
+     "days": 1451,
+     "per_mw_year": 84600.42087595607,
+     "capture": 0.5208038468969665
+    },
+    {
+     "method": "operator",
+     "days": 1451,
+     "per_mw_year": 94570.95097758184,
+     "capture": 0.5821828610763689
+    },
+    {
+     "method": "corrected_operator",
+     "days": 1451,
+     "per_mw_year": 87805.9529957458,
+     "capture": 0.540537241152606
+    }
+   ],
+   "by_year": {
+    "2021": [
+     {
+      "method": "ceiling",
+      "days": 363,
+      "per_mw_year": 172439.76411405267,
+      "capture": 1.0
+     },
+     {
+      "method": "last_week",
+      "days": 363,
+      "per_mw_year": 78146.57593045934,
+      "capture": 0.45318187676696614
+     },
+     {
+      "method": "typical_day",
+      "days": 363,
+      "per_mw_year": 98960.62046016175,
+      "capture": 0.5738851532800091
+     },
+     {
+      "method": "operator",
+      "days": 363,
+      "per_mw_year": 99462.53568336667,
+      "capture": 0.5767958231349791
+     },
+     {
+      "method": "corrected_operator",
+      "days": 363,
+      "per_mw_year": 88510.54413665949,
+      "capture": 0.5132838390924618
+     }
+    ],
+    "2022": [
+     {
+      "method": "ceiling",
+      "days": 364,
+      "per_mw_year": 142674.1193884492,
+      "capture": 1.0
+     },
+     {
+      "method": "last_week",
+      "days": 364,
+      "per_mw_year": 54886.390421038945,
+      "capture": 0.3846975937633333
+     },
+     {
+      "method": "typical_day",
+      "days": 364,
+      "per_mw_year": 73737.79767791645,
+      "capture": 0.5168267236831896
+     },
+     {
+      "method": "operator",
+      "days": 364,
+      "per_mw_year": 84503.25063727716,
+      "capture": 0.592281564445517
+     },
+     {
+      "method": "corrected_operator",
+      "days": 364,
+      "per_mw_year": 77671.1391832985,
+      "capture": 0.5443954342681346
+     }
+    ],
+    "2023": [
+     {
+      "method": "ceiling",
+      "days": 359,
+      "per_mw_year": 152481.84917228596,
+      "capture": 1.0
+     },
+     {
+      "method": "last_week",
+      "days": 359,
+      "per_mw_year": 50786.03546695402,
+      "capture": 0.33306282513384244
+     },
+     {
+      "method": "typical_day",
+      "days": 359,
+      "per_mw_year": 78955.84048861163,
+      "capture": 0.5178048463945445
+     },
+     {
+      "method": "operator",
+      "days": 359,
+      "per_mw_year": 88514.47995842963,
+      "capture": 0.5804919106038583
+     },
+     {
+      "method": "corrected_operator",
+      "days": 359,
+      "per_mw_year": 82917.40456815768,
+      "capture": 0.5437854080223744
+     }
+    ],
+    "2024": [
+     {
+      "method": "ceiling",
+      "days": 365,
+      "per_mw_year": 182009.18066447787,
+      "capture": 1.0
+     },
+     {
+      "method": "last_week",
+      "days": 365,
+      "per_mw_year": 52840.165170762906,
+      "capture": 0.2903159333933288
+     },
+     {
+      "method": "typical_day",
+      "days": 365,
+      "per_mw_year": 86703.56266794624,
+      "capture": 0.47636917188138245
+     },
+     {
+      "method": "operator",
+      "days": 365,
+      "per_mw_year": 105703.19966675084,
+      "capture": 0.5807575160816081
+     },
+     {
+      "method": "corrected_operator",
+      "days": 365,
+      "per_mw_year": 102020.45855487809,
+      "capture": 0.5605236954664731
+     }
+    ]
+   }
+  },
+  "cycle_cost_10": {
+   "all_years": [
+    {
+     "method": "ceiling",
+     "days": 1451,
+     "per_mw_year": 99350.46459227719,
+     "capture": 1.0000000000000002
+    },
+    {
+     "method": "last_week",
+     "days": 1451,
+     "per_mw_year": 28908.05061331445,
+     "capture": 0.2909704623118749
+    },
+    {
+     "method": "typical_day",
+     "days": 1451,
+     "per_mw_year": 46270.799987637176,
+     "capture": 0.4657331012746362
+    },
+    {
+     "method": "operator",
+     "days": 1451,
+     "per_mw_year": 52463.26293913162,
+     "capture": 0.5280625828418095
+    },
+    {
+     "method": "corrected_operator",
+     "days": 1451,
+     "per_mw_year": 48199.50673644723,
+     "capture": 0.4851462641292361
+    }
+   ],
+   "by_year": {
+    "2021": [
+     {
+      "method": "ceiling",
+      "days": 363,
+      "per_mw_year": 99557.9338967366,
+      "capture": 1.0000000000000002
+     },
+     {
+      "method": "last_week",
+      "days": 363,
+      "per_mw_year": 41323.86045428821,
+      "capture": 0.4150735038068398
+     },
+     {
+      "method": "typical_day",
+      "days": 363,
+      "per_mw_year": 54459.93390206362,
+      "capture": 0.547017518046834
+     },
+     {
+      "method": "operator",
+      "days": 363,
+      "per_mw_year": 53227.205770054585,
+      "capture": 0.5346355000221565
+     },
+     {
+      "method": "corrected_operator",
+      "days": 363,
+      "per_mw_year": 47144.21151735202,
+      "capture": 0.4735354549065964
+     }
+    ],
+    "2022": [
+     {
+      "method": "ceiling",
+      "days": 364,
+      "per_mw_year": 84541.51144977963,
+      "capture": 1.0000000000000002
+     },
+     {
+      "method": "last_week",
+      "days": 364,
+      "per_mw_year": 26371.57804315722,
+      "capture": 0.3119364391636502
+     },
+     {
+      "method": "typical_day",
+      "days": 364,
+      "per_mw_year": 37832.96524564528,
+      "capture": 0.44750755690143157
+     },
+     {
+      "method": "operator",
+      "days": 364,
+      "per_mw_year": 45925.099214431255,
+      "capture": 0.5432254335991171
+     },
+     {
+      "method": "corrected_operator",
+      "days": 364,
+      "per_mw_year": 40019.3119807636,
+      "capture": 0.4733687781834414
+     }
+    ],
+    "2023": [
+     {
+      "method": "ceiling",
+      "days": 359,
+      "per_mw_year": 99918.51411126586,
+      "capture": 1.0000000000000002
+     },
+     {
+      "method": "last_week",
+      "days": 359,
+      "per_mw_year": 23021.33119618446,
+      "capture": 0.2304010563102319
+     },
+     {
+      "method": "typical_day",
+      "days": 359,
+      "per_mw_year": 48317.08594532463,
+      "capture": 0.48356489660685287
+     },
+     {
+      "method": "operator",
+      "days": 359,
+      "per_mw_year": 53920.56872654047,
+      "capture": 0.5396454221336435
+     },
+     {
+      "method": "corrected_operator",
+      "days": 359,
+      "per_mw_year": 50399.93433279779,
+      "capture": 0.5044103665980676
+     }
+    ],
+    "2024": [
+     {
+      "method": "ceiling",
+      "days": 365,
+      "per_mw_year": 113353.8010553824,
+      "capture": 1.0
+     },
+     {
+      "method": "last_week",
+      "days": 365,
+      "per_mw_year": 24879.747364036164,
+      "capture": 0.2194875437117492
+     },
+     {
+      "method": "typical_day",
+      "days": 365,
+      "per_mw_year": 44528.6070460987,
+      "capture": 0.39282853006705015
+     },
+     {
+      "method": "operator",
+      "days": 365,
+      "per_mw_year": 56790.40696786074,
+      "capture": 0.5010013465725255
+     },
+     {
+      "method": "corrected_operator",
+      "days": 365,
+      "per_mw_year": 55242.546595380205,
+      "capture": 0.4873462211328035
+     }
+    ]
+   }
+  },
+  "cycle_cost_20": {
+   "all_years": [
+    {
+     "method": "ceiling",
+     "days": 1451,
+     "per_mw_year": 93098.14224712213,
+     "capture": 1.0
+    },
+    {
+     "method": "last_week",
+     "days": 1451,
+     "per_mw_year": 22379.009926990835,
+     "capture": 0.24038084312775448
+    },
+    {
+     "method": "typical_day",
+     "days": 1451,
+     "per_mw_year": 38915.63595753784,
+     "capture": 0.4180065790597536
+    },
+    {
+     "method": "operator",
+     "days": 1451,
+     "per_mw_year": 46053.27708482313,
+     "capture": 0.49467450126532186
+    },
+    {
+     "method": "corrected_operator",
+     "days": 1451,
+     "per_mw_year": 41976.37342575873,
+     "capture": 0.4508830403332384
+    }
+   ],
+   "by_year": {
+    "2021": [
+     {
+      "method": "ceiling",
+      "days": 363,
+      "per_mw_year": 93105.11080563704,
+      "capture": 0.9999999999999998
+     },
+     {
+      "method": "last_week",
+      "days": 363,
+      "per_mw_year": 34524.23391205082,
+      "capture": 0.3708092242553945
+     },
+     {
+      "method": "typical_day",
+      "days": 363,
+      "per_mw_year": 47211.047527900664,
+      "capture": 0.5070725669019049
+     },
+     {
+      "method": "operator",
+      "days": 363,
+      "per_mw_year": 46676.595761173034,
+      "capture": 0.5013322615405448
+     },
+     {
+      "method": "corrected_operator",
+      "days": 363,
+      "per_mw_year": 40603.38311588407,
+      "capture": 0.43610262384678605
+     }
+    ],
+    "2022": [
+     {
+      "method": "ceiling",
+      "days": 364,
+      "per_mw_year": 78745.94684632438,
+      "capture": 1.0
+     },
+     {
+      "method": "last_week",
+      "days": 364,
+      "per_mw_year": 20065.608825066174,
+      "capture": 0.25481449685562796
+     },
+     {
+      "method": "typical_day",
+      "days": 364,
+      "per_mw_year": 31133.57289367971,
+      "capture": 0.3953673063889627
+     },
+     {
+      "method": "operator",
+      "days": 364,
+      "per_mw_year": 39639.027184373525,
+      "capture": 0.5033786343534676
+     },
+     {
+      "method": "corrected_operator",
+      "days": 364,
+      "per_mw_year": 34428.36285430926,
+      "capture": 0.4372080625495236
+     }
+    ],
+    "2023": [
+     {
+      "method": "ceiling",
+      "days": 359,
+      "per_mw_year": 93481.31364937672,
+      "capture": 1.0
+     },
+     {
+      "method": "last_week",
+      "days": 359,
+      "per_mw_year": 17012.66016185884,
+      "capture": 0.18198995604264565
+     },
+     {
+      "method": "typical_day",
+      "days": 359,
+      "per_mw_year": 41835.95511780321,
+      "capture": 0.4475328114741588
+     },
+     {
+      "method": "operator",
+      "days": 359,
+      "per_mw_year": 46953.918126288045,
+      "capture": 0.5022813254678852
+     },
+     {
+      "method": "corrected_operator",
+      "days": 359,
+      "per_mw_year": 44129.62206744856,
+      "capture": 0.4720689124349163
+     }
+    ],
+    "2024": [
+     {
+      "method": "ceiling",
+      "days": 365,
+      "per_mw_year": 107027.21349572505,
+      "capture": 0.9999999999999999
+     },
+     {
+      "method": "last_week",
+      "days": 365,
+      "per_mw_year": 17885.533927555723,
+      "capture": 0.16711202079712295
+     },
+     {
+      "method": "typical_day",
+      "days": 365,
+      "per_mw_year": 35554.10712648956,
+      "capture": 0.3321968868030903
+     },
+     {
+      "method": "operator",
+      "days": 365,
+      "per_mw_year": 50944.2144830772,
+      "capture": 0.47599309389767525
+     },
+     {
+      "method": "corrected_operator",
+      "days": 365,
+      "per_mw_year": 48751.31881788327,
+      "capture": 0.4555039529253046
+     }
+    ]
+   }
+  },
+  "prices_known_7_days_back": {
+   "all_years": [
+    {
+     "method": "ceiling",
+     "days": 1451,
+     "per_mw_year": 105900.41573480073,
+     "capture": 1.0
+    },
+    {
+     "method": "last_week",
+     "days": 1451,
+     "per_mw_year": 36150.57898393836,
+     "capture": 0.3413639005390481
+    },
+    {
+     "method": "typical_day",
+     "days": 1451,
+     "per_mw_year": 52166.23995815374,
+     "capture": 0.4925971215145192
+    },
+    {
+     "method": "operator",
+     "days": 1451,
+     "per_mw_year": 59203.43081968984,
+     "capture": 0.5590481435686616
+    },
+    {
+     "method": "corrected_operator",
+     "days": 1451,
+     "per_mw_year": 54738.93267286204,
+     "capture": 0.5168906306273722
+    }
+   ],
+   "by_year": {
+    "2021": [
+     {
+      "method": "ceiling",
+      "days": 363,
+      "per_mw_year": 106158.70826183763,
+      "capture": 0.9999999999999998
+     },
+     {
+      "method": "last_week",
+      "days": 363,
+      "per_mw_year": 48376.84079915182,
+      "capture": 0.4557029902797198
+     },
+     {
+      "method": "typical_day",
+      "days": 363,
+      "per_mw_year": 61377.98454813919,
+      "capture": 0.5781719234634243
+     },
+     {
+      "method": "operator",
+      "days": 363,
+      "per_mw_year": 60063.94992458966,
+      "capture": 0.5657939033738382
+     },
+     {
+      "method": "corrected_operator",
+      "days": 363,
+      "per_mw_year": 53655.95634635045,
+      "capture": 0.5054315112238315
+     }
+    ],
+    "2022": [
+     {
+      "method": "ceiling",
+      "days": 364,
+      "per_mw_year": 90828.18558805651,
+      "capture": 1.0
+     },
+     {
+      "method": "last_week",
+      "days": 364,
+      "per_mw_year": 33026.692788929286,
+      "capture": 0.36361722492970444
+     },
+     {
+      "method": "typical_day",
+      "days": 364,
+      "per_mw_year": 46181.11298439607,
+      "capture": 0.508444737560283
+     },
+     {
+      "method": "operator",
+      "days": 364,
+      "per_mw_year": 52300.0039854768,
+      "capture": 0.5758124930809363
+     },
+     {
+      "method": "corrected_operator",
+      "days": 364,
+      "per_mw_year": 45921.11308499671,
+      "capture": 0.5055821911192633
+     }
+    ],
+    "2023": [
+     {
+      "method": "ceiling",
+      "days": 359,
+      "per_mw_year": 106574.09435541187,
+      "capture": 0.9999999999999999
+     },
+     {
+      "method": "last_week",
+      "days": 359,
+      "per_mw_year": 31374.751042086904,
+      "capture": 0.29439378520502235
+     },
+     {
+      "method": "typical_day",
+      "days": 359,
+      "per_mw_year": 51896.602769122146,
+      "capture": 0.4869532608558059
+     },
+     {
+      "method": "operator",
+      "days": 359,
+      "per_mw_year": 60727.45806584837,
+      "capture": 0.5698144416158917
+     },
+     {
+      "method": "corrected_operator",
+      "days": 359,
+      "per_mw_year": 57010.52424525458,
+      "capture": 0.5349379189198765
+     }
+    ],
+    "2024": [
+     {
+      "method": "ceiling",
+      "days": 365,
+      "per_mw_year": 120011.87042329692,
+      "capture": 1.0
+     },
+     {
+      "method": "last_week",
+      "days": 365,
+      "per_mw_year": 31803.959168008198,
+      "capture": 0.2650067785447527
+     },
+     {
+      "method": "typical_day",
+      "days": 365,
+      "per_mw_year": 49238.90484348362,
+      "capture": 0.4102836216935195
+     },
+     {
+      "method": "operator",
+      "days": 365,
+      "per_mw_year": 63733.16548052271,
+      "capture": 0.531057180058338
+     },
+     {
+      "method": "corrected_operator",
+      "days": 365,
+      "per_mw_year": 62375.385719486054,
+      "capture": 0.5197434678709719
+     }
+    ]
+   }
+  }
+ }
+}

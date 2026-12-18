@@ -1,11 +1,11 @@
-"""Command line: download, build and audit the data."""
+"""Command line: download, build and audit the data, and run the baselines."""
 
 import argparse
 import json
 from datetime import date, timedelta
 from pathlib import Path
 
-from nz_battery import audit, emi, forecasts, prices
+from nz_battery import audit, backtest, emi, forecasts, prices
 
 # Forecast files start on 2018-10-20, so delivery days start on the day after.
 FIRST_DAY = date(2018, 10, 21)
@@ -14,8 +14,9 @@ LAST_DAY = date(2026, 11, 30)
 
 def main() -> None:
     parser = argparse.ArgumentParser(prog="nz-battery")
-    parser.add_argument("command", choices=["download", "build", "audit"])
+    parser.add_argument("command", choices=["download", "build", "audit", "baselines"])
     parser.add_argument("--data-dir", type=Path, default=Path("data"))
+    parser.add_argument("--node", default="OTA2201")
     parser.add_argument("--first", type=date.fromisoformat, default=FIRST_DAY)
     parser.add_argument("--last", type=date.fromisoformat, default=LAST_DAY)
     args = parser.parse_args()
@@ -28,6 +29,10 @@ def main() -> None:
         records = forecasts.build_day_ahead(args.data_dir, args.first, args.last)
         records_path.write_text(
             json.dumps([record.__dict__ for record in records]), encoding="ascii"
+        )
+    elif args.command == "baselines":
+        backtest.development_baselines(
+            args.data_dir, args.node, Path("results") / "baselines_development.json"
         )
     else:
         saved = json.loads(records_path.read_text(encoding="ascii"))

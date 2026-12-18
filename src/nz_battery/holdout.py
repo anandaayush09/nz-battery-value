@@ -1,15 +1,17 @@
-"""Keep held-out prices closed until the evaluation plan is frozen."""
+"""Keep held-out days closed, except to the one scoring run of a frozen plan."""
 
 import subprocess
 from datetime import date
 from pathlib import Path
+
+import polars as pl
 
 HOLDOUT_START = date(2025, 1, 1)
 FREEZE_TAG = "evaluation-frozen"
 
 
 class HoldoutError(RuntimeError):
-    """Raised when held-out data is requested too early."""
+    """Raised when held-out data is requested outside the scoring run."""
 
 
 def plan_is_frozen(repo: Path) -> bool:
@@ -22,9 +24,22 @@ def plan_is_frozen(repo: Path) -> bool:
     return listed.stdout.strip() == FREEZE_TAG
 
 
-def check_access(last_day: date, *, frozen: bool) -> None:
-    if last_day >= HOLDOUT_START and not frozen:
+def check_access(last_day: date, *, frozen: bool, scoring: bool) -> None:
+    if last_day >= HOLDOUT_START and not (frozen and scoring):
         raise HoldoutError(
-            f"prices from {HOLDOUT_START} are held out until the tag "
-            f"{FREEZE_TAG} exists"
+            f"days from {HOLDOUT_START} are held out: only the scoring run may read "
+            f"them, and only once the tag {FREEZE_TAG} exists"
         )
+
+
+def read_node(
+    folder: Path, first: date, last: date, node: str, repo: Path, *, scoring: bool
+) -> pl.DataFrame:
+    """One node's rows. Analysis code reads processed data only through this."""
+    check_access(last, frozen=plan_is_frozen(repo), scoring=scoring)
+    return (
+        pl.scan_parquet(folder / "*.parquet")
+        .filter(pl.col("node") == node, pl.col("trade_date").is_between(first, last))
+        .sort("trade_date", "period")
+        .collect()
+    )

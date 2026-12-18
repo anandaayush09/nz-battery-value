@@ -1,6 +1,7 @@
 # Evaluation plan
 
-**Status: draft, 18 December 2026. Not frozen. No model has been built or scored.**
+**Status: frozen on 18 December 2026, tag `evaluation-frozen`. No model had been
+built or scored.**
 
 I fix the questions, the rules and the meaning of success here, before any
 results. Once frozen (tag `evaluation-frozen`), any change is listed at the end
@@ -22,7 +23,7 @@ Question 1 is answered first, at one grid point: `OTA2201` (Otahuhu, Auckland).
 | Power | 1 MW | chosen so results read per MW |
 | Stored energy | 2 MWh; 4 MWh reported separately | chosen |
 | Round-trip efficiency | 85%, split evenly between charging and discharging | [NREL ATB 2024](https://atb.nlr.gov/electricity/2024/utility-scale_battery_storage) |
-| Cycling | at most 2 MWh taken out of store a day (one full cycle) | the same page assumes about one cycle a day |
+| Cycling | one full cycle a day: at most the stored energy (2 or 4 MWh) taken out of store | the same page assumes about one cycle a day |
 | Cycling cost | zero; 10 and 20 NZD per MWh sent out as a check | placeholders, no source |
 | Start and end of day | empty | chosen |
 
@@ -123,7 +124,7 @@ likely to be for 699 days, so a null result can be read properly.
 
 - One command scores it once and records the code version and data checksums.
 - Code refuses held-out prices and forecasts before the plan is frozen, and
-  outside that command. This is to be built before any model.
+  outside that command. The refusal is built; the command comes later.
 - A bug found afterwards is fixed in the open: both results stay in the report.
 
 What I already know about the period: counts of rows, half hours and grid points,
@@ -150,3 +151,7 @@ These are descriptive. There is no pass mark.
 One battery, one planning rule, no reserve market income, no network charges, no
 losses beyond the round trip, no effect on prices, no battery wear beyond the
 daily cap. Revenue here is not profit.
+
+## Changes after freezing
+
+None.

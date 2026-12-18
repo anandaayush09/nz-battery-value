@@ -6,7 +6,7 @@ from pathlib import Path
 import pandera.polars as pa
 import polars as pl
 
-from nz_battery.holdout import check_access, plan_is_frozen
+from nz_battery.holdout import read_node
 
 COLUMNS = {
     "TradingDate": "trade_date",
@@ -75,13 +75,14 @@ def build_prices(data_dir: Path) -> int:
 
 
 def load_prices(
-    data_dir: Path, first: date, last: date, node: str, repo: Path = Path(".")
+    data_dir: Path,
+    first: date,
+    last: date,
+    node: str,
+    repo: Path = Path("."),
+    *,
+    scoring: bool = False,
 ) -> pl.DataFrame:
-    """Prices of one node. Held-out days are refused until the plan is frozen."""
-    check_access(last, frozen=plan_is_frozen(repo))
-    return (
-        pl.scan_parquet(data_dir / "processed" / "prices" / "*.parquet")
-        .filter(pl.col("node") == node, pl.col("trade_date").is_between(first, last))
-        .sort("trade_date", "period")
-        .collect()
-    )
+    """Prices of one node. Held-out days open only for the scoring run."""
+    folder = data_dir / "processed" / "prices"
+    return read_node(folder, first, last, node, repo, scoring=scoring)

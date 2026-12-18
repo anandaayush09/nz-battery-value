@@ -10,6 +10,7 @@ from pathlib import Path
 
 import polars as pl
 
+from nz_battery.holdout import read_node
 from nz_battery.timegrid import days, periods_in_day
 
 # The plan for day D is fixed at 15:00 on D-1. A run counts only if it is stamped
@@ -132,6 +133,20 @@ def build_day_ahead(data_dir: Path, first: date, last: date) -> list[DayRecord]:
             month = []
             print(f"forecasts built to {day}", flush=True)
     return records
+
+
+def load_day_ahead(
+    data_dir: Path,
+    first: date,
+    last: date,
+    node: str,
+    repo: Path = Path("."),
+    *,
+    scoring: bool = False,
+) -> pl.DataFrame:
+    """Day-ahead forecasts of one node, behind the same lock as the prices."""
+    folder = data_dir / "processed" / "day_ahead"
+    return read_node(folder, first, last, node, repo, scoring=scoring)
 
 
 def clock_change_run_hours(

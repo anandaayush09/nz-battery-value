@@ -161,3 +161,20 @@ baselines, before any model; no rule above changes):
   delivery. The correction uses those of them that have an operator forecast.
 - When a copied day lacks a half hour (clocks went forward), the half hour before
   it is used. When it has one twice (clocks went back), their average is used.
+
+**18 December 2026, details settled while building the models** (fixed before the
+first model run and not changed since; no rule above changes):
+
+- A day is used for fitting only when the 28 days of prices behind it are
+  complete. The price files start on 1 October 2018, so the first day fitted is
+  30 October 2018, not 21 October.
+- Ridge is one regression for each half hour, with inputs standardised on the
+  training rows and weekday as seven indicators. The penalty is 1, 10 or 100.
+- LightGBM tries 15, 31 and 63 leaves, with 400 trees, a learning rate of 0.05
+  and at least 50 rows per leaf. The last three are my own choice, not tuned.
+- Prices are tried as they are and after an asinh transform scaled on the
+  training rows. With and without the operator forecast, that is 24 variants.
+- The scoring command is now built. `nz-battery score --held-out` is the single
+  held-out run; it also stops if any held-out day is incomplete. Without the flag
+  it rehearses the same steps on 2024.
+

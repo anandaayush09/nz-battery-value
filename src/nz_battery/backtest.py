@@ -39,12 +39,20 @@ def complete_days(frame: pl.DataFrame) -> dict[date, np.ndarray]:
 
 
 def load(
-    data_dir: Path, first: date, last: date, node: str
+    data_dir: Path,
+    first: date,
+    last: date,
+    node: str,
+    repo: Path = Path("."),
+    *,
+    scoring: bool = False,
 ) -> tuple[dict[date, np.ndarray], dict[date, np.ndarray]]:
     """Actual prices and operator forecasts. The holdout lock applies to both."""
     loaders: tuple[Callable[..., pl.DataFrame], ...] = (load_prices, load_day_ahead)
     actual, operator = (
-        complete_days(loader(data_dir, first - HISTORY, last, node))
+        complete_days(
+            loader(data_dir, first - HISTORY, last, node, repo, scoring=scoring)
+        )
         for loader in loaders
     )
     return actual, operator

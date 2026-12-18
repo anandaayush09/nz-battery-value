@@ -178,3 +178,15 @@ first model run and not changed since; no rule above changes):
   held-out run; it also stops if any held-out day is incomplete. Without the flag
   it rehearses the same steps on 2024.
 
+## Outcome
+
+The held-out run was made once, on 18 December 2026, from commit eb1918c
+([result](../results/holdout.json)). At 2 MWh the final model, ridge with the
+operator forecast, earned more than the operator forecast (3,080 NZD per MW per
+year, 95% interval 932 to 5,665) and more than the corrected one (4,049, 1,979 to
+6,513). By the table above: the model adds value beyond the published forecast
+and a simple correction of it.
+
+Ten days give 72% of the gain over the operator forecast. No rule, setting or
+feature has been changed since the run.
+

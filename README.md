@@ -10,7 +10,8 @@ I study both questions on New Zealand's half-hourly nodal electricity prices.
 
 The data is downloaded, checked and described in the
 [data card](docs/data_card.md). There are no forecasting or battery results yet.
-I will write the evaluation plan and fix it before I score any model.
+The [evaluation plan](docs/evaluation_plan.md) is fixed before any model is
+scored.
 
 ## Approach
 

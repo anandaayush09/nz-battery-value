@@ -1,6 +1,8 @@
 import gzip
 import io
+import re
 import zipfile
+from collections.abc import Callable
 from datetime import date, datetime
 from pathlib import Path
 
@@ -8,6 +10,7 @@ import polars as pl
 import pytest
 from pandera.errors import SchemaError
 
+import nz_battery
 from nz_battery import audit, emi, forecasts, holdout, prices, timegrid
 
 HEADER = "TradingDate,TradingPeriod,PointOfConnection,DollarsPerMegawattHour\n"
@@ -56,11 +59,45 @@ def test_price_file_is_typed_and_duplicates_are_refused() -> None:
         prices.read_price_csv((HEADER + row + row).encode())
 
 
-def test_holdout_is_closed_until_the_plan_is_frozen() -> None:
-    holdout.check_access(date(2024, 12, 31), frozen=False)
+def test_holdout_opens_only_for_the_scoring_run_of_a_frozen_plan() -> None:
+    holdout.check_access(date(2024, 12, 31), frozen=False, scoring=False)
+    for frozen, scoring in [(False, False), (False, True), (True, False)]:
+        with pytest.raises(holdout.HoldoutError):
+            holdout.check_access(date(2025, 1, 1), frozen=frozen, scoring=scoring)
+    holdout.check_access(date(2025, 1, 1), frozen=True, scoring=True)
+
+
+@pytest.mark.parametrize(
+    ("load", "folder"),
+    [(prices.load_prices, "prices"), (forecasts.load_day_ahead, "day_ahead")],
+)
+def test_both_loaders_are_behind_the_lock(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+    load: Callable[..., pl.DataFrame],
+    folder: str,
+) -> None:
+    day = date(2025, 1, 1)
+    out = tmp_path / "processed" / folder
+    out.mkdir(parents=True)
+    pl.DataFrame(
+        {"node": ["OTA2201"], "trade_date": [day], "period": [1], "price": [10.0]}
+    ).write_parquet(out / "202501.parquet")
+    monkeypatch.setattr(holdout, "plan_is_frozen", lambda repo: True)
     with pytest.raises(holdout.HoldoutError):
-        holdout.check_access(date(2025, 1, 1), frozen=False)
-    holdout.check_access(date(2025, 1, 1), frozen=True)
+        load(tmp_path, day, day, "OTA2201")
+    assert load(tmp_path, day, day, "OTA2201", scoring=True).height == 1
+
+
+def test_no_other_module_reads_processed_data_itself() -> None:
+    package = Path(nz_battery.__file__).parent
+    readers = {
+        module.name
+        for module in package.glob("*.py")
+        if re.search(r"(read|scan)_parquet", module.read_text(encoding="utf-8"))
+    }
+    # The audit reads only node, day and half hour, never a price.
+    assert readers == {"holdout.py", "audit.py"}
 
 
 def run_file(stamp: datetime, day: date, periods: int, price: float) -> str:

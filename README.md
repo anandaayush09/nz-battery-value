@@ -1,0 +1,45 @@
+# nz-battery-value
+
+How much more money can a grid battery make with a better price forecast than
+the one the system operator already publishes for free? And if I pick a
+location on last year's ranking, how much do I lose this year?
+
+I study both questions on New Zealand's half-hourly nodal electricity prices.
+
+## Status
+
+Set-up only. The package is empty and there are no results yet. I will write
+the evaluation plan and fix it before I score any model.
+
+## Approach
+
+1. One grid point first (OTA2201, Auckland), with a 1 MW / 2 MWh battery that
+   is too small to move prices.
+2. A linear program chooses when to charge and discharge. The ceiling is the
+   same program run with perfect knowledge of prices.
+3. My forecasts are compared with simple baselines and with the operator's
+   published forecast, using only information available at decision time.
+4. The last stretch of data is held out and scored once.
+5. Then the same work on every grid point with usable history.
+
+New Zealand has no day-ahead auction. Fixing tomorrow's battery plan the day
+before is a rule of this study, not of the market.
+
+## Data
+
+Prices and operator forecasts come from the Electricity Authority's EMI site,
+licensed CC BY 4.0: www.emi.ea.govt.nz provided by the Electricity Authority
+(New Zealand). Downloaded files are not stored in this repository.
+
+## Run
+
+You need [uv](https://docs.astral.sh/uv/) and Python 3.12 or newer.
+
+```
+uv sync --locked
+uv run pytest
+```
+
+## Licence
+
+Code: MIT, see [LICENSE](LICENSE). Data keeps its own licence, given above.

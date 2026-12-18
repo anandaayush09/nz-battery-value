@@ -8,8 +8,9 @@ I study both questions on New Zealand's half-hourly nodal electricity prices.
 
 ## Status
 
-Set-up only. The package is empty and there are no results yet. I will write
-the evaluation plan and fix it before I score any model.
+The data is downloaded, checked and described in the
+[data card](docs/data_card.md). There are no forecasting or battery results yet.
+I will write the evaluation plan and fix it before I score any model.
 
 ## Approach
 
@@ -38,6 +39,14 @@ You need [uv](https://docs.astral.sh/uv/) and Python 3.12 or newer.
 ```
 uv sync --locked
 uv run pytest
+```
+
+To fetch and check the data (about 4 GB):
+
+```
+uv run nz-battery download
+uv run nz-battery build
+uv run nz-battery audit
 ```
 
 ## Licence

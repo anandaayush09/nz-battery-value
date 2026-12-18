@@ -15,35 +15,10 @@
  "day_ahead_forecasts": {
   "days": 2963,
   "status": {
-   "ok": 2955,
-   "no_run_before_cutoff": 3,
+   "ok": 2958,
    "no_file": 5
   },
   "failed_days": [
-   {
-    "day": "2020-08-08",
-    "status": "no_run_before_cutoff",
-    "run_time": null,
-    "expected_periods": 48,
-    "nodes": 0,
-    "complete_nodes": 0
-   },
-   {
-    "day": "2020-08-09",
-    "status": "no_run_before_cutoff",
-    "run_time": null,
-    "expected_periods": 48,
-    "nodes": 0,
-    "complete_nodes": 0
-   },
-   {
-    "day": "2020-08-10",
-    "status": "no_run_before_cutoff",
-    "run_time": null,
-    "expected_periods": 48,
-    "nodes": 0,
-    "complete_nodes": 0
-   },
    {
     "day": "2023-02-24",
     "status": "no_file",
@@ -90,7 +65,7 @@
    "10": 4,
    "12": 6,
    "13": 1,
-   "14": 2943
+   "14": 2946
   },
   "days_with_incomplete_nodes": 9,
   "incomplete_examples": [

@@ -1,3 +1,4 @@
+import gzip
 import io
 import zipfile
 from datetime import date, datetime
@@ -101,6 +102,17 @@ def test_a_late_stamp_inside_an_early_file_is_not_used(tmp_path: Path) -> None:
     frame, record = forecasts.day_ahead(tmp_path, day)
     assert frame is None
     assert record.status == "no_run_before_cutoff"
+
+
+def test_a_gzipped_run_inside_the_zip_is_read(tmp_path: Path) -> None:
+    day = date(2024, 6, 2)
+    text = run_file(datetime(2024, 6, 1, 14, 10), day, 48, 5.0)
+    path = forecasts.zip_path(tmp_path, date(2024, 6, 1))
+    path.parent.mkdir(parents=True)
+    with zipfile.ZipFile(path, "w") as archive:
+        archive.writestr("PRSL20240601141000.csv.gz", gzip.compress(text.encode()))
+    record = forecasts.day_ahead(tmp_path, day)[1]
+    assert (record.status, record.complete_nodes) == ("ok", 1)
 
 
 def test_missing_and_short_days_are_reported(tmp_path: Path) -> None:

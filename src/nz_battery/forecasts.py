@@ -1,5 +1,6 @@
 """Pick the operator forecast that was available when tomorrow had to be planned."""
 
+import gzip
 import re
 import zipfile
 from collections.abc import Iterable
@@ -15,7 +16,8 @@ from nz_battery.timegrid import days, periods_in_day
 # by 14:30, which leaves half an hour for publication.
 CUTOFF = time(14, 30)
 COLUMNS = ["node", "trade_date", "period", "price", "run_time", "price_type"]
-RUN_NAME = re.compile(r"PRSL\d{8}(\d{6})\.csv")
+# A few daily zips (7 to 9 August 2020) hold gzipped runs.
+RUN_NAME = re.compile(r"PRSL\d{8}(\d{6})\.csv(\.gz)?")
 MAX_RUN_BYTES = 20_000_000
 
 
@@ -44,9 +46,13 @@ def run_times(archive: zipfile.ZipFile) -> list[tuple[time, str]]:
 
 
 def read_member(archive: zipfile.ZipFile, member: str) -> bytes:
-    if archive.getinfo(member).file_size > MAX_RUN_BYTES:
+    """One run file as CSV bytes, with a cap on its unpacked size."""
+    with archive.open(member) as handle:
+        source = gzip.GzipFile(fileobj=handle) if member.endswith(".gz") else handle
+        data = source.read(MAX_RUN_BYTES + 1)
+    if len(data) > MAX_RUN_BYTES:
         raise ValueError(f"{member} is unexpectedly large")
-    return archive.read(member)
+    return data
 
 
 def latest_run(archive: zipfile.ZipFile, cutoff: datetime) -> pl.DataFrame | None:

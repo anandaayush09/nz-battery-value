@@ -47,10 +47,12 @@ Full figures are in [data_audit.json](../results/data_audit.json).
 
 **Forecasts**, 2,963 delivery days
 
-- 2,955 days have a usable run, 2,943 of them the run made just after 14:00.
-- 8 days have none: 8 to 10 August 2020 (no run before the cut-off), 24 to 27
-  February 2023 and 11 August 2024 (no file).
-- On 9 of the 2,955 days the run does not cover every grid point for the whole day. On 5
+- 2,958 days have a usable run, 2,946 of them the run made just after 14:00.
+- 5 days have none, because there is no file: 24 to 27 February 2023 and
+  11 August 2024.
+- The zips for 7 to 9 August 2020 hold gzipped run files. They are read like the
+  others.
+- On 9 of the 2,958 days the run does not cover every grid point for the whole day. On 5
   of those the newest run is from the morning and does not reach midnight.
 
 How these days are treated is fixed in the evaluation plan, before any scoring.

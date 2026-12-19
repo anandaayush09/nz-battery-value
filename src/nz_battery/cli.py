@@ -10,10 +10,15 @@ from nz_battery import (
     backtest,
     emi,
     forecasts,
+    nodes,
     prices,
     ranking,
     scoring,
+    sensitivity,
+    shared,
+    spread,
     study,
+    timing,
 )
 
 # Forecast files start on 2018-10-20, so delivery days start on the day after.
@@ -33,10 +38,18 @@ def main() -> None:
             "models",
             "score",
             "rank",
+            "spread",
+            "sensitivity",
+            "nodes",
+            "timing",
+            "shared",
         ],
     )
     parser.add_argument(
-        "--workers", type=int, default=3, help="rank: processes to run side by side"
+        "--workers",
+        type=int,
+        default=3,
+        help="rank, spread, sensitivity: processes side by side",
     )
     parser.add_argument(
         "--held-out",
@@ -64,6 +77,17 @@ def main() -> None:
         )
     elif args.command == "rank":
         print(f"written to {ranking.run_ranking(args.data_dir, args.workers)}")
+    elif args.command == "spread":
+        print(f"written to {spread.run_spread(args.data_dir, args.workers)}")
+    elif args.command == "sensitivity":
+        out = sensitivity.run_sensitivity(args.data_dir, args.node, args.workers)
+        print(f"written to {out}")
+    elif args.command == "nodes":
+        print(f"written to {nodes.run_nodes(args.data_dir, args.first, args.last)}")
+    elif args.command == "timing":
+        print(f"written to {timing.run_timing(args.data_dir, args.node)}")
+    elif args.command == "shared":
+        print(f"written to {shared.run_shared(args.data_dir, args.workers)}")
     elif args.command == "score":
         run_it = scoring.run_holdout if args.held_out else scoring.rehearse
         print(f"written to {run_it(args.data_dir, args.node)}")

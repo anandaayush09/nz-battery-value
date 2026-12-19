@@ -1,0 +1,1206 @@
+{
+ "first": "2021-01-01",
+ "last": "2024-12-31",
+ "model": {
+  "name": "ridge_with_operator",
+  "transform": "asinh",
+  "size": 100
+ },
+ "chosen_at": "OTA2201",
+ "units": "NZD per MW per year, 1 MW / 2 MWh",
+ "days_counted": 1450,
+ "all_grid_points": {
+  "grid_points": 232,
+  "where_the_model_earns_more": 229,
+  "added_lowest_quarter_median_highest_quarter_highest": [
+   -208.7570057470657,
+   2085.320469852064,
+   3880.8518484116285,
+   4670.450726780828,
+   5419.247045242781
+  ],
+  "mean_added": 3399.790707747743,
+  "mean_added_interval_95": [
+   1746.4337867286092,
+   5055.276959380195
+  ]
+ },
+ "one_per_site": {
+  "grid_points": 162,
+  "where_the_model_earns_more": 159,
+  "added_lowest_quarter_median_highest_quarter_highest": [
+   -208.7570057470657,
+   2093.006275846512,
+   3801.3822503629417,
+   4674.937646656121,
+   5343.0797839398
+  ],
+  "mean_added": 3375.1529373564717,
+  "mean_added_interval_95": [
+   1718.760049604002,
+   5025.895459926808
+  ]
+ },
+ "revenue": {
+  "ABY0111": {
+   "ceiling": 81916.7,
+   "operator": 37258.0,
+   "model": 39501.9
+  },
+  "ALB0331": {
+   "ceiling": 107709.3,
+   "operator": 60787.3,
+   "model": 65472.1
+  },
+  "ALB1101": {
+   "ceiling": 107474.9,
+   "operator": 60585.2,
+   "model": 65265.6
+  },
+  "APS0111": {
+   "ceiling": 88782.1,
+   "operator": 45758.0,
+   "model": 46501.6
+  },
+  "ARA2201": {
+   "ceiling": 95409.2,
+   "operator": 51677.7,
+   "model": 56201.0
+  },
+  "ARG1101": {
+   "ceiling": 95761.0,
+   "operator": 49150.2,
+   "model": 50364.3
+  },
+  "ARI1101": {
+   "ceiling": 91868.5,
+   "operator": 47218.2,
+   "model": 52310.3
+  },
+  "ARI1102": {
+   "ceiling": 98544.1,
+   "operator": 52907.9,
+   "model": 57831.0
+  },
+  "ASB0661": {
+   "ceiling": 87486.1,
+   "operator": 42840.6,
+   "model": 45020.8
+  },
+  "ASY0111": {
+   "ceiling": 95254.2,
+   "operator": 49027.4,
+   "model": 49121.0
+  },
+  "ATI2201": {
+   "ceiling": 95984.1,
+   "operator": 51861.5,
+   "model": 56570.7
+  },
+  "AVI2201": {
+   "ceiling": 82079.0,
+   "operator": 38793.7,
+   "model": 41216.8
+  },
+  "BAL0331": {
+   "ceiling": 84381.8,
+   "operator": 37762.6,
+   "model": 40120.6
+  },
+  "BDE0111": {
+   "ceiling": 84585.4,
+   "operator": 37763.3,
+   "model": 39742.8
+  },
+  "BEN2201": {
+   "ceiling": 82289.0,
+   "operator": 39481.9,
+   "model": 41738.0
+  },
+  "BEN2202": {
+   "ceiling": 82289.0,
+   "operator": 39481.9,
+   "model": 41738.0
+  },
+  "BLN0331": {
+   "ceiling": 100762.0,
+   "operator": 54302.4,
+   "model": 55279.7
+  },
+  "BOB1101": {
+   "ceiling": 106859.6,
+   "operator": 59931.5,
+   "model": 65008.3
+  },
+  "BPD1101": {
+   "ceiling": 85758.6,
+   "operator": 40475.1,
+   "model": 42840.5
+  },
+  "BPE0331": {
+   "ceiling": 94297.0,
+   "operator": 48786.8,
+   "model": 52338.4
+  },
+  "BPE0551": {
+   "ceiling": 92864.9,
+   "operator": 47765.7,
+   "model": 51546.5
+  },
+  "BPE2201": {
+   "ceiling": 93816.4,
+   "operator": 48396.2,
+   "model": 52002.1
+  },
+  "BPT1101": {
+   "ceiling": 84455.5,
+   "operator": 40330.0,
+   "model": 41794.5
+  },
+  "BRB0331": {
+   "ceiling": 109811.0,
+   "operator": 62376.6,
+   "model": 67114.1
+  },
+  "BRK0331": {
+   "ceiling": 94386.2,
+   "operator": 48714.7,
+   "model": 52206.7
+  },
+  "BRY0661": {
+   "ceiling": 90104.5,
+   "operator": 45053.9,
+   "model": 46895.2
+  },
+  "BWK1101": {
+   "ceiling": 79801.2,
+   "operator": 35370.5,
+   "model": 37458.3
+  },
+  "CBG0111": {
+   "ceiling": 103898.1,
+   "operator": 57827.2,
+   "model": 62433.9
+  },
+  "CLH0111": {
+   "ceiling": 86624.9,
+   "operator": 44233.0,
+   "model": 44342.2
+  },
+  "CML0331": {
+   "ceiling": 80917.6,
+   "operator": 37279.8,
+   "model": 39416.6
+  },
+  "COL0111": {
+   "ceiling": 84425.1,
+   "operator": 42382.6,
+   "model": 43095.7
+  },
+  "COL0661": {
+   "ceiling": 85048.9,
+   "operator": 42850.5,
+   "model": 43650.3
+  },
+  "CPK0111": {
+   "ceiling": 94696.3,
+   "operator": 48616.1,
+   "model": 52185.9
+  },
+  "CPK0331": {
+   "ceiling": 94141.8,
+   "operator": 48231.5,
+   "model": 51698.7
+  },
+  "CST0331": {
+   "ceiling": 93318.6,
+   "operator": 46783.3,
+   "model": 51735.5
+  },
+  "CUL0331": {
+   "ceiling": 92536.6,
+   "operator": 47065.4,
+   "model": 48111.9
+  },
+  "CUL0661": {
+   "ceiling": 92655.1,
+   "operator": 47052.4,
+   "model": 48047.6
+  },
+  "CYD0331": {
+   "ceiling": 80740.0,
+   "operator": 36082.9,
+   "model": 38395.6
+  },
+  "CYD2201": {
+   "ceiling": 80751.5,
+   "operator": 36064.8,
+   "model": 38408.7
+  },
+  "DOB0331": {
+   "ceiling": 96806.6,
+   "operator": 50664.7,
+   "model": 52099.8
+  },
+  "DOB0661": {
+   "ceiling": 96667.8,
+   "operator": 50580.4,
+   "model": 52053.6
+  },
+  "DVK0111": {
+   "ceiling": 98512.9,
+   "operator": 52051.7,
+   "model": 55719.0
+  },
+  "EDG0331": {
+   "ceiling": 96140.0,
+   "operator": 51806.1,
+   "model": 56860.2
+  },
+  "EDN0331": {
+   "ceiling": 84949.5,
+   "operator": 38015.4,
+   "model": 39872.7
+  },
+  "FHL0331": {
+   "ceiling": 116758.4,
+   "operator": 59536.0,
+   "model": 62855.2
+  },
+  "FKN0331": {
+   "ceiling": 84149.8,
+   "operator": 40127.1,
+   "model": 42002.2
+  },
+  "GFD0331": {
+   "ceiling": 93647.6,
+   "operator": 47776.1,
+   "model": 51158.6
+  },
+  "GLN0331": {
+   "ceiling": 105658.6,
+   "operator": 58729.7,
+   "model": 63541.1
+  },
+  "GLN0332": {
+   "ceiling": 105445.3,
+   "operator": 58797.1,
+   "model": 63431.6
+  },
+  "GOR0331": {
+   "ceiling": 83612.7,
+   "operator": 37212.8,
+   "model": 39060.4
+  },
+  "GYM0661": {
+   "ceiling": 96813.4,
+   "operator": 51006.5,
+   "model": 52236.4
+  },
+  "GYT0331": {
+   "ceiling": 96392.0,
+   "operator": 49888.2,
+   "model": 53385.2
+  },
+  "HAM0111": {
+   "ceiling": 102926.8,
+   "operator": 56902.5,
+   "model": 61369.1
+  },
+  "HAM0331": {
+   "ceiling": 102939.9,
+   "operator": 56998.7,
+   "model": 61558.5
+  },
+  "HAM0551": {
+   "ceiling": 101475.0,
+   "operator": 55994.6,
+   "model": 60584.0
+  },
+  "HAM2201": {
+   "ceiling": 102451.3,
+   "operator": 56502.8,
+   "model": 61137.2
+  },
+  "HAY0111": {
+   "ceiling": 93492.7,
+   "operator": 47595.4,
+   "model": 51096.2
+  },
+  "HAY0331": {
+   "ceiling": 93280.1,
+   "operator": 47479.9,
+   "model": 50887.0
+  },
+  "HAY1101": {
+   "ceiling": 93067.3,
+   "operator": 47179.2,
+   "model": 50983.8
+  },
+  "HAY2201": {
+   "ceiling": 92895.9,
+   "operator": 47167.0,
+   "model": 50542.4
+  },
+  "HEN0331": {
+   "ceiling": 107657.5,
+   "operator": 60696.5,
+   "model": 65452.7
+  },
+  "HEN2201": {
+   "ceiling": 107127.0,
+   "operator": 60225.8,
+   "model": 64968.1
+  },
+  "HEP0331": {
+   "ceiling": 108241.7,
+   "operator": 61170.8,
+   "model": 65916.9
+  },
+  "HIN0331": {
+   "ceiling": 105430.9,
+   "operator": 59015.1,
+   "model": 63585.6
+  },
+  "HKK0661": {
+   "ceiling": 93502.3,
+   "operator": 48661.8,
+   "model": 50023.0
+  },
+  "HLY0331": {
+   "ceiling": 102507.2,
+   "operator": 56668.7,
+   "model": 61149.5
+  },
+  "HLY2201": {
+   "ceiling": 102401.7,
+   "operator": 56548.8,
+   "model": 61102.4
+  },
+  "HOB1101": {
+   "ceiling": 106573.0,
+   "operator": 59654.0,
+   "model": 64436.9
+  },
+  "HOR0331": {
+   "ceiling": 90844.4,
+   "operator": 46519.6,
+   "model": 46772.2
+  },
+  "HOR0661": {
+   "ceiling": 90376.2,
+   "operator": 46168.5,
+   "model": 46349.1
+  },
+  "HTI0331": {
+   "ceiling": 102806.8,
+   "operator": 56483.0,
+   "model": 61147.4
+  },
+  "HUI0331": {
+   "ceiling": 93186.5,
+   "operator": 46361.7,
+   "model": 51404.4
+  },
+  "HWA0331": {
+   "ceiling": 93143.7,
+   "operator": 47653.3,
+   "model": 52306.5
+  },
+  "HWA0332": {
+   "ceiling": 93091.6,
+   "operator": 47494.7,
+   "model": 51657.8
+  },
+  "HWA1101": {
+   "ceiling": 92856.8,
+   "operator": 47365.4,
+   "model": 51498.4
+  },
+  "HWA1102": {
+   "ceiling": 92830.3,
+   "operator": 47382.4,
+   "model": 51520.8
+  },
+  "HWB0331": {
+   "ceiling": 81894.1,
+   "operator": 36822.3,
+   "model": 38962.1
+  },
+  "HWB1101": {
+   "ceiling": 81513.2,
+   "operator": 36570.3,
+   "model": 38779.1
+  },
+  "HWB2201": {
+   "ceiling": 81796.3,
+   "operator": 36620.8,
+   "model": 38729.5
+  },
+  "INV0331": {
+   "ceiling": 83868.6,
+   "operator": 37384.6,
+   "model": 39241.7
+  },
+  "INV2201": {
+   "ceiling": 83694.4,
+   "operator": 37200.1,
+   "model": 39151.3
+  },
+  "INV2202": {
+   "ceiling": 83694.4,
+   "operator": 37200.1,
+   "model": 39098.6
+  },
+  "ISL0331": {
+   "ceiling": 90427.9,
+   "operator": 45187.4,
+   "model": 47082.2
+  },
+  "ISL0661": {
+   "ceiling": 90641.8,
+   "operator": 45698.5,
+   "model": 45744.0
+  },
+  "ISL2201": {
+   "ceiling": 90171.1,
+   "operator": 45059.3,
+   "model": 46901.6
+  },
+  "KAI0111": {
+   "ceiling": 97319.1,
+   "operator": 50752.7,
+   "model": 50730.4
+  },
+  "KAW0111": {
+   "ceiling": 94182.5,
+   "operator": 50511.0,
+   "model": 55257.3
+  },
+  "KAW0112": {
+   "ceiling": 94222.6,
+   "operator": 50367.6,
+   "model": 55210.3
+  },
+  "KAW1101": {
+   "ceiling": 94346.0,
+   "operator": 50604.6,
+   "model": 55582.9
+  },
+  "KAW2201": {
+   "ceiling": 94868.3,
+   "operator": 50884.1,
+   "model": 55799.1
+  },
+  "KBY0661": {
+   "ceiling": 90803.8,
+   "operator": 46020.1,
+   "model": 46481.9
+  },
+  "KBY0662": {
+   "ceiling": 90809.2,
+   "operator": 46000.2,
+   "model": 46522.7
+  },
+  "KIK0111": {
+   "ceiling": 94781.7,
+   "operator": 48772.5,
+   "model": 49724.6
+  },
+  "KIK2201": {
+   "ceiling": 94787.0,
+   "operator": 48931.6,
+   "model": 50200.2
+  },
+  "KIN0111": {
+   "ceiling": 95929.4,
+   "operator": 50449.2,
+   "model": 55639.1
+  },
+  "KIN0112": {
+   "ceiling": 95420.6,
+   "operator": 50193.9,
+   "model": 55381.6
+  },
+  "KIN0113": {
+   "ceiling": 96086.4,
+   "operator": 50494.2,
+   "model": 55913.5
+  },
+  "KIN0331": {
+   "ceiling": 96048.2,
+   "operator": 50620.2,
+   "model": 55963.3
+  },
+  "KMO0331": {
+   "ceiling": 98637.6,
+   "operator": 54126.3,
+   "model": 58880.9
+  },
+  "KOE1101": {
+   "ceiling": 113404.5,
+   "operator": 66662.7,
+   "model": 71281.3
+  },
+  "KPA1101": {
+   "ceiling": 93524.4,
+   "operator": 47991.0,
+   "model": 51753.0
+  },
+  "KPO1101": {
+   "ceiling": 102886.7,
+   "operator": 56871.8,
+   "model": 61493.2
+  },
+  "KPU0661": {
+   "ceiling": 110092.8,
+   "operator": 62485.1,
+   "model": 67201.4
+  },
+  "KUM0661": {
+   "ceiling": 92795.3,
+   "operator": 48191.5,
+   "model": 49239.2
+  },
+  "KWA0111": {
+   "ceiling": 93781.8,
+   "operator": 47774.6,
+   "model": 51423.6
+  },
+  "LFD1101": {
+   "ceiling": 96098.9,
+   "operator": 51042.2,
+   "model": 56321.8
+  },
+  "LFD1102": {
+   "ceiling": 96090.8,
+   "operator": 51038.4,
+   "model": 56307.4
+  },
+  "LTN0331": {
+   "ceiling": 94037.0,
+   "operator": 48604.3,
+   "model": 51995.8
+  },
+  "MAN2201": {
+   "ceiling": 79659.1,
+   "operator": 34815.8,
+   "model": 36338.7
+  },
+  "MAT1101": {
+   "ceiling": 93422.3,
+   "operator": 49705.8,
+   "model": 54533.9
+  },
+  "MCH0111": {
+   "ceiling": 95312.2,
+   "operator": 49367.6,
+   "model": 50741.1
+  },
+  "MDN1101": {
+   "ceiling": 110215.3,
+   "operator": 62781.4,
+   "model": 67517.8
+  },
+  "MDN2201": {
+   "ceiling": 109684.6,
+   "operator": 62300.2,
+   "model": 67054.6
+  },
+  "MGM0331": {
+   "ceiling": 97357.8,
+   "operator": 51108.4,
+   "model": 54818.3
+  },
+  "MHO0331": {
+   "ceiling": 96572.7,
+   "operator": 48933.8,
+   "model": 54147.3
+  },
+  "MKE1101": {
+   "ceiling": 91729.7,
+   "operator": 44315.4,
+   "model": 49282.6
+  },
+  "MLG0111": {
+   "ceiling": 94078.4,
+   "operator": 48187.8,
+   "model": 51567.3
+  },
+  "MLG0331": {
+   "ceiling": 94094.0,
+   "operator": 47981.0,
+   "model": 51612.5
+  },
+  "MNG0331": {
+   "ceiling": 106773.7,
+   "operator": 59750.8,
+   "model": 64495.1
+  },
+  "MNG1101": {
+   "ceiling": 106431.3,
+   "operator": 59454.3,
+   "model": 64228.0
+  },
+  "MNI0111": {
+   "ceiling": 92819.1,
+   "operator": 45678.3,
+   "model": 50647.4
+  },
+  "MPE1101": {
+   "ceiling": 112109.5,
+   "operator": 64496.1,
+   "model": 69303.3
+  },
+  "MST0331": {
+   "ceiling": 97157.3,
+   "operator": 50781.8,
+   "model": 54402.5
+  },
+  "MTI2201": {
+   "ceiling": 96187.1,
+   "operator": 51901.5,
+   "model": 56502.1
+  },
+  "MTM0331": {
+   "ceiling": 99578.1,
+   "operator": 54833.6,
+   "model": 59621.6
+  },
+  "MTN0331": {
+   "ceiling": 94716.1,
+   "operator": 48984.2,
+   "model": 52867.6
+  },
+  "MTO0331": {
+   "ceiling": 115269.4,
+   "operator": 67438.2,
+   "model": 71777.3
+  },
+  "MTR0331": {
+   "ceiling": 97591.1,
+   "operator": 51506.0,
+   "model": 55288.7
+  },
+  "NAP2201": {
+   "ceiling": 94514.8,
+   "operator": 51158.3,
+   "model": 55435.2
+  },
+  "NAP2202": {
+   "ceiling": 95176.9,
+   "operator": 51537.2,
+   "model": 56151.5
+  },
+  "NMA0331": {
+   "ceiling": 82990.9,
+   "operator": 36355.3,
+   "model": 38362.6
+  },
+  "NPK0331": {
+   "ceiling": 99434.5,
+   "operator": 53114.9,
+   "model": 56993.2
+  },
+  "NSY0331": {
+   "ceiling": 83249.4,
+   "operator": 38494.6,
+   "model": 40199.4
+  },
+  "OAM0331": {
+   "ceiling": 88577.4,
+   "operator": 42758.8,
+   "model": 45227.0
+  },
+  "OHA2201": {
+   "ceiling": 82117.8,
+   "operator": 39145.3,
+   "model": 41163.6
+  },
+  "OHB2201": {
+   "ceiling": 82212.4,
+   "operator": 39236.5,
+   "model": 41355.6
+  },
+  "OHC2201": {
+   "ceiling": 82149.3,
+   "operator": 39052.7,
+   "model": 41342.3
+  },
+  "OHK2201": {
+   "ceiling": 95558.3,
+   "operator": 51190.7,
+   "model": 56198.1
+  },
+  "OKI2201": {
+   "ceiling": 94003.0,
+   "operator": 50696.8,
+   "model": 55622.0
+  },
+  "OKN0111": {
+   "ceiling": 99221.7,
+   "operator": 53106.0,
+   "model": 56957.0
+  },
+  "ONG0331": {
+   "ceiling": 99918.9,
+   "operator": 53952.5,
+   "model": 57888.8
+  },
+  "OPK0331": {
+   "ceiling": 93915.2,
+   "operator": 47867.4,
+   "model": 52341.4
+  },
+  "ORO1101": {
+   "ceiling": 95139.8,
+   "operator": 49038.4,
+   "model": 49302.1
+  },
+  "ORO1102": {
+   "ceiling": 95878.4,
+   "operator": 49747.0,
+   "model": 51249.6
+  },
+  "OTA0221": {
+   "ceiling": 106319.1,
+   "operator": 59561.8,
+   "model": 64216.6
+  },
+  "OTA2201": {
+   "ceiling": 105891.0,
+   "operator": 59193.5,
+   "model": 63863.1
+  },
+  "OTI0111": {
+   "ceiling": 90095.3,
+   "operator": 46562.1,
+   "model": 47420.5
+  },
+  "OWH0111": {
+   "ceiling": 98044.2,
+   "operator": 53701.5,
+   "model": 58393.2
+  },
+  "PAK0331": {
+   "ceiling": 106144.6,
+   "operator": 59527.7,
+   "model": 64142.3
+  },
+  "PAO1101": {
+   "ceiling": 106080.7,
+   "operator": 59305.9,
+   "model": 64047.2
+  },
+  "PEN0221": {
+   "ceiling": 107139.9,
+   "operator": 60176.8,
+   "model": 64866.4
+  },
+  "PEN0251": {
+   "ceiling": 106499.3,
+   "operator": 59741.8,
+   "model": 64130.5
+  },
+  "PEN0331": {
+   "ceiling": 106864.0,
+   "operator": 59980.2,
+   "model": 64661.5
+  },
+  "PEN1101": {
+   "ceiling": 106567.8,
+   "operator": 59641.1,
+   "model": 64432.5
+  },
+  "PNI0331": {
+   "ceiling": 93842.1,
+   "operator": 48382.3,
+   "model": 51402.6
+  },
+  "PPI2201": {
+   "ceiling": 95795.1,
+   "operator": 51986.9,
+   "model": 56242.5
+  },
+  "PRM0331": {
+   "ceiling": 93360.1,
+   "operator": 47725.3,
+   "model": 51027.9
+  },
+  "RDF0331": {
+   "ceiling": 108925.1,
+   "operator": 56792.4,
+   "model": 60887.4
+  },
+  "RDF2201": {
+   "ceiling": 98299.9,
+   "operator": 54169.2,
+   "model": 58639.5
+  },
+  "RFN1101": {
+   "ceiling": 93740.2,
+   "operator": 48422.9,
+   "model": 48272.7
+  },
+  "RFN1102": {
+   "ceiling": 95754.8,
+   "operator": 49598.2,
+   "model": 50231.1
+  },
+  "ROS0221": {
+   "ceiling": 108266.3,
+   "operator": 61087.1,
+   "model": 65910.7
+  },
+  "ROS1101": {
+   "ceiling": 107868.6,
+   "operator": 60747.1,
+   "model": 65573.2
+  },
+  "ROT0111": {
+   "ceiling": 98056.4,
+   "operator": 53715.0,
+   "model": 58316.0
+  },
+  "ROT0331": {
+   "ceiling": 98233.7,
+   "operator": 53882.4,
+   "model": 58555.2
+  },
+  "ROT1101": {
+   "ceiling": 96973.0,
+   "operator": 52802.0,
+   "model": 57038.5
+  },
+  "ROX1101": {
+   "ceiling": 80325.6,
+   "operator": 35260.2,
+   "model": 37780.3
+  },
+  "ROX2201": {
+   "ceiling": 80937.5,
+   "operator": 36100.6,
+   "model": 38481.1
+  },
+  "RPO2201": {
+   "ceiling": 94288.8,
+   "operator": 49771.6,
+   "model": 54018.8
+  },
+  "SBK0661": {
+   "ceiling": 95645.1,
+   "operator": 49586.2,
+   "model": 49377.4
+  },
+  "SDN0331": {
+   "ceiling": 81965.6,
+   "operator": 36861.7,
+   "model": 38939.7
+  },
+  "SFD0331": {
+   "ceiling": 93711.4,
+   "operator": 47859.2,
+   "model": 52258.2
+  },
+  "SFD2201": {
+   "ceiling": 93606.3,
+   "operator": 47719.8,
+   "model": 52242.1
+  },
+  "STK0331": {
+   "ceiling": 96369.3,
+   "operator": 50368.6,
+   "model": 51526.0
+  },
+  "STK0661": {
+   "ceiling": 96502.1,
+   "operator": 50401.5,
+   "model": 51635.2
+  },
+  "STK2201": {
+   "ceiling": 96041.0,
+   "operator": 49880.0,
+   "model": 51297.7
+  },
+  "STU0111": {
+   "ceiling": 88732.4,
+   "operator": 42339.2,
+   "model": 44475.2
+  },
+  "SVL0331": {
+   "ceiling": 107685.6,
+   "operator": 60708.6,
+   "model": 65433.0
+  },
+  "SWN0251": {
+   "ceiling": 106384.8,
+   "operator": 59544.8,
+   "model": 64110.6
+  },
+  "SWN2201": {
+   "ceiling": 106146.5,
+   "operator": 59232.1,
+   "model": 64137.1
+  },
+  "TAK0331": {
+   "ceiling": 105898.0,
+   "operator": 58971.3,
+   "model": 63933.8
+  },
+  "TGA0111": {
+   "ceiling": 99221.8,
+   "operator": 54632.1,
+   "model": 59270.1
+  },
+  "TGA0331": {
+   "ceiling": 98952.9,
+   "operator": 54351.3,
+   "model": 58999.2
+  },
+  "THI2201": {
+   "ceiling": 95648.3,
+   "operator": 51845.3,
+   "model": 56266.6
+  },
+  "TIM0111": {
+   "ceiling": 86244.0,
+   "operator": 41404.3,
+   "model": 43334.8
+  },
+  "TKA0111": {
+   "ceiling": 78140.5,
+   "operator": 34960.7,
+   "model": 36940.4
+  },
+  "TKA0331": {
+   "ceiling": 78497.2,
+   "operator": 35163.2,
+   "model": 37182.8
+  },
+  "TKB2201": {
+   "ceiling": 82539.6,
+   "operator": 39087.9,
+   "model": 41312.3
+  },
+  "TKR0331": {
+   "ceiling": 93885.0,
+   "operator": 48141.3,
+   "model": 51430.7
+  },
+  "TKU0331": {
+   "ceiling": 94358.0,
+   "operator": 49255.4,
+   "model": 53866.2
+  },
+  "TKU2201": {
+   "ceiling": 93955.7,
+   "operator": 48917.6,
+   "model": 53556.2
+  },
+  "TMI0331": {
+   "ceiling": 100283.6,
+   "operator": 55481.4,
+   "model": 60247.1
+  },
+  "TMK0331": {
+   "ceiling": 87156.1,
+   "operator": 41788.4,
+   "model": 43716.8
+  },
+  "TMN0551": {
+   "ceiling": 96432.1,
+   "operator": 50653.0,
+   "model": 55049.5
+  },
+  "TMU0111": {
+   "ceiling": 104750.5,
+   "operator": 58230.7,
+   "model": 62714.9
+  },
+  "TMU1101": {
+   "ceiling": 104254.5,
+   "operator": 57776.6,
+   "model": 62292.6
+  },
+  "TNG0551": {
+   "ceiling": 93297.2,
+   "operator": 48885.9,
+   "model": 53074.5
+  },
+  "TRK0111": {
+   "ceiling": 97401.8,
+   "operator": 53165.3,
+   "model": 57598.3
+  },
+  "TRK2201": {
+   "ceiling": 96773.7,
+   "operator": 52529.5,
+   "model": 57163.2
+  },
+  "TUI1101": {
+   "ceiling": 111092.5,
+   "operator": 57786.3,
+   "model": 60948.7
+  },
+  "TWC2201": {
+   "ceiling": 93480.3,
+   "operator": 48385.6,
+   "model": 51719.4
+  },
+  "TWH0331": {
+   "ceiling": 102047.6,
+   "operator": 56178.5,
+   "model": 60540.5
+  },
+  "TWI2201": {
+   "ceiling": 84172.2,
+   "operator": 37412.4,
+   "model": 39378.3
+  },
+  "TWZ0331": {
+   "ceiling": 82318.7,
+   "operator": 39249.5,
+   "model": 41415.1
+  },
+  "UHT0331": {
+   "ceiling": 93721.9,
+   "operator": 47908.4,
+   "model": 51553.8
+  },
+  "WAI0111": {
+   "ceiling": 98265.0,
+   "operator": 53886.1,
+   "model": 58965.0
+  },
+  "WAI0501": {
+   "ceiling": 99101.9,
+   "operator": 54338.3,
+   "model": 59282.1
+  },
+  "WDV0111": {
+   "ceiling": 96313.9,
+   "operator": 50510.6,
+   "model": 54109.6
+  },
+  "WDV1101": {
+   "ceiling": 96136.7,
+   "operator": 50275.4,
+   "model": 53954.6
+  },
+  "WEL0331": {
+   "ceiling": 115200.6,
+   "operator": 67170.2,
+   "model": 71846.9
+  },
+  "WGN0331": {
+   "ceiling": 94743.3,
+   "operator": 48950.2,
+   "model": 53278.0
+  },
+  "WHI0111": {
+   "ceiling": 98184.2,
+   "operator": 53943.5,
+   "model": 58533.6
+  },
+  "WHI2201": {
+   "ceiling": 97308.0,
+   "operator": 53693.0,
+   "model": 58635.1
+  },
+  "WHU0331": {
+   "ceiling": 107106.6,
+   "operator": 60377.4,
+   "model": 64828.4
+  },
+  "WIL0331": {
+   "ceiling": 93380.0,
+   "operator": 47681.4,
+   "model": 51016.4
+  },
+  "WIR0331": {
+   "ceiling": 107493.8,
+   "operator": 60428.2,
+   "model": 65121.3
+  },
+  "WKM2201": {
+   "ceiling": 96669.1,
+   "operator": 52520.6,
+   "model": 56964.4
+  },
+  "WKO0331": {
+   "ceiling": 108504.8,
+   "operator": 61196.4,
+   "model": 65944.1
+  },
+  "WPA2201": {
+   "ceiling": 96040.8,
+   "operator": 51672.4,
+   "model": 55953.6
+  },
+  "WPR0331": {
+   "ceiling": 91669.0,
+   "operator": 46494.7,
+   "model": 46862.2
+  },
+  "WPR0661": {
+   "ceiling": 91177.3,
+   "operator": 45952.0,
+   "model": 46470.3
+  },
+  "WPW0331": {
+   "ceiling": 101386.7,
+   "operator": 54912.3,
+   "model": 58399.3
+  },
+  "WRD0331": {
+   "ceiling": 107474.9,
+   "operator": 60585.2,
+   "model": 65265.6
+  },
+  "WRK0331": {
+   "ceiling": 95572.3,
+   "operator": 51924.8,
+   "model": 56366.0
+  },
+  "WRK2201": {
+   "ceiling": 95583.4,
+   "operator": 51788.9,
+   "model": 56277.6
+  },
+  "WTK0111": {
+   "ceiling": 82132.0,
+   "operator": 39004.4,
+   "model": 40652.1
+  },
+  "WTK0331": {
+   "ceiling": 81795.3,
+   "operator": 39001.9,
+   "model": 40346.6
+  },
+  "WTK2201": {
+   "ceiling": 82367.1,
+   "operator": 39172.4,
+   "model": 40789.7
+  },
+  "WTU0331": {
+   "ceiling": 98768.6,
+   "operator": 54476.8,
+   "model": 59019.9
+  },
+  "WVY0111": {
+   "ceiling": 92962.8,
+   "operator": 47345.9,
+   "model": 51863.1
+  },
+  "WWD1102": {
+   "ceiling": 93268.6,
+   "operator": 47313.8,
+   "model": 51133.9
+  },
+  "WWD1103": {
+   "ceiling": 93262.5,
+   "operator": 47269.2,
+   "model": 51105.2
+  }
+ }
+}

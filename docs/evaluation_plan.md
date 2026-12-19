@@ -178,6 +178,28 @@ first model run and not changed since; no rule above changes):
   held-out run; it also stops if any held-out day is incomplete. Without the flag
   it rehearses the same steps on 2024.
 
+**19 December 2026, ranking grid points** (written before the ranking was run;
+question 1 is closed and unchanged):
+
+- One rule changes. The plan said code refuses held-out prices and forecasts
+  outside the scoring command. The ranking covers 2019 to 2026, so it now has a
+  second way in. Only the ranking command uses it, and for days from 2025 it
+  opens only once the held-out result of question 1 is committed. The scoring
+  command and the other loaders are as before. Nothing is fitted in the ranking.
+- Only the 2 MWh battery is ranked.
+- Complete history means every half hour from 1 January 2019 to 30 November
+  2026. A grid point with no complete operator forecast on more than 30 of the
+  days that others have one is left out.
+- A day counts only if every ranked grid point has a complete operator forecast,
+  so all are compared on the same days.
+- Revenue of a year is the mean of its counted days times 365. 2026 has eleven
+  months.
+- The top tenth is a tenth of the ranked grid points, rounded up. Rank
+  correlation is Spearman's.
+- A site is the first three letters of a code. Its one grid point is the one at
+  the highest voltage, then the lowest code.
+- I add one figure for scale: how far the median grid point is below the best.
+
 ## Outcome
 
 The held-out run was made once, on 18 December 2026, from commit eb1918c
@@ -190,3 +212,6 @@ and a simple correction of it.
 Ten days give 72% of the gain over the operator forecast. No rule, setting or
 feature has been changed since the run.
 
+The ranking of grid points was run on 19 December 2026, from commit 586ab1f
+([result](../results/ranking.json)). It has no pass mark; the figures are in the
+[README](../README.md).

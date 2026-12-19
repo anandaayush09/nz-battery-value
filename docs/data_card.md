@@ -92,7 +92,9 @@ never from later days.
 
 Delivery days from 1 January 2025 are held out. The loaders for prices and
 forecasts refuse them, except to the single scoring run of the frozen
-[evaluation plan](evaluation_plan.md). That run was made once, on 18 December
+[evaluation plan](evaluation_plan.md). The ranking of grid points has its own way
+in, which opens only once that run's result is committed (see the plan's changes
+after freezing). The scoring run was made once, on 18 December
 2026, from commit eb1918c. Before it I had only counted rows, periods and grid
 points in the period and seen one price while checking the file layout. The
 result, with a checksum of every converted file the run could read, is in

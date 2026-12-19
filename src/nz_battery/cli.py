@@ -1,11 +1,20 @@
-"""Command line: prepare the data, run the development study, and score once."""
+"""Command line: prepare the data, run the studies, and score once."""
 
 import argparse
 import json
 from datetime import date, timedelta
 from pathlib import Path
 
-from nz_battery import audit, backtest, emi, forecasts, prices, scoring, study
+from nz_battery import (
+    audit,
+    backtest,
+    emi,
+    forecasts,
+    prices,
+    ranking,
+    scoring,
+    study,
+)
 
 # Forecast files start on 2018-10-20, so delivery days start on the day after.
 FIRST_DAY = date(2018, 10, 21)
@@ -16,7 +25,18 @@ def main() -> None:
     parser = argparse.ArgumentParser(prog="nz-battery")
     parser.add_argument(
         "command",
-        choices=["download", "build", "audit", "baselines", "models", "score"],
+        choices=[
+            "download",
+            "build",
+            "audit",
+            "baselines",
+            "models",
+            "score",
+            "rank",
+        ],
+    )
+    parser.add_argument(
+        "--workers", type=int, default=3, help="rank: processes to run side by side"
     )
     parser.add_argument(
         "--held-out",
@@ -42,6 +62,8 @@ def main() -> None:
         backtest.development_baselines(
             args.data_dir, args.node, Path("results") / "baselines_development.json"
         )
+    elif args.command == "rank":
+        print(f"written to {ranking.run_ranking(args.data_dir, args.workers)}")
     elif args.command == "score":
         run_it = scoring.run_holdout if args.held_out else scoring.rehearse
         print(f"written to {run_it(args.data_dir, args.node)}")

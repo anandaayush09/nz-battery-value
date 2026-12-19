@@ -8,10 +8,15 @@ I study both questions on New Zealand's half-hourly nodal electricity prices.
 
 ## Status
 
-The first question has an answer at one grid point. On 699 held-out days,
-January 2025 to November 2026, scored once, my final model earned more than both
-the operator's forecast and a corrected version of it. The margin is modest and
-rests on a few days. The second question has not been started.
+Both questions have an answer, each with limits.
+
+1. On 699 held-out days, January 2025 to November 2026, scored once, my final
+   model earned more than both the operator's forecast and a corrected version of
+   it, at one grid point. The margin is modest and rests on a few days.
+2. Across 232 grid points, the ranking for battery revenue mostly held from one
+   year to the next. Picking last year's best lost, on average, 2.4% of the best
+   revenue with actual prices and 4.9% with the operator forecast, against 21%
+   and 29% for the median grid point.
 
 ## Results on the held-out days
 
@@ -134,6 +139,61 @@ success on the held-out days, are in the
 [evaluation plan](docs/evaluation_plan.md). Related studies are in the
 [literature review](docs/literature_review.md).
 
+## Ranking grid points
+
+The same 1 MW / 2 MWh battery at each of the 232 grid points that have every half
+hour from 2019 to November 2026. Each day is planned twice, with the actual
+prices (the ceiling) and with the operator forecast, and paid at actual prices.
+No model of mine is used. All points are compared on the same 2,880 days; 11 days
+without a complete operator forecast are not counted. These figures describe the
+past; there was no pass mark.
+
+Each figure compares one year with the next. The mean of the seven pairs of years
+is given, with the smallest and largest in brackets.
+
+| Measure | Actual prices | Operator forecast |
+|---|---|---|
+| Top tenth (24 points) still in the top tenth a year later | 88% (83 to 92) | 89% (83 to 96) |
+| Rank correlation between the two years | 0.94 (0.90 to 0.98) | 0.97 (0.95 to 0.98) |
+| Lost by picking last year's best, share of this year's best | 2.4% (0 to 7.9) | 4.9% (0 to 18.8) |
+| Lost by the median grid point, the same share | 21% (16 to 31) | 29% (23 to 46) |
+
+By luck alone about a tenth of the top tenth would stay. The largest loss, 18.8%,
+was in 2025 with the operator forecast, about 10,200 NZD per MW.
+
+Neighbouring points move together, so I repeated it with one point for each of
+162 sites. Little changes: 88% and 94% of the top tenth stay (actual prices, then
+operator forecast), rank correlation is 0.95 and 0.97, and last year's best loses
+the same 2.4% and 4.9%.
+
+Revenue in NZD per MW per year. 2026 is January to November.
+
+| Year | Best point, actual prices | Median point | Best point, operator forecast | Median point |
+|---|---|---|---|---|
+| 2019 | FHL0331: 113,292 | 67,332 | KOE1101: 40,134 | 25,020 |
+| 2020 | KOE1101: 96,535 | 79,450 | KOE1101: 55,587 | 40,853 |
+| 2021 | FHL0331: 122,643 | 97,475 | KOE1101: 69,032 | 51,062 |
+| 2022 | MTO0331: 97,727 | 80,511 | MTO0331: 57,755 | 43,768 |
+| 2023 | WEL0331: 116,821 | 94,682 | WEL0331: 68,174 | 52,286 |
+| 2024 | FHL0331: 142,091 | 107,933 | MTO0331: 76,066 | 52,414 |
+| 2025 | FHL0331: 113,623 | 78,874 | FHL0331: 54,077 | 29,287 |
+| 2026 | FHL0331: 79,530 | 66,626 | KOE1101: 44,003 | 33,211 |
+
+**A high ceiling is not the same as a dependable lead.** This is a look I took
+after the run; the plan did not ask for it. FHL0331 has the highest ceiling in
+five of the eight years, but the ten best days give 46% of what it earns above
+the median point, and with the operator forecast its place runs from 1st to 54th.
+KOE1101, MTO0331 and WEL0331 lead more evenly: their ten best days give 5 to 8%,
+and they stay in the first six in every year under both measures. OTA2201, the
+point used for the first question, is between 31st and 42nd in every year.
+
+I have not tested why the order lasts. A point's fixed place in the network is one
+possible reason.
+
+At OTA2201 they match the first question: the held-out days one by one, and the
+2021 to 2024 averages. Every grid point's yearly revenue is in
+[ranking](results/ranking.json).
+
 ## Approach
 
 1. One grid point first (OTA2201, Auckland), with a 1 MW / 2 MWh battery that
@@ -143,7 +203,8 @@ success on the held-out days, are in the
 3. My forecasts are compared with simple baselines and with the operator's
    published forecast, using only information available at decision time.
 4. The last stretch of data is held out and scored once.
-5. Then the same work on every grid point with usable history.
+5. Then the ceiling and the operator forecast at every grid point with complete
+   history, to see whether the ranking lasts.
 
 New Zealand has no day-ahead auction. Fixing tomorrow's battery plan the day
 before is a rule of this study, not of the market.
@@ -182,15 +243,37 @@ The baselines take about 10 minutes and the models about half an hour on my
 laptop. The model run saves each finished variant under `data/`, so an
 interrupted run carries on where it stopped.
 
+To rank every grid point, from a checkout with no uncommitted changes:
+
+```
+uv run nz-battery rank
+```
+
+It takes about half an hour on my laptop with three processes (`--workers`
+changes that) and carries on after an interruption.
+
 `uv run nz-battery score` rehearses the final scoring on 2024. The held-out run
 (`score --held-out`) has been made, and the command refuses to make it again.
 
 ## Limits
 
-One grid point and one battery so far. No reserve market income, no network
-charges, no effect on prices and no battery wear beyond one cycle a day. Revenue
-here is not profit. New Zealand is not a typical market, so I would not carry the
-figures over to another one.
+One battery and one planning rule. No reserve market income, no network or
+connection charges, no effect on prices and no battery wear beyond one cycle a
+day. Revenue here is not profit. New Zealand is not a typical market, so I would
+not carry the figures over to another one.
+
+The forecasting models were tried at one grid point only. For the ranking also:
+
+- **It is not a siting recommendation.** Costs of land and connection, and
+  whether a point has room for a battery, are not considered.
+- **Small grid points are the least safe case.** The battery is assumed not to
+  move prices. Several of the leading points are 33 kV, where that is easier to
+  doubt.
+- **Only points with complete history are ranked.** Those that opened or closed
+  are left out.
+- **There are only seven pairs of years**, and one site per point does not remove
+  the likeness between nearby sites. I give no intervals.
+- **One battery size.** A 4 MWh battery might rank points differently.
 
 ## Licence
 

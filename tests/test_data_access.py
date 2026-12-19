@@ -97,7 +97,8 @@ def test_no_other_module_reads_processed_data_itself() -> None:
         if re.search(r"(read|scan)_parquet", module.read_text(encoding="utf-8"))
     }
     # The audit reads only node, day and half hour, never a price.
-    assert readers == {"holdout.py", "audit.py"}
+    # nodes.py reads prices only through 2023, behind check_access.
+    assert readers == {"holdout.py", "audit.py", "nodes.py"}
 
 
 def run_file(stamp: datetime, day: date, periods: int, price: float) -> str:

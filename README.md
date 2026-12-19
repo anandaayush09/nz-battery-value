@@ -18,6 +18,9 @@ Both questions have an answer, each with limits.
    revenue with actual prices and 4.9% with the operator forecast, against 21%
    and 29% for the median grid point.
 
+Further checks on the development years, including the final model at every grid
+point, are [further down](#other-grid-points-and-other-batteries).
+
 ## Results on the held-out days
 
 A 1 MW / 2 MWh battery at OTA2201. Revenue is NZD per MW per year. The last
@@ -194,6 +197,141 @@ At OTA2201 they match the first question: the held-out days one by one, and the
 2021 to 2024 averages. Every grid point's yearly revenue is in
 [ranking](results/ranking.json).
 
+## Other grid points and other batteries
+
+These use the development years, 2021 to 2024, so read them as I read the other
+development figures: they are not a fresh test.
+
+**The final model at all 232 grid points.** I took the model and settings chosen
+at OTA2201, fitted it afresh at each point on that point's prices, and compared it
+with the operator forecast there. Nothing was chosen again. It earned more than
+the operator forecast at 229 points (159 of 162 with one point for each site).
+Revenue is NZD per MW per year, on the 1,450 days that all points share.
+
+| Added over the operator forecast | NZD per MW per year |
+|---|---|
+| Mean over grid points | 3,400 (95% interval 1,746 to 5,055) |
+| Median grid point | 3,881 |
+| Middle half of grid points | 2,085 to 4,670 |
+| Weakest and strongest | -209 and 5,419 |
+
+The interval resamples days of the average over points, because neighbouring
+points move together and are not separate evidence. Full figures:
+[spread](results/spread_development.json).
+
+**One model for all points, or one for each.** I also fitted a single ridge model,
+with the same inputs and penalty, on all 232 points together. It earned less than
+the separate models at every point.
+
+| Shared model minus | Earns more at | Mean, NZD per MW per year |
+|---|---|---|
+| Each point's own model | 0 of 232 | -2,057 (95% interval -2,820 to -1,327) |
+| Operator forecast | 188 of 232 | 1,343 (95% interval -298 to 3,040) |
+
+The shared model has no input that says which grid point it is looking at, which
+I think is why it loses, though I have not tested that. It also sets its price
+scaling once, from OTA2201 before 2021; on a single point that alone cost less
+than 200 NZD per MW per year. Full figures:
+[shared](results/shared_development.json).
+
+**The battery settings.** At OTA2201 I ran all 100 combinations of round trip
+efficiency (0.75 to 0.95), energy (1 to 4 MWh, at 1 MW) and cycling cost (0 to 40
+NZD per MWh). The forecasts stay the same; only the daily plans change.
+
+| NZD per MW per year | Lowest | Median | Highest |
+|---|---|---|---|
+| Final model | 17,514 | 51,632 | 124,890 |
+| Operator forecast | 15,451 | 49,241 | 119,286 |
+| Final model minus operator | 1,783 | 3,870 | 5,774 |
+
+The model earned more than the operator forecast in all 100. The table below
+shares the variation between the three settings (Sobol indices: first order, then
+total, which includes what a setting does together with the others).
+
+| Outcome | Energy | Cycling cost | Efficiency |
+|---|---|---|---|
+| Final model revenue | 0.53, 0.60 | 0.22, 0.26 | 0.18, 0.21 |
+| Final model minus operator | 0.44, 0.54 | 0.33, 0.46 | 0.08, 0.16 |
+| Share of ceiling | 0.03, 0.04 | 0.56, 0.57 | 0.40, 0.41 |
+
+A larger battery earns more but takes about the same share of the ceiling. The
+indices depend on the ranges, which are my own choice. Full figures:
+[sensitivity](results/sensitivity_development.json).
+
+**When the plan is made.** At OTA2201, on the 1,427 days that have every
+forecast needed. A plan made later uses a newer operator run, and my model is
+fitted afresh on that run.
+
+| Plan made from the newest run stamped by | Operator forecast | Final model |
+|---|---|---|
+| 12:30 the day before | 59,803 | 63,409 |
+| 14:30, the study's choice | 59,478 | 64,216 |
+| 18:30 | 62,760 | 64,995 |
+| 23:30 | 62,219 | 65,044 |
+
+Waiting helped the operator forecast more than it helped the model: at 18:30 it
+earned 3,281 more than at 14:30 (95% interval 1,676 to 4,934).
+
+I also re-planned the rest of the day each time a newer operator run appeared.
+**That did not help.** It earned 60,881, which is 1,337 less than one plan from the
+23:30 forecasts, with an interval (-3,513 to 765) too wide to call them
+different. It gives the same result from either starting plan, because the
+evening runs already replace the whole forecast. A run says nothing about the next
+four hours or so, so each new plan compares newer prices with older ones. That may
+be why, but I have not tested it. Full figures:
+[timing](results/timing_development.json).
+
+**Which grid points have a full history.** The price files hold 257 grid points
+from 21 October 2018 to 30 November 2026. 232 have every half hour, 14 start
+later, 11 stop earlier and 15 have gaps (one point can be in more than one of
+these). At the median grid point, the average daily gap between the highest and
+lowest price was 19% larger in the year after real-time pricing began (1 November
+2022) than in the year before. Other things differed between those years too, so I
+do not put it down to the pricing change. Full figures:
+[nodes](results/nodes.json).
+
+## Which engine for the forecast archive
+
+The largest data here is the forecast archive: every run for every grid point
+from 2019 to 2024, 409 million rows, about 1 GB as Parquet. I compared pandas,
+Polars, DuckDB and Spark (through PySpark) on it with one question: how large is the operator's price error, by the number
+of hours between a forecast run and delivery? Each engine joins every forecast to
+the price that happened and groups by hours ahead.
+
+Median seconds of three runs, with the peak memory of the worst run in brackets:
+
+| Months | Rows joined | DuckDB | Polars | Spark | pandas |
+| --- | --- | --- | --- | --- | --- |
+| 1 | 5.9 million | 0.9 (0.1 GB) | 2.1 (0.3 GB) | 44 (1.7 GB) | 13 (1.0 GB) |
+| 3 | 17 million | 1.5 (0.2 GB) | 3.8 (0.5 GB) | 67 (1.7 GB) | 58 (2.1 GB) |
+| 12 | 69 million | 7.9 (0.5 GB) | 12 (1.1 GB) | 338 (2.6 GB) | out of memory |
+| 36 | 205 million | 23 (1.0 GB) | 46 (1.6 GB) | 862 (2.6 GB) | out of memory |
+| 72 | 409 million | 396 (2.2 GB) | 609 (2.4 GB) | over 30 minutes | out of memory |
+
+DuckDB had the lowest median time and the lowest peak memory at every size. On
+one machine, Spark never paid for itself here: at 36 months it took about 38
+times as long as DuckDB. All engines that finished gave the same answer at each
+size. From 36 to 72 months DuckDB's time grew far more than the data did. My
+guess is that the join no longer fitted in memory, but I did not check.
+
+What these numbers are and are not:
+
+- One laptop with 8 GB of memory that was busy and short of it. Each run had its
+  own container, limited to 3 GB with no swap, on 8 virtual CPUs.
+- The times are noisy. At 72 months Polars took between 396 and 898 seconds.
+- A time covers loading the library, starting Java for Spark, reading, joining
+  and grouping.
+- DuckDB and Spark were each told to use up to 2 GB. Spark ran in local mode
+  with 64 shuffle partitions and no other tuning. pandas loaded everything at
+  once, with no chunking.
+- Spark is built to spread work over many machines. This test has one, so it
+  says nothing about how Spark does on a cluster.
+- Versions: DuckDB 2.0.1, Polars 2.2.0, PySpark 4.3.0 on Java 21, pandas 3.1.2.
+- Delivery time is an hour out on the two clock-change days of each year. This
+  is a test of the engines, not one of the studies of prices.
+
+The full figures are in `results/engines.json`.
+
 ## Approach
 
 1. One grid point first (OTA2201, Auckland), with a 1 MW / 2 MWh battery that
@@ -252,8 +390,51 @@ uv run nz-battery rank
 It takes about half an hour on my laptop with three processes (`--workers`
 changes that) and carries on after an interruption.
 
+The further studies on the development years:
+
+```
+uv run nz-battery spread
+uv run nz-battery sensitivity
+uv run nz-battery nodes
+uv run nz-battery timing
+uv run nz-battery shared
+```
+
+`spread` takes over an hour on my laptop with two processes and carries on after
+an interruption.
+
 `uv run nz-battery score` rehearses the final scoring on 2024. The held-out run
 (`score --held-out`) has been made, and the command refuses to make it again.
+
+### With Docker
+
+The image holds only the environment. Your checkout, with its `data/` folder, is
+mounted into it, so clone the repository first; the tags come with the clone and
+the held-out lock needs them.
+
+```
+docker build -t nz-battery-env .
+docker run --rm -v "${PWD}:/app" nz-battery-env pytest
+docker run --rm -v "${PWD}:/app" nz-battery-env nz-battery baselines
+```
+
+The same `nz-battery` commands as above work after the image name. These lines
+suit PowerShell and Linux or macOS shells.
+
+### The engine comparison
+
+This needs Docker and the downloaded data. It has its own image, because Spark
+needs Java.
+
+```
+docker build -t nz-battery-bench bench
+uv run python bench/build.py
+uv run python bench/run.py
+```
+
+`build.py` writes about 1 GB of Parquet under `data/bench/`. `run.py` copies it
+into a Docker volume, so that reading through the Windows file share is not what
+gets timed, and then takes a few hours.
 
 ## Limits
 
@@ -262,7 +443,9 @@ connection charges, no effect on prices and no battery wear beyond one cycle a
 day. Revenue here is not profit. New Zealand is not a typical market, so I would
 not carry the figures over to another one.
 
-The forecasting models were tried at one grid point only. For the ranking also:
+The forecasting models and their settings were chosen at one grid point only. The
+runs at other grid points and the further studies use the development years, so
+none of them is a fresh test. For the ranking also:
 
 - **It is not a siting recommendation.** Costs of land and connection, and
   whether a point has room for a battery, are not considered.

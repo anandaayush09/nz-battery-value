@@ -1,0 +1,8 @@
+# Send only what the image needs; everything else stays on this machine.
+*
+!pyproject.toml
+!uv.lock
+!README.md
+!LICENSE
+!src
+**/__pycache__

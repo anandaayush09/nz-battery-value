@@ -211,3 +211,7 @@ and a simple correction of it.
 
 Ten days give 72% of the gain over the operator forecast. No rule, setting or
 feature has been changed since the run.
+
+The ranking of grid points was run on 19 December 2026, from commit 586ab1f
+([result](../results/ranking.json)). It has no pass mark; the figures are in the
+[README](../README.md).

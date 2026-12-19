@@ -6,6 +6,19 @@ location on last year's ranking, how much do I lose this year?
 
 I study both questions on New Zealand's half-hourly nodal electricity prices.
 
+**In short:** on 699 held-out days my model earned 3,080 NZD per MW per year more
+than the operator's forecast (95% interval 932 to 5,665), for a 1 MW / 2 MWh
+battery. The gain is narrow: ten days give 72% of it.
+
+![Revenue on the held-out days](docs/figures/held_out_revenue.png)
+
+The work step by step, with figures, is in the [report](docs/report.md). See also
+the [model card](docs/model_card.md), [data card](docs/data_card.md),
+[architecture](docs/architecture.md),
+[limitations and future scope](LIMITATIONS_AND_FUTURE_SCOPE.md),
+[evaluation plan](docs/evaluation_plan.md) and
+[literature review](docs/literature_review.md).
+
 ## Status
 
 Both questions have an answer, each with limits.
@@ -347,6 +360,24 @@ The full figures are in `results/engines.json`.
 New Zealand has no day-ahead auction. Fixing tomorrow's battery plan the day
 before is a rule of this study, not of the market.
 
+## Project stages
+
+| Stage | What works | Where |
+|---|---|---|
+| Plan frozen before any model | the questions, rules and meaning of success | tag `evaluation-frozen` |
+| Phase 1 | one grid point: data, baselines, models, the one held-out run | [report](docs/report.md#phase-1-one-grid-point) |
+| Phase 2 | every grid point, ranking, battery settings, decision time, tools, engine comparison | [report](docs/report.md#21-audit-every-grid-point) |
+
+## Repository map
+
+| Path | What is there |
+|---|---|
+| `src/nz_battery/` | the package and its command line |
+| `tests/` | tests |
+| `results/` | the figures behind every table, as JSON |
+| `docs/` | report, cards, plan, review, figures and the script that draws them |
+| `bench/` | the engine comparison and its image |
+
 ## Data
 
 Prices and operator forecasts come from the Electricity Authority's EMI site,
@@ -403,6 +434,12 @@ uv run nz-battery shared
 `spread` takes over an hour on my laptop with two processes and carries on after
 an interruption.
 
+To redraw the figures from `results/` (the price figure also needs the data):
+
+```
+uv run --group figures python docs/make_figures.py
+```
+
 `uv run nz-battery score` rehearses the final scoring on 2024. The held-out run
 (`score --held-out`) has been made, and the command refuses to make it again.
 
@@ -457,6 +494,13 @@ none of them is a fresh test. For the ranking also:
 - **There are only seven pairs of years**, and one site per point does not remove
   the likeness between nearby sites. I give no intervals.
 - **One battery size.** A 4 MWh battery might rank points differently.
+
+## Credits
+
+Data: the Electricity Authority (New Zealand). Built with Polars, DuckDB, SciPy
+with HiGHS, scikit-learn and LightGBM. Studies I drew on are in the
+[literature review](docs/literature_review.md). To cite this work, see
+[CITATION.cff](CITATION.cff).
 
 ## Licence
 

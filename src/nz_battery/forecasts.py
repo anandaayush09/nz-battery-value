@@ -82,7 +82,9 @@ class DayRecord:
     complete_nodes: int
 
 
-def day_ahead(data_dir: Path, day: date) -> tuple[pl.DataFrame | None, DayRecord]:
+def day_ahead(
+    data_dir: Path, day: date, cutoff: time = CUTOFF
+) -> tuple[pl.DataFrame | None, DayRecord]:
     """The forecast for one delivery day as it stood at decision time."""
     run_day = day - timedelta(days=1)
     expected = periods_in_day(day)
@@ -94,7 +96,7 @@ def day_ahead(data_dir: Path, day: date) -> tuple[pl.DataFrame | None, DayRecord
     if not path.exists():
         return failed("no_file")
     with zipfile.ZipFile(path) as archive:
-        frame = latest_run(archive, datetime.combine(run_day, CUTOFF))
+        frame = latest_run(archive, datetime.combine(run_day, cutoff))
     if frame is None:
         return failed("no_run_before_cutoff")
     target = frame.filter(pl.col("trade_date") == day)

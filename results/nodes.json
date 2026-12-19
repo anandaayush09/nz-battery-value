@@ -1,0 +1,2559 @@
+{
+ "source": "Electricity Authority (New Zealand), www.emi.ea.govt.nz, CC BY 4.0",
+ "first": "2018-10-21",
+ "last": "2026-11-30",
+ "change": "2022-11-01",
+ "compared": [
+  "2021-11-01",
+  "2023-10-31"
+ ],
+ "summary": {
+  "grid_points_seen": 257,
+  "complete": 232,
+  "opened_after_start": 14,
+  "closed_before_end": 11,
+  "with_gaps": 15,
+  "daily_price_range_change": {
+   "grid_points": 239,
+   "median_after_over_before": 1.1947681331747921,
+   "lowest": 0.990011476176308,
+   "highest": 1.3341677096370463
+  }
+ },
+ "grid_points": [
+  {
+   "node": "ABY0111",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 154.7,
+   "after": 175.69
+  },
+  {
+   "node": "ALB0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 196.5,
+   "after": 245.18
+  },
+  {
+   "node": "ALB1101",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 196.12,
+   "after": 244.76
+  },
+  {
+   "node": "APS0111",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 164.86,
+   "after": 197.76
+  },
+  {
+   "node": "ARA2201",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 174.71,
+   "after": 207.14
+  },
+  {
+   "node": "ARG1101",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 176.57,
+   "after": 210.63
+  },
+  {
+   "node": "ARI1101",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 167.85,
+   "after": 204.27
+  },
+  {
+   "node": "ARI1102",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 180.66,
+   "after": 214.94
+  },
+  {
+   "node": "ASB0331",
+   "first_day": "2018-10-21",
+   "last_day": "2020-03-18",
+   "half_hours": 24696,
+   "half_hours_missing": 24,
+   "days_with_gaps": 1
+  },
+  {
+   "node": "ASB0661",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 162.88,
+   "after": 194.55
+  },
+  {
+   "node": "ASY0111",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 176.02,
+   "after": 209.28
+  },
+  {
+   "node": "ATI2201",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 175.42,
+   "after": 208.91
+  },
+  {
+   "node": "ATU1101",
+   "first_day": "2018-10-21",
+   "last_day": "2023-12-13",
+   "half_hours": 90216,
+   "half_hours_missing": 24,
+   "days_with_gaps": 1,
+   "before": 177.14,
+   "after": 212.89
+  },
+  {
+   "node": "AVI2201",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 153.01,
+   "after": 183.26
+  },
+  {
+   "node": "BAL0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 168.76,
+   "after": 188.03
+  },
+  {
+   "node": "BDE0111",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 168.45,
+   "after": 192.74
+  },
+  {
+   "node": "BEN2201",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 153.78,
+   "after": 184.22
+  },
+  {
+   "node": "BEN2202",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 153.78,
+   "after": 184.22
+  },
+  {
+   "node": "BLN0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 184.68,
+   "after": 219.61
+  },
+  {
+   "node": "BOB0331",
+   "first_day": "2018-10-21",
+   "last_day": "2024-02-29",
+   "half_hours": 93984,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 198.34,
+   "after": 241.28
+  },
+  {
+   "node": "BOB1101",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 197.96,
+   "after": 241.12
+  },
+  {
+   "node": "BPD1101",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 157.25,
+   "after": 189.31
+  },
+  {
+   "node": "BPE0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 175.37,
+   "after": 206.69
+  },
+  {
+   "node": "BPE0551",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 167.82,
+   "after": 205.95
+  },
+  {
+   "node": "BPE2201",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 174.52,
+   "after": 205.79
+  },
+  {
+   "node": "BPT1101",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 153.12,
+   "after": 187.93
+  },
+  {
+   "node": "BRB0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 199.48,
+   "after": 249.17
+  },
+  {
+   "node": "BRK0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 176.59,
+   "after": 208.66
+  },
+  {
+   "node": "BRY0661",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 167.12,
+   "after": 200.07
+  },
+  {
+   "node": "BWK1101",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 159.77,
+   "after": 176.47
+  },
+  {
+   "node": "CBG0111",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 188.64,
+   "after": 237.12
+  },
+  {
+   "node": "CLH0111",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 162.21,
+   "after": 193.23
+  },
+  {
+   "node": "CML0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 153.26,
+   "after": 181.79
+  },
+  {
+   "node": "COL0111",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 149.39,
+   "after": 190.33
+  },
+  {
+   "node": "COL0661",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 158.97,
+   "after": 190.22
+  },
+  {
+   "node": "CPK0111",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 176.16,
+   "after": 206.23
+  },
+  {
+   "node": "CPK0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 175.28,
+   "after": 205.27
+  },
+  {
+   "node": "CST0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 174.27,
+   "after": 208.99
+  },
+  {
+   "node": "CUL0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 171.27,
+   "after": 204.42
+  },
+  {
+   "node": "CUL0661",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 172.13,
+   "after": 205.33
+  },
+  {
+   "node": "CYD0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 157.28,
+   "after": 180.65
+  },
+  {
+   "node": "CYD2201",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 157.3,
+   "after": 180.74
+  },
+  {
+   "node": "DOB0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 177.65,
+   "after": 213.95
+  },
+  {
+   "node": "DOB0661",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 177.46,
+   "after": 213.7
+  },
+  {
+   "node": "DVK0111",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 179.86,
+   "after": 224.94
+  },
+  {
+   "node": "EDG0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 175.33,
+   "after": 209.35
+  },
+  {
+   "node": "EDN0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 169.01,
+   "after": 193.68
+  },
+  {
+   "node": "FHL0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 235.27,
+   "after": 232.92
+  },
+  {
+   "node": "FKN0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 159.18,
+   "after": 187.94
+  },
+  {
+   "node": "GFD0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 174.51,
+   "after": 204.46
+  },
+  {
+   "node": "GLN0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 193.11,
+   "after": 241.22
+  },
+  {
+   "node": "GLN0332",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 192.66,
+   "after": 240.88
+  },
+  {
+   "node": "GOR0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 167.42,
+   "after": 187.82
+  },
+  {
+   "node": "GYM0661",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 177.5,
+   "after": 214.31
+  },
+  {
+   "node": "GYT0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 179.22,
+   "after": 210.47
+  },
+  {
+   "node": "HAM0111",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 187.03,
+   "after": 235.64
+  },
+  {
+   "node": "HAM0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 187.66,
+   "after": 235.34
+  },
+  {
+   "node": "HAM0551",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 175.78,
+   "after": 234.52
+  },
+  {
+   "node": "HAM2201",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 186.84,
+   "after": 234.35
+  },
+  {
+   "node": "HAY0111",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 174.2,
+   "after": 204.14
+  },
+  {
+   "node": "HAY0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 173.86,
+   "after": 203.76
+  },
+  {
+   "node": "HAY1101",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 173.68,
+   "after": 203.35
+  },
+  {
+   "node": "HAY2201",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 173.3,
+   "after": 203.09
+  },
+  {
+   "node": "HEN0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 196.43,
+   "after": 245.09
+  },
+  {
+   "node": "HEN2201",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 195.55,
+   "after": 244.05
+  },
+  {
+   "node": "HEP0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 197.42,
+   "after": 246.06
+  },
+  {
+   "node": "HIN0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 191.8,
+   "after": 239.06
+  },
+  {
+   "node": "HKK0661",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 173.45,
+   "after": 204.61
+  },
+  {
+   "node": "HLY0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 187.66,
+   "after": 234.65
+  },
+  {
+   "node": "HLY2201",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 187.47,
+   "after": 234.44
+  },
+  {
+   "node": "HOB1101",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 195.0,
+   "after": 243.26
+  },
+  {
+   "node": "HOR0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 168.32,
+   "after": 201.91
+  },
+  {
+   "node": "HOR0661",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 167.49,
+   "after": 201.07
+  },
+  {
+   "node": "HRP2201",
+   "first_day": "2023-07-18",
+   "last_day": "2026-11-30",
+   "half_hours": 59113,
+   "half_hours_missing": 21,
+   "days_with_gaps": 1
+  },
+  {
+   "node": "HTI0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 187.95,
+   "after": 223.0
+  },
+  {
+   "node": "HTI1101",
+   "first_day": "2019-02-25",
+   "last_day": "2026-11-30",
+   "half_hours": 136128,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 186.78,
+   "after": 221.82
+  },
+  {
+   "node": "HTU0331",
+   "first_day": "2025-05-22",
+   "last_day": "2026-11-30",
+   "half_hours": 26751,
+   "half_hours_missing": 31,
+   "days_with_gaps": 1
+  },
+  {
+   "node": "HUI0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 174.14,
+   "after": 208.81
+  },
+  {
+   "node": "HWA0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 174.07,
+   "after": 207.72
+  },
+  {
+   "node": "HWA0332",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 174.14,
+   "after": 207.57
+  },
+  {
+   "node": "HWA1101",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 173.51,
+   "after": 207.05
+  },
+  {
+   "node": "HWA1102",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 173.51,
+   "after": 207.03
+  },
+  {
+   "node": "HWB0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 160.44,
+   "after": 182.68
+  },
+  {
+   "node": "HWB0332",
+   "first_day": "2018-10-21",
+   "last_day": "2020-06-17",
+   "half_hours": 29066,
+   "half_hours_missing": 24,
+   "days_with_gaps": 1
+  },
+  {
+   "node": "HWB1101",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 159.72,
+   "after": 181.58
+  },
+  {
+   "node": "HWB2201",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 160.1,
+   "after": 182.35
+  },
+  {
+   "node": "INV0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 166.3,
+   "after": 191.08
+  },
+  {
+   "node": "INV0661",
+   "first_day": "2025-09-08",
+   "last_day": "2026-11-30",
+   "half_hours": 21550,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0
+  },
+  {
+   "node": "INV2201",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 165.99,
+   "after": 190.7
+  },
+  {
+   "node": "INV2202",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 165.99,
+   "after": 190.7
+  },
+  {
+   "node": "ISL0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 167.84,
+   "after": 200.62
+  },
+  {
+   "node": "ISL0661",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 168.2,
+   "after": 200.96
+  },
+  {
+   "node": "ISL2201",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 167.39,
+   "after": 200.06
+  },
+  {
+   "node": "JRD1101",
+   "first_day": "2019-12-13",
+   "last_day": "2026-11-30",
+   "half_hours": 122160,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 176.38,
+   "after": 207.31
+  },
+  {
+   "node": "KAI0111",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 179.43,
+   "after": 213.21
+  },
+  {
+   "node": "KAW0111",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 171.42,
+   "after": 205.66
+  },
+  {
+   "node": "KAW0112",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 171.59,
+   "after": 205.81
+  },
+  {
+   "node": "KAW0113",
+   "first_day": "2018-10-21",
+   "last_day": "2023-04-30",
+   "half_hours": 79346,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0
+  },
+  {
+   "node": "KAW1101",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 171.94,
+   "after": 205.97
+  },
+  {
+   "node": "KAW2201",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 172.83,
+   "after": 207.11
+  },
+  {
+   "node": "KBY0661",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 168.36,
+   "after": 201.74
+  },
+  {
+   "node": "KBY0662",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 168.36,
+   "after": 201.74
+  },
+  {
+   "node": "KIK0111",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 175.62,
+   "after": 208.14
+  },
+  {
+   "node": "KIK2201",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 175.05,
+   "after": 208.75
+  },
+  {
+   "node": "KIN0111",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 174.98,
+   "after": 210.06
+  },
+  {
+   "node": "KIN0112",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 173.78,
+   "after": 209.19
+  },
+  {
+   "node": "KIN0113",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 175.38,
+   "after": 212.27
+  },
+  {
+   "node": "KIN0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 175.23,
+   "after": 212.13
+  },
+  {
+   "node": "KIW2201",
+   "first_day": "2026-02-19",
+   "last_day": "2026-11-30",
+   "half_hours": 13659,
+   "half_hours_missing": 21,
+   "days_with_gaps": 1
+  },
+  {
+   "node": "KMO0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 179.1,
+   "after": 214.07
+  },
+  {
+   "node": "KOE1101",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 204.85,
+   "after": 255.73
+  },
+  {
+   "node": "KPA1101",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 174.62,
+   "after": 209.16
+  },
+  {
+   "node": "KPO1101",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 186.98,
+   "after": 235.29
+  },
+  {
+   "node": "KPU0661",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 199.52,
+   "after": 250.47
+  },
+  {
+   "node": "KUM0661",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 172.01,
+   "after": 203.42
+  },
+  {
+   "node": "KWA0111",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 174.7,
+   "after": 204.65
+  },
+  {
+   "node": "LFD1101",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 175.37,
+   "after": 210.29
+  },
+  {
+   "node": "LFD1102",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 175.37,
+   "after": 210.2
+  },
+  {
+   "node": "LTN0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 174.82,
+   "after": 205.93
+  },
+  {
+   "node": "LTN2201",
+   "first_day": "2021-05-01",
+   "last_day": "2026-11-30",
+   "half_hours": 97918,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 174.75,
+   "after": 201.45
+  },
+  {
+   "node": "MAN2201",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 159.67,
+   "after": 178.04
+  },
+  {
+   "node": "MAT1101",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 170.24,
+   "after": 203.52
+  },
+  {
+   "node": "MCH0111",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 175.63,
+   "after": 210.03
+  },
+  {
+   "node": "MDN1101",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 200.28,
+   "after": 249.92
+  },
+  {
+   "node": "MDN2201",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 199.21,
+   "after": 249.06
+  },
+  {
+   "node": "MGM0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 179.49,
+   "after": 217.95
+  },
+  {
+   "node": "MHO0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 177.16,
+   "after": 208.0
+  },
+  {
+   "node": "MKE1101",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 174.46,
+   "after": 204.43
+  },
+  {
+   "node": "MLG0111",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 175.2,
+   "after": 205.19
+  },
+  {
+   "node": "MLG0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 175.17,
+   "after": 205.19
+  },
+  {
+   "node": "MNG0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 195.31,
+   "after": 243.02
+  },
+  {
+   "node": "MNG1101",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 194.76,
+   "after": 242.25
+  },
+  {
+   "node": "MNI0111",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 173.36,
+   "after": 207.91
+  },
+  {
+   "node": "MPE1101",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 203.48,
+   "after": 253.93
+  },
+  {
+   "node": "MST0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 180.52,
+   "after": 211.8
+  },
+  {
+   "node": "MTI2201",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 175.77,
+   "after": 209.11
+  },
+  {
+   "node": "MTM0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 181.34,
+   "after": 215.78
+  },
+  {
+   "node": "MTN0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 176.3,
+   "after": 208.24
+  },
+  {
+   "node": "MTO0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 207.11,
+   "after": 261.73
+  },
+  {
+   "node": "MTR0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 179.8,
+   "after": 212.82
+  },
+  {
+   "node": "NAP2201",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 174.0,
+   "after": 201.82
+  },
+  {
+   "node": "NAP2202",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 174.0,
+   "after": 207.06
+  },
+  {
+   "node": "NMA0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 165.98,
+   "after": 184.33
+  },
+  {
+   "node": "NPK0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 180.26,
+   "after": 217.16
+  },
+  {
+   "node": "NPL0331",
+   "first_day": "2018-10-21",
+   "last_day": "2020-02-19",
+   "half_hours": 23352,
+   "half_hours_missing": 24,
+   "days_with_gaps": 1
+  },
+  {
+   "node": "NPL1101",
+   "first_day": "2018-10-21",
+   "last_day": "2020-02-19",
+   "half_hours": 23352,
+   "half_hours_missing": 24,
+   "days_with_gaps": 1
+  },
+  {
+   "node": "NPL2201",
+   "first_day": "2018-10-21",
+   "last_day": "2020-01-22",
+   "half_hours": 22008,
+   "half_hours_missing": 24,
+   "days_with_gaps": 1
+  },
+  {
+   "node": "NSY0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 160.36,
+   "after": 183.85
+  },
+  {
+   "node": "NWD0661",
+   "first_day": "2023-09-13",
+   "last_day": "2026-11-30",
+   "half_hours": 56374,
+   "half_hours_missing": 24,
+   "days_with_gaps": 1
+  },
+  {
+   "node": "OAM0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 161.7,
+   "after": 195.6
+  },
+  {
+   "node": "OHA2201",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 153.6,
+   "after": 183.82
+  },
+  {
+   "node": "OHB2201",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 153.77,
+   "after": 184.02
+  },
+  {
+   "node": "OHC2201",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 153.79,
+   "after": 183.84
+  },
+  {
+   "node": "OHG1101",
+   "first_day": "2026-06-24",
+   "last_day": "2026-11-30",
+   "half_hours": 7657,
+   "half_hours_missing": 21,
+   "days_with_gaps": 1
+  },
+  {
+   "node": "OHK2201",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 174.64,
+   "after": 208.18
+  },
+  {
+   "node": "OKI2201",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 165.74,
+   "after": 207.39
+  },
+  {
+   "node": "OKN0111",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 182.27,
+   "after": 215.7
+  },
+  {
+   "node": "ONG0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 177.24,
+   "after": 218.66
+  },
+  {
+   "node": "OPK0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 175.1,
+   "after": 209.97
+  },
+  {
+   "node": "ORO1101",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 170.56,
+   "after": 211.79
+  },
+  {
+   "node": "ORO1102",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 175.49,
+   "after": 212.13
+  },
+  {
+   "node": "OTA0221",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 194.47,
+   "after": 242.19
+  },
+  {
+   "node": "OTA2201",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 193.54,
+   "after": 241.53
+  },
+  {
+   "node": "OTA2202",
+   "first_day": "2018-10-21",
+   "last_day": "2023-06-09",
+   "half_hours": 81242,
+   "half_hours_missing": 24,
+   "days_with_gaps": 1
+  },
+  {
+   "node": "OTI0111",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 168.61,
+   "after": 199.18
+  },
+  {
+   "node": "OWH0111",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 178.82,
+   "after": 213.37
+  },
+  {
+   "node": "PAK0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 193.89,
+   "after": 241.8
+  },
+  {
+   "node": "PAO1101",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 192.23,
+   "after": 242.73
+  },
+  {
+   "node": "PEN0221",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 195.98,
+   "after": 244.15
+  },
+  {
+   "node": "PEN0251",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 194.92,
+   "after": 242.59
+  },
+  {
+   "node": "PEN0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 195.48,
+   "after": 243.54
+  },
+  {
+   "node": "PEN1101",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 194.99,
+   "after": 243.2
+  },
+  {
+   "node": "PNI0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 174.8,
+   "after": 204.73
+  },
+  {
+   "node": "PPI2201",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 175.16,
+   "after": 208.02
+  },
+  {
+   "node": "PRM0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 174.05,
+   "after": 204.15
+  },
+  {
+   "node": "RDF0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 178.65,
+   "after": 211.7
+  },
+  {
+   "node": "RDF2201",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 177.17,
+   "after": 210.43
+  },
+  {
+   "node": "RFN1101",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 162.54,
+   "after": 212.0
+  },
+  {
+   "node": "RFN1102",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 177.28,
+   "after": 211.94
+  },
+  {
+   "node": "ROS0221",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 197.53,
+   "after": 246.0
+  },
+  {
+   "node": "ROS1101",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 196.87,
+   "after": 245.24
+  },
+  {
+   "node": "ROT0111",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 178.66,
+   "after": 212.9
+  },
+  {
+   "node": "ROT0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 178.95,
+   "after": 213.19
+  },
+  {
+   "node": "ROT1101",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 177.81,
+   "after": 209.82
+  },
+  {
+   "node": "ROX1101",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 158.15,
+   "after": 180.6
+  },
+  {
+   "node": "ROX2201",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 158.0,
+   "after": 181.19
+  },
+  {
+   "node": "RPO2201",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 171.97,
+   "after": 205.61
+  },
+  {
+   "node": "SBK0331",
+   "first_day": "2018-10-21",
+   "last_day": "2022-04-27",
+   "half_hours": 61682,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0
+  },
+  {
+   "node": "SBK0661",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 176.62,
+   "after": 210.22
+  },
+  {
+   "node": "SDN0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 160.52,
+   "after": 182.87
+  },
+  {
+   "node": "SFD0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 174.74,
+   "after": 209.31
+  },
+  {
+   "node": "SFD2201",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 174.6,
+   "after": 209.23
+  },
+  {
+   "node": "STK0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 177.63,
+   "after": 211.64
+  },
+  {
+   "node": "STK0661",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 177.9,
+   "after": 211.76
+  },
+  {
+   "node": "STK2201",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 177.08,
+   "after": 211.0
+  },
+  {
+   "node": "STU0111",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 161.12,
+   "after": 194.58
+  },
+  {
+   "node": "SVL0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 196.44,
+   "after": 245.25
+  },
+  {
+   "node": "SWN0251",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 194.95,
+   "after": 242.27
+  },
+  {
+   "node": "SWN2201",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 194.06,
+   "after": 242.06
+  },
+  {
+   "node": "TAB0331",
+   "first_day": "2024-06-04",
+   "last_day": "2026-11-30",
+   "half_hours": 43678,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0
+  },
+  {
+   "node": "TAB2201",
+   "first_day": "2024-04-24",
+   "last_day": "2026-11-30",
+   "half_hours": 45612,
+   "half_hours_missing": 34,
+   "days_with_gaps": 1
+  },
+  {
+   "node": "TAK0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 193.49,
+   "after": 241.56
+  },
+  {
+   "node": "TGA0111",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 180.7,
+   "after": 214.91
+  },
+  {
+   "node": "TGA0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 180.34,
+   "after": 214.49
+  },
+  {
+   "node": "THI2201",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 174.84,
+   "after": 208.03
+  },
+  {
+   "node": "TIM0111",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 160.63,
+   "after": 192.02
+  },
+  {
+   "node": "TKA0111",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 150.1,
+   "after": 162.71
+  },
+  {
+   "node": "TKA0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 150.69,
+   "after": 163.39
+  },
+  {
+   "node": "TKB2201",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 154.46,
+   "after": 184.77
+  },
+  {
+   "node": "TKR0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 174.84,
+   "after": 204.78
+  },
+  {
+   "node": "TKU0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 174.41,
+   "after": 204.89
+  },
+  {
+   "node": "TKU2201",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 173.25,
+   "after": 204.31
+  },
+  {
+   "node": "TMI0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 182.06,
+   "after": 218.1
+  },
+  {
+   "node": "TMK0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 162.15,
+   "after": 193.83
+  },
+  {
+   "node": "TMN0551",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 174.13,
+   "after": 219.04
+  },
+  {
+   "node": "TMU0111",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 189.97,
+   "after": 238.84
+  },
+  {
+   "node": "TMU1101",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 189.18,
+   "after": 237.86
+  },
+  {
+   "node": "TNG0111",
+   "first_day": "2018-10-21",
+   "last_day": "2025-04-10",
+   "half_hours": 113470,
+   "half_hours_missing": 4,
+   "days_with_gaps": 1,
+   "before": 174.67,
+   "after": 207.02
+  },
+  {
+   "node": "TNG0551",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 165.45,
+   "after": 206.29
+  },
+  {
+   "node": "TRK0111",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 177.41,
+   "after": 211.93
+  },
+  {
+   "node": "TRK2201",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 176.57,
+   "after": 210.52
+  },
+  {
+   "node": "TUI1101",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 198.4,
+   "after": 224.27
+  },
+  {
+   "node": "TWC2201",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 174.33,
+   "after": 205.01
+  },
+  {
+   "node": "TWH0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 186.76,
+   "after": 232.87
+  },
+  {
+   "node": "TWI2201",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 167.1,
+   "after": 191.9
+  },
+  {
+   "node": "TWZ0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 153.99,
+   "after": 184.25
+  },
+  {
+   "node": "UHT0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 174.56,
+   "after": 204.58
+  },
+  {
+   "node": "WAI0111",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 178.58,
+   "after": 213.06
+  },
+  {
+   "node": "WAI0331",
+   "first_day": "2024-11-22",
+   "last_day": "2026-11-30",
+   "half_hours": 35472,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0
+  },
+  {
+   "node": "WAI0501",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 181.45,
+   "after": 213.8
+  },
+  {
+   "node": "WDV0111",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 177.33,
+   "after": 215.97
+  },
+  {
+   "node": "WDV1101",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 177.05,
+   "after": 215.66
+  },
+  {
+   "node": "WEL0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 206.5,
+   "after": 263.23
+  },
+  {
+   "node": "WGN0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 176.73,
+   "after": 208.84
+  },
+  {
+   "node": "WHI0111",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 177.28,
+   "after": 209.78
+  },
+  {
+   "node": "WHI2201",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 176.97,
+   "after": 199.55
+  },
+  {
+   "node": "WHU0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 193.82,
+   "after": 244.99
+  },
+  {
+   "node": "WHU1101",
+   "first_day": "2026-04-08",
+   "last_day": "2026-11-30",
+   "half_hours": 11353,
+   "half_hours_missing": 21,
+   "days_with_gaps": 1
+  },
+  {
+   "node": "WIL0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 173.92,
+   "after": 203.78
+  },
+  {
+   "node": "WIR0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 196.89,
+   "after": 245.55
+  },
+  {
+   "node": "WKM2201",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 176.64,
+   "after": 210.17
+  },
+  {
+   "node": "WKO0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 196.3,
+   "after": 247.57
+  },
+  {
+   "node": "WPA2201",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 176.0,
+   "after": 208.8
+  },
+  {
+   "node": "WPR0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 170.01,
+   "after": 202.86
+  },
+  {
+   "node": "WPR0661",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 168.96,
+   "after": 201.8
+  },
+  {
+   "node": "WPW0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 184.08,
+   "after": 233.29
+  },
+  {
+   "node": "WRD0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 196.12,
+   "after": 244.76
+  },
+  {
+   "node": "WRK0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 174.44,
+   "after": 207.87
+  },
+  {
+   "node": "WRK2201",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 174.72,
+   "after": 207.92
+  },
+  {
+   "node": "WTK0111",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 152.17,
+   "after": 182.84
+  },
+  {
+   "node": "WTK0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 151.92,
+   "after": 183.08
+  },
+  {
+   "node": "WTK2201",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 152.71,
+   "after": 183.48
+  },
+  {
+   "node": "WTU0331",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 177.83,
+   "after": 211.86
+  },
+  {
+   "node": "WVY0111",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 174.26,
+   "after": 206.12
+  },
+  {
+   "node": "WVY1101",
+   "first_day": "2020-11-12",
+   "last_day": "2026-11-30",
+   "half_hours": 106080,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 173.56,
+   "after": 205.3
+  },
+  {
+   "node": "WWD1102",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 174.02,
+   "after": 203.55
+  },
+  {
+   "node": "WWD1103",
+   "first_day": "2018-10-21",
+   "last_day": "2026-11-30",
+   "half_hours": 142224,
+   "half_hours_missing": 0,
+   "days_with_gaps": 0,
+   "before": 174.0,
+   "after": 203.53
+  }
+ ]
+}

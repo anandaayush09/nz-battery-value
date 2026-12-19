@@ -26,17 +26,27 @@ class Plan:
     discharge: np.ndarray  # MW sent to the grid in each half hour
 
 
-def plan(prices: np.ndarray, battery: Battery) -> Plan:
+def plan(
+    prices: np.ndarray,
+    battery: Battery,
+    *,
+    start_mwh: float = 0.0,
+    used_mwh: float = 0.0,
+) -> Plan:
     """The most profitable plan if these prices came true.
 
-    It starts and ends empty. It never charges and discharges in the same half
-    hour: that only pays when prices are negative, and then needs on/off variables.
+    It ends empty. It starts with start_mwh stored, having already taken used_mwh out
+    of the store today (both zero when planning a whole day). It never charges and
+    discharges in the same half hour: that only pays when prices are negative, and
+    then needs on/off variables.
     """
     if not np.isfinite(prices).all():
         raise ValueError("prices must be finite numbers")
-    made = _solve(prices, battery, one_way_at_a_time=False)
+    start = min(max(start_mwh, 0.0), battery.energy_mwh)
+    left = max(battery.cycles_per_day * battery.energy_mwh - used_mwh, start)
+    made = _solve(prices, battery, start, left, one_way_at_a_time=False)
     if np.any((made.charge > TOLERANCE) & (made.discharge > TOLERANCE)):
-        made = _solve(prices, battery, one_way_at_a_time=True)
+        made = _solve(prices, battery, start, left, one_way_at_a_time=True)
     return made
 
 
@@ -47,7 +57,14 @@ def revenue(made: Plan, prices: np.ndarray, battery: Battery) -> float:
     return float(prices @ (sent - taken) - battery.cycle_cost * sent.sum())
 
 
-def _solve(prices: np.ndarray, battery: Battery, *, one_way_at_a_time: bool) -> Plan:
+def _solve(
+    prices: np.ndarray,
+    battery: Battery,
+    start: float,
+    left: float,
+    *,
+    one_way_at_a_time: bool,
+) -> Plan:
     n, power = len(prices), battery.power_mw
     one_way = battery.efficiency**0.5
     identity, none = np.eye(n), np.zeros((n, n))
@@ -59,14 +76,14 @@ def _solve(prices: np.ndarray, battery: Battery, *, one_way_at_a_time: bool) -> 
         return np.hstack([block, np.zeros((len(block), switches))])
 
     running = np.tril(np.ones((n, n))) * HOURS
-    full = np.full(n, battery.energy_mwh)
-    full[-1] = 0.0  # end the day empty
+    # Bounds on the change in stored energy since the first half hour.
+    lowest = np.full(n, -start)
+    highest = np.full(n, battery.energy_mwh - start)
+    highest[-1] = -start  # end the day empty
     taken_out = row(np.zeros((1, n)), np.full((1, n), HOURS / one_way))
     constraints = [
-        LinearConstraint(row(running * one_way, -running / one_way), 0, full),
-        LinearConstraint(
-            taken_out, -np.inf, battery.cycles_per_day * battery.energy_mwh
-        ),
+        LinearConstraint(row(running * one_way, -running / one_way), lowest, highest),
+        LinearConstraint(taken_out, -np.inf, left),
     ]
     if one_way_at_a_time:
         charge_only = np.hstack([identity, none, -power * identity])

@@ -1,0 +1,1016 @@
+{
+ "node": "OTA2201",
+ "first": "2021-01-01",
+ "last": "2024-12-31",
+ "units": "NZD per MW per year; capture is share of ceiling",
+ "grid": {
+  "efficiency": [
+   0.75,
+   0.8,
+   0.85,
+   0.9,
+   0.95
+  ],
+  "energy_mwh": [
+   1.0,
+   2.0,
+   3.0,
+   4.0
+  ],
+  "cycle_cost": [
+   0.0,
+   10.0,
+   20.0,
+   30.0,
+   40.0
+  ]
+ },
+ "summary": {
+  "model": {
+   "lowest_median_highest": [
+    17513.94106884965,
+    51632.18676172331,
+    124890.49549591482
+   ],
+   "sobol_first_and_total": {
+    "efficiency": [
+     0.18004276822851004,
+     0.21161732733867802
+    ],
+    "energy_mwh": [
+     0.5346878387775233,
+     0.6013371979692836
+    ],
+    "cycle_cost": [
+     0.21602630336773745,
+     0.2572331736109583
+    ]
+   }
+  },
+  "operator": {
+   "lowest_median_highest": [
+    15450.739655666053,
+    49240.91439731447,
+    119285.61718219632
+   ],
+   "sobol_first_and_total": {
+    "efficiency": [
+     0.184328784734384,
+     0.2170778957615909
+    ],
+    "energy_mwh": [
+     0.5376931843744021,
+     0.6033488204007429
+    ],
+    "cycle_cost": [
+     0.2091172966143387,
+     0.24939498277410224
+    ]
+   }
+  },
+  "added": {
+   "lowest_median_highest": [
+    1782.9422090359424,
+    3870.2753469148975,
+    5774.310810727576
+   ],
+   "sobol_first_and_total": {
+    "efficiency": [
+     0.08177422498838294,
+     0.16076241079695333
+    ],
+    "energy_mwh": [
+     0.43741138820615616,
+     0.5393805984865758
+    ],
+    "cycle_cost": [
+     0.33487870530589364,
+     0.45622742865171434
+    ]
+   }
+  },
+  "capture": {
+   "lowest_median_highest": [
+    0.3761559593652658,
+    0.5353052519455465,
+    0.6672364279220098
+   ],
+   "sobol_first_and_total": {
+    "efficiency": [
+     0.3985083824412295,
+     0.40818637267019087
+    ],
+    "energy_mwh": [
+     0.027014428556799586,
+     0.042382872626220654
+    ],
+    "cycle_cost": [
+     0.5550458482923922,
+     0.5691893716939717
+    ]
+   }
+  }
+ },
+ "cases": [
+  {
+   "efficiency": 0.75,
+   "energy_mwh": 1.0,
+   "cycle_cost": 0.0,
+   "model": 29047.21476292386,
+   "operator": 26232.654526852344,
+   "added": 2814.5602360715193,
+   "capture": 0.5167331373341824
+  },
+  {
+   "efficiency": 0.75,
+   "energy_mwh": 1.0,
+   "cycle_cost": 10.0,
+   "model": 26054.763185427368,
+   "operator": 23279.273852963743,
+   "added": 2775.4893324636237,
+   "capture": 0.4895137902993977
+  },
+  {
+   "efficiency": 0.75,
+   "energy_mwh": 1.0,
+   "cycle_cost": 20.0,
+   "model": 22854.624048107926,
+   "operator": 20475.52696701304,
+   "added": 2379.0970810948807,
+   "capture": 0.45383070988779484
+  },
+  {
+   "efficiency": 0.75,
+   "energy_mwh": 1.0,
+   "cycle_cost": 30.0,
+   "model": 19956.88374198234,
+   "operator": 17769.86125574048,
+   "added": 2187.0224862418568,
+   "capture": 0.4191114200073266
+  },
+  {
+   "efficiency": 0.75,
+   "energy_mwh": 1.0,
+   "cycle_cost": 40.0,
+   "model": 17513.94106884965,
+   "operator": 15450.739655666053,
+   "added": 2063.201413183593,
+   "capture": 0.38927961392696636
+  },
+  {
+   "efficiency": 0.75,
+   "energy_mwh": 2.0,
+   "cycle_cost": 0.0,
+   "model": 50223.273133763956,
+   "operator": 46139.116602532864,
+   "added": 4084.1565312310986,
+   "capture": 0.5455116849295459
+  },
+  {
+   "efficiency": 0.75,
+   "energy_mwh": 2.0,
+   "cycle_cost": 10.0,
+   "model": 44134.06706131295,
+   "operator": 40291.378319779724,
+   "added": 3842.68874153323,
+   "capture": 0.5116193375687064
+  },
+  {
+   "efficiency": 0.75,
+   "energy_mwh": 2.0,
+   "cycle_cost": 20.0,
+   "model": 38259.44325814036,
+   "operator": 35055.852994028966,
+   "added": 3203.590264111396,
+   "capture": 0.47370440266540154
+  },
+  {
+   "efficiency": 0.75,
+   "energy_mwh": 2.0,
+   "cycle_cost": 30.0,
+   "model": 32955.968196045695,
+   "operator": 30234.55582392881,
+   "added": 2721.4123721168826,
+   "capture": 0.4360757655870063
+  },
+  {
+   "efficiency": 0.75,
+   "energy_mwh": 2.0,
+   "cycle_cost": 40.0,
+   "model": 28599.219094124444,
+   "operator": 26041.977867754216,
+   "added": 2557.241226370232,
+   "capture": 0.40474590531110954
+  },
+  {
+   "efficiency": 0.75,
+   "energy_mwh": 3.0,
+   "cycle_cost": 0.0,
+   "model": 65270.48526310074,
+   "operator": 60201.77906962002,
+   "added": 5068.706193480712,
+   "capture": 0.5531034888106583
+  },
+  {
+   "efficiency": 0.75,
+   "energy_mwh": 3.0,
+   "cycle_cost": 10.0,
+   "model": 56144.225155931184,
+   "operator": 51693.03394358198,
+   "added": 4451.1912123491875,
+   "capture": 0.5123213182591191
+  },
+  {
+   "efficiency": 0.75,
+   "energy_mwh": 3.0,
+   "cycle_cost": 20.0,
+   "model": 48024.56929427786,
+   "operator": 44262.36528709538,
+   "added": 3762.2040071824717,
+   "capture": 0.47205359467595526
+  },
+  {
+   "efficiency": 0.75,
+   "energy_mwh": 3.0,
+   "cycle_cost": 30.0,
+   "model": 40593.6242726711,
+   "operator": 37488.624105246214,
+   "added": 3105.0001674248847,
+   "capture": 0.4299668836322799
+  },
+  {
+   "efficiency": 0.75,
+   "energy_mwh": 3.0,
+   "cycle_cost": 40.0,
+   "model": 34658.38432508005,
+   "operator": 31743.25566395457,
+   "added": 2915.128661125486,
+   "capture": 0.3958404781919747
+  },
+  {
+   "efficiency": 0.75,
+   "energy_mwh": 4.0,
+   "cycle_cost": 0.0,
+   "model": 74354.60686546382,
+   "operator": 69462.62478465484,
+   "added": 4891.982080808988,
+   "capture": 0.5421896635985365
+  },
+  {
+   "efficiency": 0.75,
+   "energy_mwh": 4.0,
+   "cycle_cost": 10.0,
+   "model": 62983.13619212445,
+   "operator": 58751.275109634546,
+   "added": 4231.861082489906,
+   "capture": 0.4983803995735211
+  },
+  {
+   "efficiency": 0.75,
+   "energy_mwh": 4.0,
+   "cycle_cost": 20.0,
+   "model": 52922.83629268801,
+   "operator": 49608.529880905386,
+   "added": 3314.306411782633,
+   "capture": 0.45428043603970175
+  },
+  {
+   "efficiency": 0.75,
+   "energy_mwh": 4.0,
+   "cycle_cost": 30.0,
+   "model": 44035.65856307974,
+   "operator": 41296.19493221041,
+   "added": 2739.4636308693307,
+   "capture": 0.41011818957790197
+  },
+  {
+   "efficiency": 0.75,
+   "energy_mwh": 4.0,
+   "cycle_cost": 40.0,
+   "model": 37200.93852796242,
+   "operator": 34222.85075615143,
+   "added": 2978.0877718109864,
+   "capture": 0.3761559593652658
+  },
+  {
+   "efficiency": 0.8,
+   "energy_mwh": 1.0,
+   "cycle_cost": 0.0,
+   "model": 32748.628584712693,
+   "operator": 29927.82321119659,
+   "added": 2820.805373516104,
+   "capture": 0.5447172507163778
+  },
+  {
+   "efficiency": 0.8,
+   "energy_mwh": 1.0,
+   "cycle_cost": 10.0,
+   "model": 29537.615167766457,
+   "operator": 26664.01909966448,
+   "added": 2873.59606810197,
+   "capture": 0.5185782753438285
+  },
+  {
+   "efficiency": 0.8,
+   "energy_mwh": 1.0,
+   "cycle_cost": 20.0,
+   "model": 26368.517712969282,
+   "operator": 23672.13565809177,
+   "added": 2696.3820548775116,
+   "capture": 0.4890413971053674
+  },
+  {
+   "efficiency": 0.8,
+   "energy_mwh": 1.0,
+   "cycle_cost": 30.0,
+   "model": 23071.03121007136,
+   "operator": 20789.69309036683,
+   "added": 2281.338119704531,
+   "capture": 0.4523958103513553
+  },
+  {
+   "efficiency": 0.8,
+   "energy_mwh": 1.0,
+   "cycle_cost": 40.0,
+   "model": 20111.86213112659,
+   "operator": 18253.472410890936,
+   "added": 1858.3897202356536,
+   "capture": 0.41741948857665945
+  },
+  {
+   "efficiency": 0.8,
+   "energy_mwh": 2.0,
+   "cycle_cost": 0.0,
+   "model": 57154.17741202454,
+   "operator": 52634.91146997502,
+   "added": 4519.265942049526,
+   "capture": 0.5771036762581768
+  },
+  {
+   "efficiency": 0.8,
+   "energy_mwh": 2.0,
+   "cycle_cost": 10.0,
+   "model": 50772.32754440582,
+   "operator": 46253.704194285696,
+   "added": 4518.623350120119,
+   "capture": 0.5469103902373346
+  },
+  {
+   "efficiency": 0.8,
+   "energy_mwh": 2.0,
+   "cycle_cost": 20.0,
+   "model": 44385.00936525913,
+   "operator": 40464.95497131572,
+   "added": 3920.0543939434183,
+   "capture": 0.5105130673024211
+  },
+  {
+   "efficiency": 0.8,
+   "energy_mwh": 2.0,
+   "cycle_cost": 30.0,
+   "model": 38093.3093488132,
+   "operator": 35091.89702615298,
+   "added": 3001.41232266021,
+   "capture": 0.4683145676793579
+  },
+  {
+   "efficiency": 0.8,
+   "energy_mwh": 2.0,
+   "cycle_cost": 40.0,
+   "model": 32822.22101920078,
+   "operator": 30456.658692653487,
+   "added": 2365.562326547287,
+   "capture": 0.43181452480381943
+  },
+  {
+   "efficiency": 0.8,
+   "energy_mwh": 3.0,
+   "cycle_cost": 0.0,
+   "model": 75095.92399282362,
+   "operator": 69610.88277800017,
+   "added": 5485.041214823427,
+   "capture": 0.5872116862380722
+  },
+  {
+   "efficiency": 0.8,
+   "energy_mwh": 3.0,
+   "cycle_cost": 10.0,
+   "model": 65703.30293759689,
+   "operator": 60101.572920135804,
+   "added": 5601.730017461084,
+   "capture": 0.5530615998489617
+  },
+  {
+   "efficiency": 0.8,
+   "energy_mwh": 3.0,
+   "cycle_cost": 20.0,
+   "model": 56441.639579850016,
+   "operator": 51845.183230010945,
+   "added": 4596.456349839067,
+   "capture": 0.5117475208740018
+  },
+  {
+   "efficiency": 0.8,
+   "energy_mwh": 3.0,
+   "cycle_cost": 30.0,
+   "model": 47321.8117069847,
+   "operator": 44252.877588137904,
+   "added": 3068.9341188467974,
+   "capture": 0.4625960439813417
+  },
+  {
+   "efficiency": 0.8,
+   "energy_mwh": 3.0,
+   "cycle_cost": 40.0,
+   "model": 40048.97430271424,
+   "operator": 37673.67617453062,
+   "added": 2375.2981281836273,
+   "capture": 0.42255444261042785
+  },
+  {
+   "efficiency": 0.8,
+   "energy_mwh": 4.0,
+   "cycle_cost": 0.0,
+   "model": 87257.46891788804,
+   "operator": 81636.68516952892,
+   "added": 5620.783748359104,
+   "capture": 0.5825927856201513
+  },
+  {
+   "efficiency": 0.8,
+   "energy_mwh": 4.0,
+   "cycle_cost": 10.0,
+   "model": 74873.70801427588,
+   "operator": 69492.39910009239,
+   "added": 5381.308914183488,
+   "capture": 0.5424710062405863
+  },
+  {
+   "efficiency": 0.8,
+   "energy_mwh": 4.0,
+   "cycle_cost": 20.0,
+   "model": 63115.62105925353,
+   "operator": 58891.58414794798,
+   "added": 4224.036911305574,
+   "capture": 0.496201391900508
+  },
+  {
+   "efficiency": 0.8,
+   "energy_mwh": 4.0,
+   "cycle_cost": 30.0,
+   "model": 51869.42157840682,
+   "operator": 49591.33000420024,
+   "added": 2278.091574206587,
+   "capture": 0.4428425856533684
+  },
+  {
+   "efficiency": 0.8,
+   "energy_mwh": 4.0,
+   "cycle_cost": 40.0,
+   "model": 43288.371060260244,
+   "operator": 41336.421657521445,
+   "added": 1951.9494027388027,
+   "capture": 0.4017188956064159
+  },
+  {
+   "efficiency": 0.85,
+   "energy_mwh": 1.0,
+   "cycle_cost": 0.0,
+   "model": 36357.055446008344,
+   "operator": 33727.15134433177,
+   "added": 2629.904101676578,
+   "capture": 0.5687140355070923
+  },
+  {
+   "efficiency": 0.85,
+   "energy_mwh": 1.0,
+   "cycle_cost": 10.0,
+   "model": 33010.95924469059,
+   "operator": 30370.52626063987,
+   "added": 2640.4329840507216,
+   "capture": 0.5446107309411482
+  },
+  {
+   "efficiency": 0.85,
+   "energy_mwh": 1.0,
+   "cycle_cost": 20.0,
+   "model": 29689.423259907395,
+   "operator": 27020.970833326595,
+   "added": 2668.452426580794,
+   "capture": 0.5171268436241221
+  },
+  {
+   "efficiency": 0.85,
+   "energy_mwh": 1.0,
+   "cycle_cost": 30.0,
+   "model": 26404.526252713666,
+   "operator": 23984.01673912005,
+   "added": 2420.5095135936144,
+   "capture": 0.48601943978832784
+  },
+  {
+   "efficiency": 0.85,
+   "energy_mwh": 1.0,
+   "cycle_cost": 40.0,
+   "model": 22943.043481212557,
+   "operator": 21160.101272176613,
+   "added": 1782.9422090359424,
+   "capture": 0.44685683962391054
+  },
+  {
+   "efficiency": 0.85,
+   "energy_mwh": 2.0,
+   "cycle_cost": 0.0,
+   "model": 63892.19065801964,
+   "operator": 59203.43081968984,
+   "added": 4688.759838329792,
+   "capture": 0.6033233223372846
+  },
+  {
+   "efficiency": 0.85,
+   "energy_mwh": 2.0,
+   "cycle_cost": 10.0,
+   "model": 57205.05917136806,
+   "operator": 52463.26293913162,
+   "added": 4741.796232236439,
+   "capture": 0.5757905552443162
+  },
+  {
+   "efficiency": 0.85,
+   "energy_mwh": 2.0,
+   "cycle_cost": 20.0,
+   "model": 50636.05197623123,
+   "operator": 46053.27708482313,
+   "added": 4582.7748914081,
+   "capture": 0.5438997036248218
+  },
+  {
+   "efficiency": 0.85,
+   "energy_mwh": 2.0,
+   "cycle_cost": 30.0,
+   "model": 43979.674159775444,
+   "operator": 40156.24250592279,
+   "added": 3823.4316538526573,
+   "capture": 0.5048209722765034
+  },
+  {
+   "efficiency": 0.85,
+   "energy_mwh": 2.0,
+   "cycle_cost": 40.0,
+   "model": 37659.35275709549,
+   "operator": 34927.58103503212,
+   "added": 2731.7717220633713,
+   "capture": 0.46264975490638166
+  },
+  {
+   "efficiency": 0.85,
+   "energy_mwh": 3.0,
+   "cycle_cost": 0.0,
+   "model": 84786.52859916516,
+   "operator": 79332.78230369616,
+   "added": 5453.746295468984,
+   "capture": 0.6154896612155377
+  },
+  {
+   "efficiency": 0.85,
+   "energy_mwh": 3.0,
+   "cycle_cost": 10.0,
+   "model": 74912.42350475119,
+   "operator": 69221.17077475219,
+   "added": 5691.252729998988,
+   "capture": 0.584928926677145
+  },
+  {
+   "efficiency": 0.85,
+   "energy_mwh": 3.0,
+   "cycle_cost": 20.0,
+   "model": 65181.14438673346,
+   "operator": 60007.41817171693,
+   "added": 5173.726215016545,
+   "capture": 0.5479715706962967
+  },
+  {
+   "efficiency": 0.85,
+   "energy_mwh": 3.0,
+   "cycle_cost": 30.0,
+   "model": 55520.37351865515,
+   "operator": 51372.66236714303,
+   "added": 4147.711151512124,
+   "capture": 0.503296837795754
+  },
+  {
+   "efficiency": 0.85,
+   "energy_mwh": 3.0,
+   "cycle_cost": 40.0,
+   "model": 46926.07091396991,
+   "operator": 44004.597336747014,
+   "added": 2921.473577222906,
+   "capture": 0.45939094086040166
+  },
+  {
+   "efficiency": 0.85,
+   "energy_mwh": 4.0,
+   "cycle_cost": 0.0,
+   "model": 100073.62348534676,
+   "operator": 94570.95097758187,
+   "added": 5502.672507764897,
+   "capture": 0.6160575508306916
+  },
+  {
+   "efficiency": 0.85,
+   "energy_mwh": 4.0,
+   "cycle_cost": 10.0,
+   "model": 86988.33377261405,
+   "operator": 81347.15528991318,
+   "added": 5641.178482700892,
+   "capture": 0.5807766291045351
+  },
+  {
+   "efficiency": 0.85,
+   "energy_mwh": 4.0,
+   "cycle_cost": 20.0,
+   "model": 74392.02613648951,
+   "operator": 69235.40820865717,
+   "added": 5156.617927832349,
+   "capture": 0.5389494231941402
+  },
+  {
+   "efficiency": 0.85,
+   "energy_mwh": 4.0,
+   "cycle_cost": 30.0,
+   "model": 62040.40263042398,
+   "operator": 58230.433393589505,
+   "added": 3809.969236834484,
+   "capture": 0.4883598915160098
+  },
+  {
+   "efficiency": 0.85,
+   "energy_mwh": 4.0,
+   "cycle_cost": 40.0,
+   "model": 51394.951945039786,
+   "operator": 48890.49879042869,
+   "added": 2504.45315461109,
+   "capture": 0.44015727905774676
+  },
+  {
+   "efficiency": 0.9,
+   "energy_mwh": 1.0,
+   "cycle_cost": 0.0,
+   "model": 39808.829567548615,
+   "operator": 37203.0059812553,
+   "added": 2605.8235862933125,
+   "capture": 0.5890191966197251
+  },
+  {
+   "efficiency": 0.9,
+   "energy_mwh": 1.0,
+   "cycle_cost": 10.0,
+   "model": 36346.21718537458,
+   "operator": 33716.12620391806,
+   "added": 2630.0909814565134,
+   "capture": 0.5664802812171706
+  },
+  {
+   "efficiency": 0.9,
+   "energy_mwh": 1.0,
+   "cycle_cost": 20.0,
+   "model": 32911.97399272811,
+   "operator": 30232.690294200318,
+   "added": 2679.2836985277977,
+   "capture": 0.5410957210734385
+  },
+  {
+   "efficiency": 0.9,
+   "energy_mwh": 1.0,
+   "cycle_cost": 30.0,
+   "model": 29480.90875307731,
+   "operator": 26876.87591788513,
+   "added": 2604.032835192179,
+   "capture": 0.5119192243658759
+  },
+  {
+   "efficiency": 0.9,
+   "energy_mwh": 1.0,
+   "cycle_cost": 40.0,
+   "model": 26041.84344278767,
+   "operator": 23902.57707510889,
+   "added": 2139.266367678786,
+   "capture": 0.4782723133936585
+  },
+  {
+   "efficiency": 0.9,
+   "energy_mwh": 2.0,
+   "cycle_cost": 0.0,
+   "model": 70396.13597177462,
+   "operator": 65669.82367130964,
+   "added": 4726.312300464983,
+   "capture": 0.6255158495834182
+  },
+  {
+   "efficiency": 0.9,
+   "energy_mwh": 2.0,
+   "cycle_cost": 10.0,
+   "model": 63469.239718822144,
+   "operator": 58680.103734666765,
+   "added": 4789.135984155363,
+   "capture": 0.6003228487568029
+  },
+  {
+   "efficiency": 0.9,
+   "energy_mwh": 2.0,
+   "cycle_cost": 20.0,
+   "model": 56620.0350327286,
+   "operator": 51911.676275168604,
+   "added": 4708.3587575599995,
+   "capture": 0.5710174519608968
+  },
+  {
+   "efficiency": 0.9,
+   "energy_mwh": 2.0,
+   "cycle_cost": 30.0,
+   "model": 49785.14778197362,
+   "operator": 45394.39549849241,
+   "added": 4390.752283481209,
+   "capture": 0.5361874390133496
+  },
+  {
+   "efficiency": 0.9,
+   "energy_mwh": 2.0,
+   "cycle_cost": 40.0,
+   "model": 43043.67033235007,
+   "operator": 39811.21994578349,
+   "added": 3232.450386566574,
+   "capture": 0.49605591129066495
+  },
+  {
+   "efficiency": 0.9,
+   "energy_mwh": 3.0,
+   "cycle_cost": 0.0,
+   "model": 94291.83284306718,
+   "operator": 88819.49199667391,
+   "added": 5472.340846393269,
+   "capture": 0.6397139942781717
+  },
+  {
+   "efficiency": 0.9,
+   "energy_mwh": 3.0,
+   "cycle_cost": 10.0,
+   "model": 83894.22109102932,
+   "operator": 78394.92209596622,
+   "added": 5499.298995063081,
+   "capture": 0.6113057790671321
+  },
+  {
+   "efficiency": 0.9,
+   "energy_mwh": 3.0,
+   "cycle_cost": 20.0,
+   "model": 73690.37834699129,
+   "operator": 68334.39879075931,
+   "added": 5355.979556231978,
+   "capture": 0.5775916318001061
+  },
+  {
+   "efficiency": 0.9,
+   "energy_mwh": 3.0,
+   "cycle_cost": 30.0,
+   "model": 63563.236172995305,
+   "operator": 59005.04214824256,
+   "added": 4558.194024752751,
+   "capture": 0.5368890787383275
+  },
+  {
+   "efficiency": 0.9,
+   "energy_mwh": 3.0,
+   "cycle_cost": 40.0,
+   "model": 54070.14395579268,
+   "operator": 50685.33588268305,
+   "added": 3384.8080731096234,
+   "capture": 0.49327210489801926
+  },
+  {
+   "efficiency": 0.9,
+   "energy_mwh": 4.0,
+   "cycle_cost": 0.0,
+   "model": 112753.4497597758,
+   "operator": 107106.6701224812,
+   "added": 5646.779637294619,
+   "capture": 0.6442822749015598
+  },
+  {
+   "efficiency": 0.9,
+   "energy_mwh": 4.0,
+   "cycle_cost": 10.0,
+   "model": 98955.6287069838,
+   "operator": 93329.45208249392,
+   "added": 5626.176624489882,
+   "capture": 0.6123814086899602
+  },
+  {
+   "efficiency": 0.9,
+   "energy_mwh": 4.0,
+   "cycle_cost": 20.0,
+   "model": 85350.65365212907,
+   "operator": 80343.73078693714,
+   "added": 5006.922865191929,
+   "capture": 0.5727551007076986
+  },
+  {
+   "efficiency": 0.9,
+   "energy_mwh": 4.0,
+   "cycle_cost": 30.0,
+   "model": 72407.27376287793,
+   "operator": 68337.5118018227,
+   "added": 4069.761961055242,
+   "capture": 0.5278449056785472
+  },
+  {
+   "efficiency": 0.9,
+   "energy_mwh": 4.0,
+   "cycle_cost": 40.0,
+   "model": 60296.11493185837,
+   "operator": 57400.98752750525,
+   "added": 2895.1274043531207,
+   "capture": 0.4784980313313339
+  },
+  {
+   "efficiency": 0.95,
+   "energy_mwh": 1.0,
+   "cycle_cost": 0.0,
+   "model": 43093.30358604723,
+   "operator": 40486.45043558961,
+   "added": 2606.8531504576163,
+   "capture": 0.606182960421844
+  },
+  {
+   "efficiency": 0.95,
+   "energy_mwh": 1.0,
+   "cycle_cost": 10.0,
+   "model": 39535.72365019194,
+   "operator": 36913.52826735991,
+   "added": 2622.1953828320343,
+   "capture": 0.585101395477761
+  },
+  {
+   "efficiency": 0.95,
+   "energy_mwh": 1.0,
+   "cycle_cost": 20.0,
+   "model": 35970.59598470243,
+   "operator": 33348.43896362465,
+   "added": 2622.1570210777736,
+   "capture": 0.5608898592272468
+  },
+  {
+   "efficiency": 0.95,
+   "energy_mwh": 1.0,
+   "cycle_cost": 30.0,
+   "model": 32479.090342333788,
+   "operator": 29980.602524805192,
+   "added": 2498.4878175285903,
+   "capture": 0.5344230648777433
+  },
+  {
+   "efficiency": 0.95,
+   "energy_mwh": 1.0,
+   "cycle_cost": 40.0,
+   "model": 28958.915272817492,
+   "operator": 26605.801187031306,
+   "added": 2353.114085786178,
+   "capture": 0.5037116249942618
+  },
+  {
+   "efficiency": 0.95,
+   "energy_mwh": 2.0,
+   "cycle_cost": 0.0,
+   "model": 76529.63079444978,
+   "operator": 71771.21171458093,
+   "added": 4758.41907986884,
+   "capture": 0.6436192853437408
+  },
+  {
+   "efficiency": 0.95,
+   "energy_mwh": 2.0,
+   "cycle_cost": 10.0,
+   "model": 69416.65615659785,
+   "operator": 64579.42984462248,
+   "added": 4837.226311975362,
+   "capture": 0.6204424070461868
+  },
+  {
+   "efficiency": 0.95,
+   "energy_mwh": 2.0,
+   "cycle_cost": 20.0,
+   "model": 62299.084962254055,
+   "operator": 57568.72790136296,
+   "added": 4730.357060891095,
+   "capture": 0.5929200093651528
+  },
+  {
+   "efficiency": 0.95,
+   "energy_mwh": 2.0,
+   "cycle_cost": 30.0,
+   "model": 55363.84038704722,
+   "operator": 50937.51337352345,
+   "added": 4426.327013523779,
+   "capture": 0.5622190651080787
+  },
+  {
+   "efficiency": 0.95,
+   "energy_mwh": 2.0,
+   "cycle_cost": 40.0,
+   "model": 48434.585271271055,
+   "operator": 44499.06520294015,
+   "added": 3935.5200683308994,
+   "capture": 0.5259754479993538
+  },
+  {
+   "efficiency": 0.95,
+   "energy_mwh": 3.0,
+   "cycle_cost": 0.0,
+   "model": 103313.86633315346,
+   "operator": 97908.0061174319,
+   "added": 5405.860215721567,
+   "capture": 0.659422446284513
+  },
+  {
+   "efficiency": 0.95,
+   "energy_mwh": 3.0,
+   "cycle_cost": 10.0,
+   "model": 92644.8794879443,
+   "operator": 87122.94973393076,
+   "added": 5521.92975401352,
+   "capture": 0.6338314947281347
+  },
+  {
+   "efficiency": 0.95,
+   "energy_mwh": 3.0,
+   "cycle_cost": 20.0,
+   "model": 81990.7222087862,
+   "operator": 76735.16162861547,
+   "added": 5255.560580170754,
+   "capture": 0.6025322222962644
+  },
+  {
+   "efficiency": 0.95,
+   "energy_mwh": 3.0,
+   "cycle_cost": 30.0,
+   "model": 71610.90057891341,
+   "operator": 66948.68180929807,
+   "added": 4662.21876961536,
+   "capture": 0.5665768478347162
+  },
+  {
+   "efficiency": 0.95,
+   "energy_mwh": 3.0,
+   "cycle_cost": 40.0,
+   "model": 61510.3015594459,
+   "operator": 57612.43960714935,
+   "added": 3897.8619522965646,
+   "capture": 0.5252923377139873
+  },
+  {
+   "efficiency": 0.95,
+   "energy_mwh": 4.0,
+   "cycle_cost": 0.0,
+   "model": 124890.49549591482,
+   "operator": 119285.61718219632,
+   "added": 5604.878313718504,
+   "capture": 0.6672364279220098
+  },
+  {
+   "efficiency": 0.95,
+   "energy_mwh": 4.0,
+   "cycle_cost": 10.0,
+   "model": 110668.98076021727,
+   "operator": 104894.66994948969,
+   "added": 5774.310810727576,
+   "capture": 0.6388856626792392
+  },
+  {
+   "efficiency": 0.95,
+   "energy_mwh": 4.0,
+   "cycle_cost": 20.0,
+   "model": 96497.12023243296,
+   "operator": 91173.52855913722,
+   "added": 5323.591673295736,
+   "capture": 0.6032307030909642
+  },
+  {
+   "efficiency": 0.95,
+   "energy_mwh": 4.0,
+   "cycle_cost": 30.0,
+   "model": 82739.69051774812,
+   "operator": 78419.18495588523,
+   "added": 4320.505561862921,
+   "capture": 0.561454137540494
+  },
+  {
+   "efficiency": 0.95,
+   "energy_mwh": 4.0,
+   "cycle_cost": 40.0,
+   "model": 70072.072462648,
+   "operator": 66537.90802136816,
+   "added": 3534.164441279843,
+   "capture": 0.5175017038387681
+  }
+ ]
+}

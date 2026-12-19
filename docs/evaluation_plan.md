@@ -200,6 +200,22 @@ question 1 is closed and unchanged):
   the highest voltage, then the lowest code.
 - I add one figure for scale: how far the median grid point is below the best.
 
+**19 December 2026, further studies on the development years** (both questions
+are closed and unchanged; none of these reads a held-out price):
+
+- The chosen model is fitted again at every ranked grid point, with nothing
+  chosen again. One ridge model shared by all points is compared with one for
+  each.
+- The battery settings are varied on a full grid, with Sobol indices computed
+  exactly on it. Three settings are few enough to run every combination, so
+  nothing is sampled at random.
+- The decision time is moved to 12:30 and 18:30, and the day is re-planned as
+  newer operator runs appear. I added 23:30 after the first re-planning result, to
+  separate what the evening runs add from what re-planning in the day adds. The planner can now start from a part-charged
+  battery. For a whole day it gives the same figures as before.
+- One rule reads held-out days: the count of which half hours each grid point has
+  covers the whole archive. It uses no price or forecast.
+
 ## Outcome
 
 The held-out run was made once, on 18 December 2026, from commit eb1918c

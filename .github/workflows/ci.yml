@@ -24,4 +24,7 @@ jobs:
       - run: uv run ruff format --check .
       - run: uv run mypy
       - run: uv run pytest
-      - run: uv run pip-audit --skip-editable
+      # CVE-2026-92786: LightGBM 4.7.0 reads crafted text model files unsafely. No fixed
+      # version exists and this project never loads a saved model. Remove this when
+      # LightGBM releases a fix.
+      - run: uv run pip-audit --skip-editable --ignore-vuln CVE-2026-92786

@@ -16,6 +16,10 @@ from nz_battery.timegrid import days, periods_in_day
 # The plan for day D is fixed at 15:00 on D-1. A run counts only if it is stamped
 # by 14:30, which leaves half an hour for publication.
 CUTOFF = time(14, 30)
+# An earlier view of the same day, to see what has changed. Runs look about 36 hours
+# ahead, so the run of about 10:10 is the earliest that reaches the evening peak (it
+# stops at 22:00).
+MORNING = time(10, 30)
 COLUMNS = ["node", "trade_date", "period", "price", "run_time", "price_type"]
 # A few daily zips (7 to 9 August 2020) hold gzipped runs.
 RUN_NAME = re.compile(r"PRSL\d{8}(\d{6})\.csv(\.gz)?")
@@ -119,15 +123,28 @@ def day_ahead(
     return keep, record
 
 
-def build_day_ahead(data_dir: Path, first: date, last: date) -> list[DayRecord]:
-    """Store the decision-time forecast of every day, one Parquet file a month."""
-    out = data_dir / "processed" / "day_ahead"
+def build_day_ahead(
+    data_dir: Path,
+    first: date,
+    last: date,
+    *,
+    cutoff: time = CUTOFF,
+    folder: str = "day_ahead",
+    node: str | None = None,
+) -> list[DayRecord]:
+    """Store the decision-time forecast of every day, one Parquet file a month.
+
+    node: keep only this grid point (by default all of them).
+    """
+    out = data_dir / "processed" / folder
     out.mkdir(parents=True, exist_ok=True)
     records: list[DayRecord] = []
     month: list[pl.DataFrame] = []
     for day in days(first, last):
-        frame, record = day_ahead(data_dir, day)
+        frame, record = day_ahead(data_dir, day, cutoff)
         records.append(record)
+        if frame is not None and node is not None:
+            frame = frame.filter(pl.col("node") == node)
         if frame is not None:
             month.append(frame)
         if month and (day == last or (day + timedelta(days=1)).day == 1):

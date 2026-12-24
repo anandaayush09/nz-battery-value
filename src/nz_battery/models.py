@@ -1,8 +1,9 @@
 """Ridge and boosted-tree price forecasts, refitted on the first of each month."""
 
-from collections.abc import Callable
+from collections.abc import Callable, Mapping
 from dataclasses import dataclass
 from datetime import date, timedelta
+from typing import Any
 
 import numpy as np
 from lightgbm import LGBMRegressor
@@ -53,12 +54,17 @@ def _ridge(
     return predict
 
 
-def _trees(x: np.ndarray, y: np.ndarray, leaves: int) -> Predict:
+def _trees(
+    x: np.ndarray, y: np.ndarray, leaves: int, params: Mapping[str, Any] | None
+) -> Predict:
+    usual: dict[str, Any] = {
+        "num_leaves": leaves,
+        "n_estimators": 400,
+        "learning_rate": 0.05,
+        "min_child_samples": 50,
+    }
     model = LGBMRegressor(
-        num_leaves=leaves,
-        n_estimators=400,
-        learning_rate=0.05,
-        min_child_samples=50,
+        **usual | dict(params or {}),
         random_state=0,
         deterministic=True,
         force_row_wise=True,
@@ -68,8 +74,17 @@ def _trees(x: np.ndarray, y: np.ndarray, leaves: int) -> Predict:
     return lambda rows: np.asarray(model.predict(rows))
 
 
-def fit(x: np.ndarray, y: np.ndarray, names: tuple[str, ...], spec: Spec) -> Predict:
-    """Fit on the given rows only. Any scaling is learned from these rows too."""
+def fit(
+    x: np.ndarray,
+    y: np.ndarray,
+    names: tuple[str, ...],
+    spec: Spec,
+    params: Mapping[str, Any] | None = None,
+) -> Predict:
+    """Fit on the given rows only. Any scaling is learned from these rows too.
+
+    params: LightGBM settings that replace the usual ones.
+    """
     if spec.transform == "asinh":
         middle = float(np.median(y))
         scale = float(np.median(np.abs(y - middle))) or 1.0
@@ -93,7 +108,7 @@ def fit(x: np.ndarray, y: np.ndarray, names: tuple[str, ...], spec: Spec) -> Pre
     if spec.kind == "ridge":
         model = _ridge(shrink(x), target, names, spec.size)
     elif spec.kind == "lightgbm":
-        model = _trees(shrink(x), target, int(spec.size))
+        model = _trees(shrink(x), target, int(spec.size), params)
     else:
         raise ValueError(f"unknown kind {spec.kind}")
 
@@ -113,11 +128,21 @@ def walk_forward(
     spec: Spec,
     *,
     lag: int = 2,
+    shape: bool = False,
+    extra: Mapping[str, Days] | None = None,
+    params: Mapping[str, Any] | None = None,
 ) -> dict[date, np.ndarray]:
     """Forecasts for first to last. Each month's model is fitted on what was
     known when the plan for its first day was made."""
     table = features.build(
-        actual, operator, first_train, last, lag=lag, use_operator=spec.use_operator
+        actual,
+        operator,
+        first_train,
+        last,
+        lag=lag,
+        use_operator=spec.use_operator,
+        shape=shape,
+        extra=extra,
     )
     made: dict[date, np.ndarray] = {}
     month = None
@@ -135,6 +160,7 @@ def walk_forward(
                 np.concatenate([table.y[i] for i in train]),
                 table.names,
                 spec,
+                params,
             )
         made[day] = model(rows)
     return made

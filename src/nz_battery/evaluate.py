@@ -27,15 +27,15 @@ def day_scores(
     }
 
 
-def interval(
+def resampled_means(
     gains: np.ndarray,
     block: int = 7,
     *,
     size: int | None = None,
     draws: int = 10_000,
     seed: int = 0,
-) -> tuple[float, float]:
-    """95% interval of the mean daily gain, from a moving block bootstrap.
+) -> np.ndarray:
+    """Mean daily gain of each draw of a moving block bootstrap.
 
     size: number of days the mean is taken over (default: as many as given).
     """
@@ -48,7 +48,20 @@ def interval(
     starts = rng.integers(0, len(runs), size=(draws, blocks))
     totals = runs.sum(axis=1)[starts[:, :-1]].sum(axis=1)
     totals += runs[:, :last].sum(axis=1)[starts[:, -1]]
-    low, high = np.quantile(totals / size, [0.025, 0.975])
+    return np.asarray(totals / size)
+
+
+def interval(
+    gains: np.ndarray,
+    block: int = 7,
+    *,
+    size: int | None = None,
+    draws: int = 10_000,
+    seed: int = 0,
+) -> tuple[float, float]:
+    """95% interval of the mean daily gain."""
+    means = resampled_means(gains, block, size=size, draws=draws, seed=seed)
+    low, high = np.quantile(means, [0.025, 0.975])
     return float(low), float(high)
 
 

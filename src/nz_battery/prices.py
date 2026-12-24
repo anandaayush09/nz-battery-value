@@ -62,12 +62,15 @@ def build_month(sources: list[Path]) -> pl.DataFrame:
     return month
 
 
-def build_prices(data_dir: Path) -> int:
-    """Turn the raw files of every month into one checked Parquet file."""
-    out = data_dir / "processed" / "prices"
+def build_prices(data_dir: Path, name: str = "prices") -> int:
+    """Turn the raw files of every month into one checked Parquet file.
+
+    name: the folder under raw/ to read and under processed/ to write.
+    """
+    out = data_dir / "processed" / name
     out.mkdir(parents=True, exist_ok=True)
     months: dict[str, list[Path]] = {}
-    for source in sorted((data_dir / "raw" / "prices").glob("*.csv")):
+    for source in sorted((data_dir / "raw" / name).glob("*.csv")):
         months.setdefault(source.name[:6], []).append(source)
     for month, sources in months.items():
         build_month(sources).write_parquet(out / f"{month}.parquet")

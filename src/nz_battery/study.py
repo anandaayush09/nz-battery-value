@@ -2,6 +2,7 @@
 
 import hashlib
 import json
+from collections.abc import Mapping
 from dataclasses import asdict
 from datetime import date
 from pathlib import Path
@@ -43,6 +44,15 @@ def fingerprint(actual: Days, operator: Days, first: date, last: date) -> str:
     return digest.hexdigest()[:16]
 
 
+def data_hash(tables: Mapping[str, Days]) -> str:
+    """Changes when the extra inputs change."""
+    digest = hashlib.sha256()
+    for name in sorted(tables):
+        for day in sorted(tables[name]):
+            digest.update(f"{name} {day}".encode() + tables[name][day].tobytes())
+    return digest.hexdigest()[:12]
+
+
 def saved_forecast(
     cache: Path,
     actual: Days,
@@ -51,14 +61,33 @@ def saved_forecast(
     last: date,
     spec: Spec,
     lag: int = 2,
+    shape: bool = False,
+    extra: Mapping[str, Days] | None = None,
+    params: Mapping[str, Any] | None = None,
 ) -> dict[date, np.ndarray]:
     """walk_forward, kept on disk so that an interrupted run can carry on."""
     name = f"{name_of(spec)}_{spec.transform}_{spec.size}_lag{lag}"
+    name += "_shape" if shape else ""
+    name += f"_{data_hash(extra)}" if extra else ""
+    if params:
+        settings = json.dumps(dict(params), sort_keys=True).encode()
+        name += f"_{hashlib.sha256(settings).hexdigest()[:12]}"
     path = cache / f"{name}.npz"
     if path.exists():
         with np.load(path) as saved:
             return {date.fromisoformat(day): saved[day] for day in saved.files}
-    made = walk_forward(actual, operator, TRAIN_FROM, first, last, spec, lag=lag)
+    made = walk_forward(
+        actual,
+        operator,
+        TRAIN_FROM,
+        first,
+        last,
+        spec,
+        lag=lag,
+        shape=shape,
+        extra=extra,
+        params=params,
+    )
     cache.mkdir(parents=True, exist_ok=True)
     partial = cache / f"{name}.partial.npz"
     arrays: dict[str, Any] = {day.isoformat(): v for day, v in made.items()}

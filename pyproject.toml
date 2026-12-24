@@ -36,7 +36,7 @@ strict = true
 files = ["src", "tests"]
 
 [[tool.mypy.overrides]]
-module = ["scipy.*", "sklearn.*"]
+module = ["scipy.*", "sklearn.*", "torch", "torch.*"]
 ignore_missing_imports = true
 
 [tool.pytest.ini_options]
@@ -51,6 +51,9 @@ dev = [
 ]
 figures = [
     "matplotlib>=3.10",
+]
+nn = [
+    "torch>=2.16.0",
 ]
 
 [project.scripts]

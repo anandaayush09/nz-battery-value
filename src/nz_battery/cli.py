@@ -8,8 +8,14 @@ from pathlib import Path
 from nz_battery import (
     audit,
     backtest,
+    deep,
     emi,
     forecasts,
+    improve,
+    information,
+    lakes,
+    learning,
+    money,
     nodes,
     prices,
     ranking,
@@ -19,6 +25,8 @@ from nz_battery import (
     spread,
     study,
     timing,
+    tune,
+    weather,
 )
 
 # Forecast files start on 2018-10-20, so delivery days start on the day after.
@@ -43,13 +51,24 @@ def main() -> None:
             "nodes",
             "timing",
             "shared",
+            "improve",
+            "morning",
+            "weather",
+            "lakes",
+            "information",
+            "tune",
+            "history",
+            "deep",
+            "curve",
+            "pairs",
+            "heavier",
         ],
     )
     parser.add_argument(
         "--workers",
         type=int,
         default=3,
-        help="rank, spread, sensitivity: processes side by side",
+        help="rank, spread, sensitivity, tune: processes side by side",
     )
     parser.add_argument(
         "--held-out",
@@ -88,6 +107,37 @@ def main() -> None:
         print(f"written to {timing.run_timing(args.data_dir, args.node)}")
     elif args.command == "shared":
         print(f"written to {shared.run_shared(args.data_dir, args.workers)}")
+    elif args.command == "improve":
+        print(f"written to {improve.run_improvement(args.data_dir, args.node)}")
+    elif args.command == "morning":
+        forecasts.build_day_ahead(
+            args.data_dir,
+            args.first,
+            backtest.DEVELOPMENT[1],
+            cutoff=forecasts.MORNING,
+            folder="morning",
+            node=args.node,
+        )
+    elif args.command == "weather":
+        weather.download(args.data_dir)
+    elif args.command == "lakes":
+        lakes.download(args.data_dir)
+    elif args.command == "information":
+        print(f"written to {information.run_information(args.data_dir, args.node)}")
+    elif args.command == "tune":
+        print(f"written to {tune.run_tuning(args.data_dir, args.node, args.workers)}")
+    elif args.command == "history":
+        emi.download_history(args.data_dir, *deep.HISTORY_FILES)
+        months = prices.build_prices(args.data_dir, "history")
+        print(f"{months} months of earlier prices built")
+    elif args.command == "deep":
+        print(f"written to {deep.run_network(args.data_dir, args.node)}")
+    elif args.command == "curve":
+        print(f"written to {learning.run_curve(args.data_dir, args.node)}")
+    elif args.command == "pairs":
+        print(f"written to {money.run_money(args.data_dir, args.node)}")
+    elif args.command == "heavier":
+        print(f"written to {money.run_money(args.data_dir, args.node, True)}")
     elif args.command == "score":
         run_it = scoring.run_holdout if args.held_out else scoring.rehearse
         print(f"written to {run_it(args.data_dir, args.node)}")

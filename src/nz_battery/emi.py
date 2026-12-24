@@ -133,15 +133,29 @@ def download(data_dir: Path, first: date, last: date, workers: int = 4) -> None:
             listed = list_blobs(client, FORECAST_PREFIX.format(year=year))
             folder = data_dir / "raw" / "prsl" / str(year)
             jobs += [(blob, folder) for blob in forecast_blobs(listed, first, last)]
-        total = sum(blob.size for blob, _ in jobs)
-        print(f"{len(jobs)} files, {total / 1e9:.2f} GB listed", flush=True)
-        started = time.monotonic()
-        with ThreadPoolExecutor(workers) as pool:
-            results = pool.map(lambda job: fetch(client, *job), jobs)
-            fetched = 0
-            for number, was_new in enumerate(results, start=1):
-                fetched += was_new
-                if number % 250 == 0 or number == len(jobs):
-                    spent = time.monotonic() - started
-                    print(f"{number}/{len(jobs)} after {spent:.0f} s", flush=True)
-        print(f"downloaded {fetched}, already present {len(jobs) - fetched}")
+        _fetch_all(client, jobs, workers)
+
+
+def download_history(data_dir: Path, first: date, last: date, workers: int = 4) -> None:
+    """Fetch only the price files of earlier years, into a folder of their own."""
+    folder = data_dir / "raw" / "history"
+    with httpx.Client(headers={"User-Agent": USER_AGENT}, timeout=60.0) as client:
+        monthly = price_blobs(list_blobs(client, PRICE_PREFIX), first, last)
+        _fetch_all(client, [(blob, folder) for blob in monthly], workers)
+
+
+def _fetch_all(
+    client: httpx.Client, jobs: list[tuple[Blob, Path]], workers: int
+) -> None:
+    total = sum(blob.size for blob, _ in jobs)
+    print(f"{len(jobs)} files, {total / 1e9:.2f} GB listed", flush=True)
+    started = time.monotonic()
+    with ThreadPoolExecutor(workers) as pool:
+        results = pool.map(lambda job: fetch(client, *job), jobs)
+        fetched = 0
+        for number, was_new in enumerate(results, start=1):
+            fetched += was_new
+            if number % 250 == 0 or number == len(jobs):
+                spent = time.monotonic() - started
+                print(f"{number}/{len(jobs)} after {spent:.0f} s", flush=True)
+    print(f"downloaded {fetched}, already present {len(jobs) - fetched}")

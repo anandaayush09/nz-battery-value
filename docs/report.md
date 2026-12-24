@@ -20,6 +20,7 @@ on once.
 - [2.5 When to decide](#25-when-to-decide)
 - [2.6 Tools](#26-tools)
 - [2.7 Which engine for the forecast archive](#27-which-engine-for-the-forecast-archive)
+- [2.8 Trying to improve the forecast](#28-trying-to-improve-the-forecast)
 - [Final results](#final-results)
 - [Conclusion](#conclusion)
 - [Appendix: how the work was checked](#appendix-how-the-work-was-checked)
@@ -246,6 +247,38 @@ ran out of memory from 12 months.
 not repaid. The test says nothing about a cluster, which is what Spark is for, and
 the laptop was busy, so the times are rough.
 
+## 2.8 Trying to improve the forecast
+
+**Why this step.** After the held-out run I wanted to know whether the forecast
+could be better, using only the development years.
+
+**What I did.** I tried three ideas that need no new data (mixing my model and the
+operator forecast by time of day, showing the model the shape of the whole day, and
+planning over several possible futures), five groups of new information (prices at
+two other grid points, public holidays, morning changes in the operator forecast,
+weather and lake levels), an average of two model types with a search of LightGBM
+settings, and small neural networks with more days, more grid points and a loss that
+counts how well each day's half hours are ordered. The tables are in the
+[README](../README.md#trying-to-improve-the-forecast).
+
+**What I found.** None beat the published model by a margin I would call proven. The
+shape of the day looked like a gain only because I had raised the ridge penalty with
+it. A stronger penalty alone adds 1,622 NZD per MW per year (95% interval 746 to
+2,584), and the ridge and LightGBM average adds 2,271 (939 to 3,889), but I found
+that average after seeing the results. Every neural network earned less than the
+published model, by 7,552 to 14,766 in the judged years. More days beyond half of
+them, or more grid points, did not close the gap. Training on the order of each day's
+half hours earned 4,090 more than the same network without it, and with a larger
+weight, chosen after seeing results, a one-point network drew level with the
+published model (287 ahead, interval -3,479 to 4,725) without beating it or the
+average.
+
+**What I understand from it.** These years have been used before, so any gain is
+optimistic and the model stays as it is until a test on new days. The networks had the
+lowest price error and still earned less; I think the order of the hours matters more
+than the size of each price error, and the last study fits that, but I have not tested
+it further.
+
 ## Final results
 
 | Question | Answer | How far to trust it |
@@ -255,6 +288,7 @@ the laptop was busy, so the times are rough.
 | Does a ranking of grid points last? | mostly: last year's best loses 2.4% to 4.9% on average | seven pairs of years, no intervals |
 | Which settings matter? | energy size for revenue, cycling cost and efficiency for share of the ceiling | chosen ranges, one grid point |
 | Is it worth deciding later? | it helps the operator forecast more than my model | development years, one grid point |
+| Does anything improve the forecast? | no gain I would call proven | development years, several ideas chosen after seeing results |
 
 ## Conclusion
 

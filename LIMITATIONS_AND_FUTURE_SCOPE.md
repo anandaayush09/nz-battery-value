@@ -8,9 +8,25 @@
   2 MWh. Ten days give 72% of the gain over the operator forecast.
 - The model and its settings were chosen at that point on 2021 to 2024, from 24
   variants. The development figures are optimistic for that reason. The ridge
-  penalty chosen is the largest I tried.
+  penalty chosen is the largest I tried in that list; larger ones were tried later
+  (see the README).
 - The studies at other grid points, with other battery settings and at other
   decision times use the development years. None is a fresh test.
+
+**The studies that try to improve the forecast**
+
+- The improvement studies use days I had already looked at, so a gain there is
+  probably larger than one on new days would be.
+- The ridge and LightGBM average and the penalty of 1,000 were chosen after seeing
+  results on all four development years.
+- Lake levels are published once a year, so a live forecast could not use them yet.
+- Weather comes from one model (JMA) and has no sunshine. Other models could behave
+  differently; I have not tried them.
+- The networks were fitted on a laptop CPU and refitted every quarter, not every
+  month like ridge and LightGBM. A different network design might do better; I tried
+  only one family.
+- The weights and the cap in the loss that orders the hours are guesses I did not
+  tune, and the weights 5 and 10 were chosen after seeing that 2 beat 0.5.
 
 **The battery and the money**
 
@@ -66,7 +82,7 @@ I have not checked the coverage or terms of the sources marked "to check".
 | A second held-out test | the held-out days are used; a fair one needs prices from after November 2026 |
 | Choosing a model at each grid point | it would multiply the choices made on the same days |
 | A shared model that knows which point it is looking at | the shared model was tried once, without that input |
-| Price forecasts with a range, and a plan that uses the range | the study compares single forecasts with a single published one |
+| Price forecasts with a range, and a plan that uses the range | the study compares single forecasts with a single published one; planning over 100 possible futures built from past errors earned less |
 | Re-planning with the operator's shorter-range forecasts for the next hours | only one forecast product was downloaded |
 | Reserve co-optimisation and market offers | needs the data above and a different planner |
 | A longer battery in the ranking | only 2 MWh was ranked |
